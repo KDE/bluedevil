@@ -175,7 +175,7 @@ KCMUtils.SimpleKCM {
                 }
                 Kirigami.FormEntry {
                     title: i18nc("@label bluetooth adddess of connected device", "Address:")
-                    contentItem: QQC2.Label {
+                    contentItem: Kirigami.SelectableLabel {
                         text: root.device.address
                     }
                 }
