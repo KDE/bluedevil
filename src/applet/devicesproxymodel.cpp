@@ -132,10 +132,12 @@ bool DevicesProxyModel::filterAcceptsRow(int source_row, const QModelIndex &sour
 
     if (m_unpairedOnly) {
         // The Bigscreen KCM has a seperate ListView for unpaired devices, because the wizard isn't used to pair
-        return !index.data(BluezQt::DevicesModel::RemoteNameRole).toString().isEmpty() && !index.data(BluezQt::DevicesModel::PairedRole).toBool(); 
+        return !index.data(BluezQt::DevicesModel::RemoteNameRole).toString().isEmpty() && !index.data(BluezQt::DevicesModel::PairedRole).toBool()
+            && !index.data(BluezQt::DevicesModel::TrustedRole).toBool();
     } else {
-        // Only show paired and connected devices in the KCM and applet
-        return index.data(BluezQt::DevicesModel::PairedRole).toBool() || index.data(BluezQt::DevicesModel::ConnectedRole).toBool();
+        // Only show paired, trusted and connected devices in the KCM and applet
+        return index.data(BluezQt::DevicesModel::PairedRole).toBool() || index.data(BluezQt::DevicesModel::TrustedRole).toBool()
+            || index.data(BluezQt::DevicesModel::ConnectedRole).toBool();
     }
 }
 

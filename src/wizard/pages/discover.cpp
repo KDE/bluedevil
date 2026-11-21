@@ -101,7 +101,8 @@ bool DevicesProxyModel::filterAcceptsRow(int sourceRow, const QModelIndex &sourc
     QModelIndex index = sourceModel()->index(sourceRow, 0, sourceParent);
 
     bool devicePaired = index.data(BluezQt::DevicesModel::PairedRole).toBool();
-    if (devicePaired) {
+    bool deviceTrusted = index.data(BluezQt::DevicesModel::TrustedRole).toBool();
+    if (devicePaired || deviceTrusted) {
         return false;
     }
 
