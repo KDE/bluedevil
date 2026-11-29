@@ -315,6 +315,3 @@ msgstr "Настройване на &Bluetooth…"
 msgctxt "@action:button opens hamburger menu"
 msgid "More actions"
 msgstr "Допълнителни действия"
-
-#~ msgid "%1% Battery"
-#~ msgstr "%1% батерия"
