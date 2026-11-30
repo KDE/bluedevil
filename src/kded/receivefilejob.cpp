@@ -161,8 +161,8 @@ void ReceiveFileJob::slotAccept()
 
     Q_EMIT description(this,
                        i18nc("@title job", "Receiving file"),
-                       QPair<QString, QString>(i18nc("File transfer origin", "From"), m_deviceName),
-                       QPair<QString, QString>(i18nc("File transfer destination", "To"), m_targetPath.toDisplayString()));
+                       std::pair<QString, QString>(i18nc("File transfer origin", "From"), m_deviceName),
+                       std::pair<QString, QString>(i18nc("File transfer destination", "To"), m_targetPath.toDisplayString()));
 
     m_tempPath = createTempPath(m_transfer->name());
     qCDebug(BLUEDEVIL_KDED_LOG) << "TempPath" << m_tempPath;

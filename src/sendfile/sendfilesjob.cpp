@@ -81,8 +81,8 @@ void SendFilesJob::nextJob()
 
     Q_EMIT description(this,
                        i18n("Sending file over Bluetooth"),
-                       QPair<QString, QString>(i18nc("File transfer origin", "From"), m_currentFile),
-                       QPair<QString, QString>(i18nc("File transfer destination", "To"), m_device->name()));
+                       std::pair<QString, QString>(i18nc("File transfer origin", "From"), m_currentFile),
+                       std::pair<QString, QString>(i18nc("File transfer destination", "To"), m_device->name()));
 
     BluezQt::PendingCall *call = m_objectPush->sendFile(m_currentFile);
     connect(call, &BluezQt::PendingCall::finished, this, &SendFilesJob::sendFileFinished);
