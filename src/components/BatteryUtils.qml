@@ -7,6 +7,7 @@
 pragma Singleton
 
 import QtQml
+import org.kde.bluedevil.components as BluedevilComponents
 import org.kde.ki18n
 
 QtObject {
@@ -15,6 +16,11 @@ QtObject {
     readonly property KI18nContext __i18n: KI18nContext {
         translationDomain: "bluedevil"
     }
+
+    // Solid battery readings keyed by Bluetooth address. Some devices, such as
+    // game controllers with a dedicated kernel driver, report their battery to
+    // UPower but not to BlueZ.
+    property var __peripheralPercentages: BluedevilComponents.PeripheralBatteries.percentages
 
     function componentOrder(identifier) {
         switch (identifier.toLowerCase()) {
@@ -42,7 +48,11 @@ QtObject {
         }
 
         if (components.length === 0) {
-            return device.battery === null ? [] : [device.battery];
+            if (device.battery) {
+                return [device.battery];
+            }
+            const peripheralBattery = root.peripheralBattery(device);
+            return peripheralBattery === null ? [] : [peripheralBattery];
         }
 
         components.sort((left, right) => {
@@ -52,6 +62,15 @@ QtObject {
             return order !== 0 ? order : leftIdentifier.localeCompare(rightIdentifier);
         });
         return components;
+    }
+
+    // A BlueZ reading always wins; this is only used when BlueZ has none.
+    function peripheralBattery(device) {
+        if (!device.connected || !device.address) {
+            return null;
+        }
+        const percentage = root.__peripheralPercentages[device.address.toUpperCase()];
+        return percentage === undefined ? null : { percentage: percentage };
     }
 
     function componentName(identifier) {

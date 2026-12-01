@@ -84,6 +84,26 @@ TestCase {
         }
     }
 
+    // A device whose battery only Solid (UPower) knows about.
+    Component {
+        id: peripheralDeviceComponent
+
+        QtObject {
+            id: peripheralDevice
+
+            readonly property string ubi: "/org/bluez/hci0/dev_AA_BB_CC_DD_EE_FF"
+            readonly property string address: "aa:bb:cc:dd:ee:ff"
+            property bool connected: true
+            property QtObject battery: null
+            property list<QtObject> batteries: []
+            readonly property var batteryLabels: BluedevilComponents.BatteryUtils.batteryLabels(peripheralDevice)
+        }
+    }
+
+    function cleanup() {
+        BluedevilComponents.BatteryUtils.__peripheralPercentages = {};
+    }
+
     function compareBatteries(actual, expected) {
         compare(actual.length, expected.length);
         for (let i = 0; i < expected.length; ++i) {
@@ -254,5 +274,55 @@ TestCase {
         device.battery = null;
         device.batteries = [];
         compareBoundLabels([]);
+    }
+
+    function peripheralDevice(battery, batteries) {
+        return {
+            ubi: "/org/bluez/hci0/dev_AA_BB_CC_DD_EE_FF",
+            address: "aa:bb:cc:dd:ee:ff",
+            connected: true,
+            battery: battery,
+            batteries: batteries
+        };
+    }
+
+    function test_peripheralFallback() {
+        BluedevilComponents.BatteryUtils.__peripheralPercentages = { "AA:BB:CC:DD:EE:FF": 42 };
+        const device = peripheralDevice(null, []);
+
+        compareLabels(device, ["42% Battery"]);
+        device.connected = false;
+        compareLabels(device, []);
+    }
+
+    function test_peripheralFallbackOtherAddress() {
+        BluedevilComponents.BatteryUtils.__peripheralPercentages = { "11:22:33:44:55:66": 42 };
+        compareLabels(peripheralDevice(null, []), []);
+    }
+
+    function test_bluezBatteryWinsOverPeripheral() {
+        BluedevilComponents.BatteryUtils.__peripheralPercentages = { "AA:BB:CC:DD:EE:FF": 42 };
+        const battery = { ubi: "/org/bluez/hci0/dev_AA_BB_CC_DD_EE_FF", identifier: "", percentage: 94, percentageValid: true };
+
+        verifyBatteries(peripheralDevice(battery, [battery]), [battery]);
+        compareLabels(peripheralDevice(battery, [battery]), ["94% Battery"]);
+        compareLabels(peripheralDevice({ percentage: 94 }, undefined), ["94% Battery"]);
+        compareLabels(peripheralDevice(null, [leftBattery]), ["Left: 95%"]);
+    }
+
+    function test_peripheralQmlDeviceUpdates() {
+        const device = createTemporaryObject(peripheralDeviceComponent, this);
+        verify(device !== null);
+
+        compare(device.batteryLabels, []);
+        BluedevilComponents.BatteryUtils.__peripheralPercentages = { "AA:BB:CC:DD:EE:FF": 42 };
+        compare(device.batteryLabels, ["42% Battery"]);
+        BluedevilComponents.BatteryUtils.__peripheralPercentages = { "AA:BB:CC:DD:EE:FF": 0 };
+        compare(device.batteryLabels, ["0% Battery"]);
+
+        device.connected = false;
+        compare(device.batteryLabels, []);
+        device.connected = true;
+        compare(device.batteryLabels, ["0% Battery"]);
     }
 }
