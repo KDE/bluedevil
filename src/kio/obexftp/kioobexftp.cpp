@@ -405,7 +405,8 @@ KIO::WorkerResult KioFtp::statHelper(const QUrl &url)
     }
 
     if (!m_statMap.contains(key)) {
-        qCWarning(BLUEDEVIL_KIO_OBEXFTP_LOG) << "statMap still does not contains the url!";
+        qCDebug(BLUEDEVIL_KIO_OBEXFTP_LOG) << "File does not exist:" << url.toDisplayString();
+        return KIO::WorkerResult::fail(KIO::ERR_DOES_NOT_EXIST, url.toDisplayString());
     }
 
     statEntry(m_statMap.value(key));
