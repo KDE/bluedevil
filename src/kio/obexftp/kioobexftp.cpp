@@ -372,9 +372,11 @@ KIO::WorkerResult KioFtp::copyToObexftp(const QUrl &src, const QUrl &dest)
 
 KIO::WorkerResult KioFtp::statHelper(const QUrl &url)
 {
-    if (m_statMap.contains(url.toDisplayString())) {
+    const QString key = url.adjusted(QUrl::StripTrailingSlash).toDisplayString();
+
+    if (m_statMap.contains(key)) {
         qCDebug(BLUEDEVIL_KIO_OBEXFTP_LOG) << "statMap contains the url";
-        statEntry(m_statMap.value(url.toDisplayString()));
+        statEntry(m_statMap.value(key));
         return KIO::WorkerResult::pass();
     }
 
@@ -385,8 +387,8 @@ KIO::WorkerResult KioFtp::statHelper(const QUrl &url)
         entry.fastInsert(KIO::UDSEntry::UDS_FILE_TYPE, S_IFDIR);
         entry.fastInsert(KIO::UDSEntry::UDS_ACCESS, 0700);
 
-        qCDebug(BLUEDEVIL_KIO_OBEXFTP_LOG) << "Adding stat cache" << url.toDisplayString();
-        m_statMap.insert(url.toDisplayString(), entry);
+        qCDebug(BLUEDEVIL_KIO_OBEXFTP_LOG) << "Adding stat cache" << key;
+        m_statMap.insert(key, entry);
         statEntry(entry);
         return KIO::WorkerResult::pass();
     }
@@ -402,11 +404,11 @@ KIO::WorkerResult KioFtp::statHelper(const QUrl &url)
         return result;
     }
 
-    if (!m_statMap.contains(url.toDisplayString())) {
+    if (!m_statMap.contains(key)) {
         qCWarning(BLUEDEVIL_KIO_OBEXFTP_LOG) << "statMap still does not contains the url!";
     }
 
-    statEntry(m_statMap.value(url.toDisplayString()));
+    statEntry(m_statMap.value(key));
 
     return KIO::WorkerResult::pass();
 }
