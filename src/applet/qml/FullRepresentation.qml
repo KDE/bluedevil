@@ -75,12 +75,12 @@ PlasmaExtras.Representation {
 
     // Unlike the associated Plasma Action, this one is for a non-checkable button
     QQC2.Action {
-        id: toggleBluetoothAction
+        id: enableBluetoothAction
 
         text: i18n("Enable")
         icon.name: root.toggleBluetoothAction.icon.name
 
-        onTriggered: source => root.toggleBluetoothAction.trigger()
+        onTriggered: source => root.plasmoidItem.setBluetoothEnabled(true)
     }
 
     header: Toolbar {
@@ -167,7 +167,7 @@ PlasmaExtras.Representation {
                         if (BluezQt.Manager.rfkill.state === BluezQt.Rfkill.Unknown) {
                             return null;
                         } else if (!BluezQt.Manager.bluetoothOperational) {
-                            return toggleBluetoothAction;
+                            return enableBluetoothAction;
                         } else if (root.emptyList) {
                             return addBluetoothDeviceAction;
                         } else {
