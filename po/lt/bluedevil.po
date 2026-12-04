@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-02 01:09+0000\n"
+"POT-Creation-Date: 2026-12-04 01:03+0000\n"
 "PO-Revision-Date: 2026-08-11 16:26+0300\n"
 "Last-Translator: Moo <<>>\n"
 "Language-Team: lt <kde-i18n-lt@kde.org>\n"
@@ -339,12 +339,12 @@ msgstr "Jungiamasi prie įrenginio"
 msgid "This should not happen"
 msgstr "Taip neturėtų nutikti"
 
-#: kio/obexftp/kioobexftp.cpp:520
+#: kio/obexftp/kioobexftp.cpp:523
 #, kde-format
 msgid "Phone memory"
 msgstr "Telefono atmintis"
 
-#: kio/obexftp/kioobexftp.cpp:523
+#: kio/obexftp/kioobexftp.cpp:526
 #, kde-format
 msgid "External memory"
 msgstr "Išorinė atmintis"

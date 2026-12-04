@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-02 01:09+0000\n"
+"POT-Creation-Date: 2026-12-04 01:03+0000\n"
 "PO-Revision-Date: 2026-09-21 15:14+0200\n"
 "Last-Translator: Shinjo Park <peremen@gmail.com>\n"
 "Language-Team: Korean\n"
@@ -335,12 +335,12 @@ msgstr "장치에 연결하는 중"
 msgid "This should not happen"
 msgstr "일어나면 안 됨"
 
-#: kio/obexftp/kioobexftp.cpp:520
+#: kio/obexftp/kioobexftp.cpp:523
 #, kde-format
 msgid "Phone memory"
 msgstr "폰 메모리"
 
-#: kio/obexftp/kioobexftp.cpp:523
+#: kio/obexftp/kioobexftp.cpp:526
 #, kde-format
 msgid "External memory"
 msgstr "외장 메모리"

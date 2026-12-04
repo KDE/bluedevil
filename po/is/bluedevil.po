@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: bluedevil\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-02 01:09+0000\n"
+"POT-Creation-Date: 2026-12-04 01:03+0000\n"
 "PO-Revision-Date: 2026-02-25 12:05+0000\n"
 "Last-Translator: Sveinn í Felli <sv1@fellsnet.is>\n"
 "Language-Team: Icelandic\n"
@@ -337,12 +337,12 @@ msgstr "Tengist við tæki"
 msgid "This should not happen"
 msgstr "Þetta ætti ekki að gerast"
 
-#: kio/obexftp/kioobexftp.cpp:520
+#: kio/obexftp/kioobexftp.cpp:523
 #, kde-format
 msgid "Phone memory"
 msgstr "Símaminni"
 
-#: kio/obexftp/kioobexftp.cpp:523
+#: kio/obexftp/kioobexftp.cpp:526
 #, kde-format
 msgid "External memory"
 msgstr "Ytra minni"

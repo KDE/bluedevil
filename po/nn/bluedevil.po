@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-02 01:09+0000\n"
+"POT-Creation-Date: 2026-12-04 01:03+0000\n"
 "PO-Revision-Date: 2026-08-05 18:44+0200\n"
 "Last-Translator: Karl Ove Hufthammer <karl@huftis.org>\n"
 "Language-Team: Norwegian Nynorsk <l10n-no@nuug.no>\n"
@@ -338,12 +338,12 @@ msgstr "Koplar til eininga"
 msgid "This should not happen"
 msgstr "Dette burde aldri skje"
 
-#: kio/obexftp/kioobexftp.cpp:520
+#: kio/obexftp/kioobexftp.cpp:523
 #, kde-format
 msgid "Phone memory"
 msgstr "Telefonminne"
 
-#: kio/obexftp/kioobexftp.cpp:523
+#: kio/obexftp/kioobexftp.cpp:526
 #, kde-format
 msgid "External memory"
 msgstr "Eksternt minne"

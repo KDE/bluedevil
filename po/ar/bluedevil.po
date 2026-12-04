@@ -1,14 +1,14 @@
 # Copyright (C) YEAR This_file_is_part_of_KDE
 # This file is distributed under the same license as the PACKAGE package.
 # Safa Alfulaij <safa1996alfulaij@gmail.com>, 2015, 2015, 2016.
-# SPDX-FileCopyrightText: 2021, 2022, 2024, 2025, 2026 Zayed Al-Saidi <zayed.alsaidi@gmail.com>
+# SPDX-FileCopyrightText: 2021-2022, 2024-2026 Zayed Al-Saidi <zayed.alsaidi@gmail.com>
 #
 msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-02 01:09+0000\n"
-"PO-Revision-Date: 2026-08-10 12:15+0400\n"
+"POT-Creation-Date: 2026-12-04 01:03+0000\n"
+"PO-Revision-Date: 2026-12-03 10:23+0400\n"
 "Last-Translator: Zayed Al-Saidi <zayed.alsaidi@gmail.com>\n"
 "Language-Team: ar\n"
 "Language: ar\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 "
 "&& n%100<=10 ? 3 : n%100>=11 ? 4 : 5;\n"
-"X-Generator: Lokalize 25.12.3\n"
+"X-Generator: Lokalize 26.08.1\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -33,30 +33,30 @@ msgstr "safa1996alfulaij@gmail.com"
 #, kde-format
 msgctxt "@label Bluetooth battery for the left earbud"
 msgid "Left"
-msgstr ""
+msgstr "اليمين"
 
 #: components/BatteryUtils.qml:81
 #, kde-format
 msgctxt "@label Bluetooth battery for the right earbud"
 msgid "Right"
-msgstr ""
+msgstr "اليسار"
 
 #: components/BatteryUtils.qml:83
 #, kde-format
 msgctxt "@label Bluetooth battery for the charging case"
 msgid "Case"
-msgstr ""
+msgstr "الحافظة"
 
 #: components/BatteryUtils.qml:96
 #, kde-format
 msgid "%1% Battery"
-msgstr ""
+msgstr "البطارية %1%"
 
 #: components/BatteryUtils.qml:97
 #, kde-format
 msgctxt "@info Bluetooth battery level is unknown"
 msgid "Battery level unknown"
-msgstr ""
+msgstr "مستوى البطارية غير معروف"
 
 #: components/BatteryUtils.qml:102
 #, kde-format
@@ -64,15 +64,13 @@ msgctxt ""
 "@info Bluetooth component battery level; %1 is the component name and %2 is "
 "the percentage"
 msgid "%1: %2%"
-msgstr ""
+msgstr "%1: %2%"
 
 #: components/BatteryUtils.qml:103
-#, fuzzy, kde-format
-#| msgctxt "Type of device: could not be determined"
-#| msgid "Unknown"
+#, kde-format
 msgctxt "@info Bluetooth component battery level; %1 is the component name"
 msgid "%1: Unknown"
-msgstr "مجهول"
+msgstr "%1: مجهول"
 
 #: components/ForgetDeviceDialog.qml:39
 #, kde-format
@@ -337,12 +335,12 @@ msgstr "يتّصل بالجهاز"
 msgid "This should not happen"
 msgstr "هذا لا يجب أن يحدث"
 
-#: kio/obexftp/kioobexftp.cpp:520
+#: kio/obexftp/kioobexftp.cpp:523
 #, kde-format
 msgid "Phone memory"
 msgstr "ذاكرة الهاتف"
 
-#: kio/obexftp/kioobexftp.cpp:523
+#: kio/obexftp/kioobexftp.cpp:526
 #, kde-format
 msgid "External memory"
 msgstr "الذّاكرة الخارجيّة"
