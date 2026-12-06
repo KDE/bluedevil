@@ -1,0 +1,314 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: plasma_applet_org.kde.plasma.bluetooth\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-11-24 17:04+0000\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: devicesproxymodel.cpp:64
+#, kde-format
+msgctxt "@title:column Blocked Bluetooth devices"
+msgid "Blocked"
+msgstr "Bloklangan"
+
+#: devicesproxymodel.cpp:67
+#, kde-format
+msgctxt "@title:column Connected Bluetooth devices"
+msgid "Connected"
+msgstr "Ulangan"
+
+#: devicesproxymodel.cpp:69
+#, kde-format
+msgctxt "@title:column Available but not connected Bluetooth devices"
+msgid "Available"
+msgstr "Mavjud"
+
+#: devicesstateproxymodel.cpp:288
+#, kde-format
+msgctxt "@label %1 is the name of a Bluetooth device"
+msgid "Could not connect to device “%1”"
+msgstr "“%1” qurilmasiga ulanib bölmadi"
+
+#: devicesstateproxymodel.cpp:303
+#, kde-format
+msgctxt "Notification when the connection failed due to Failed:HostIsDown"
+msgid "The device is unreachable"
+msgstr "Qurilmaga ulanib bölmayapti"
+
+#: devicesstateproxymodel.cpp:304
+#, kde-format
+msgctxt "Notification when the connection failed due to Failed"
+msgid "Connection to the device failed"
+msgstr "Qurilmaga ulaniş muvaffaqiyatsiz böldi"
+
+#: devicesstateproxymodel.cpp:307
+#, kde-format
+msgctxt "Notification when the connection failed due to NotReady"
+msgid "The device is not ready"
+msgstr "Qurilma tayyor emas"
+
+#: qml/DeviceItem.qml:41
+#, kde-format
+msgid "Disconnect"
+msgstr "Uziş"
+
+#: qml/DeviceItem.qml:41
+#, kde-format
+msgid "Connect"
+msgstr "Ulaniş"
+
+#: qml/DeviceItem.qml:52
+#, kde-format
+msgid "Browse Files"
+msgstr "Fayllarni köriş"
+
+#: qml/DeviceItem.qml:63
+#, kde-format
+msgid "Send File"
+msgstr "Fayl yuboriş"
+
+#: qml/DeviceItem.qml:72
+#, kde-format
+msgctxt "@action:button Forget a Bluetooth device"
+msgid "Forget"
+msgstr "Unutiş"
+
+#: qml/DeviceItem.qml:118
+#, kde-format
+msgid "Copy"
+msgstr "Nusxalaş"
+
+#: qml/DeviceItem.qml:214
+#, kde-format
+msgid "Yes"
+msgstr "Ha"
+
+#: qml/DeviceItem.qml:214
+#, kde-format
+msgid "No"
+msgstr "Yöq"
+
+#: qml/DeviceItem.qml:220
+#, kde-format
+msgctxt "@label %1 is human-readable adapter name, %2 is HCI"
+msgid "%1 (%2)"
+msgstr "%1 (%2)"
+
+#: qml/DeviceItem.qml:228
+#, kde-format
+msgid "Remote Name"
+msgstr "Masofaviy nom"
+
+#: qml/DeviceItem.qml:232
+#, kde-format
+msgid "Address"
+msgstr "Manzil"
+
+#: qml/DeviceItem.qml:235
+#, kde-format
+msgid "Paired"
+msgstr "Juftlangan"
+
+#: qml/DeviceItem.qml:238
+#, kde-format
+msgid "Trusted"
+msgstr "Işonçli"
+
+#: qml/DeviceItem.qml:241
+#, kde-format
+msgid "Adapter"
+msgstr "Adapter"
+
+#: qml/DeviceItem.qml:249
+#, kde-format
+msgid "Connecting"
+msgstr "Ulanmoqda"
+
+#: qml/DeviceItem.qml:251
+#, kde-format
+msgid "Disconnecting"
+msgstr "Uzilmoqda"
+
+#: qml/DeviceItem.qml:257
+#, kde-format
+msgid "Connection failed"
+msgstr "Ulaniş muvaffaqiyatsiz böldi"
+
+#: qml/DeviceItem.qml:267
+#, kde-format
+msgid "Headset"
+msgstr "Garnitura"
+
+#: qml/DeviceItem.qml:273
+#, kde-format
+msgid "Audio device"
+msgstr "Audio qurilma"
+
+#: qml/DeviceItem.qml:277
+#, kde-format
+msgid "Keyboard"
+msgstr "Tugmatag"
+
+#: qml/DeviceItem.qml:280
+#, kde-format
+msgid "Mouse"
+msgstr "Siçqonça"
+
+#: qml/DeviceItem.qml:283
+#, kde-format
+msgid "Joypad"
+msgstr "Djoypad"
+
+#: qml/DeviceItem.qml:286
+#, kde-format
+msgid "Drawing tablet"
+msgstr "Çiziş planşeti"
+
+#: qml/DeviceItem.qml:290
+#, kde-format
+msgid "Phone"
+msgstr "Telefon"
+
+#: qml/DeviceItem.qml:293
+#, kde-format
+msgid "Camera"
+msgstr "Kamera"
+
+#: qml/DeviceItem.qml:296
+#, kde-format
+msgid "Printer"
+msgstr "Printer"
+
+#: qml/DeviceItem.qml:303
+#, kde-format
+msgid "File transfer"
+msgstr "Fayl uzatiş"
+
+#: qml/DeviceItem.qml:306
+#, kde-format
+msgid "Send file"
+msgstr "Fayl yuboriş"
+
+#: qml/DeviceItem.qml:309
+#, kde-format
+msgid "Input"
+msgstr "Kiritiş"
+
+#: qml/DeviceItem.qml:312
+#, kde-format
+msgid "Audio"
+msgstr "Audio"
+
+#: qml/DeviceItem.qml:315
+#, kde-format
+msgid "Network"
+msgstr "Tarmoq"
+
+#: qml/DeviceItem.qml:320
+#, kde-format
+msgid "Other device"
+msgstr "Boşqa qurilma"
+
+#: qml/FullRepresentation.qml:80
+#, kde-format
+msgid "Enable"
+msgstr "Yoqiş"
+
+#: qml/FullRepresentation.qml:156
+#, kde-format
+msgid "No Bluetooth adapters available"
+msgstr "Mavjud Bluetooth adapterlari yöq"
+
+#: qml/FullRepresentation.qml:158
+#, kde-format
+msgid "Bluetooth is disabled"
+msgstr "Bluetooth öçirilgan"
+
+#: qml/FullRepresentation.qml:160
+#, kde-format
+msgid "No devices paired"
+msgstr "Juftlangan qurilmalar yöq"
+
+#: qml/main.qml:52
+#, kde-format
+msgid "Bluetooth"
+msgstr "Bluetooth"
+
+#: qml/main.qml:56
+#, kde-format
+msgid "Bluetooth is disabled; middle-click to enable"
+msgstr "Bluetooth öçirilgan; yoqiş uçun siçqonçaning örta tugmasini bosing"
+
+#: qml/main.qml:60
+#, kde-format
+msgid "No adapters available"
+msgstr "Mavjud adapterlar yöq"
+
+#: qml/main.qml:62
+#, kde-format
+msgid "Bluetooth is offline"
+msgstr "Bluetooth oflayn"
+
+#: qml/main.qml:65
+#, kde-format
+msgid "Middle-click to disable Bluetooth"
+msgstr "Bluetooth-ni öçiriş uçun siçqonçaning örta tugmasini bosing"
+
+#: qml/main.qml:68
+#, kde-format
+msgid "No connected devices"
+msgstr "Ulangan qurilmalar yöq"
+
+#: qml/main.qml:72
+#, kde-format
+msgid "%1 connected"
+msgstr "%1 ulangan"
+
+#: qml/main.qml:78
+#, kde-format
+msgctxt "Number of connected devices"
+msgid "%1 connected device"
+msgid_plural "%1 connected devices"
+msgstr[0] "%1 ta ulangan qurilma"
+msgstr[1] "%1 ta ulangan qurilma"
+
+#: qml/main.qml:109
+#, kde-format
+msgctxt "@option:check"
+msgid "Enable Bluetooth"
+msgstr "Bluetooth-ni yoqiş"
+
+#: qml/main.qml:121
+#, kde-format
+msgctxt "@action:button"
+msgid "Pair Device…"
+msgstr "Qurilmani juftlaş…"
+
+#: qml/main.qml:129
+#, kde-format
+msgctxt "@item:inmenu"
+msgid "Show badge with number of connected devices"
+msgstr "Ulangan qurilmalar soni bilan nişonçani körsatiş"
+
+#: qml/main.qml:142
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Configure &Bluetooth…"
+msgstr "&Bluetooth-ni sozlaş…"
+
+#: qml/Toolbar.qml:73
+#, kde-format
+msgctxt "@action:button opens hamburger menu"
+msgid "More actions"
+msgstr "Boşqa amallar"

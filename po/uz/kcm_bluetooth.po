@@ -1,0 +1,496 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+# SPDX-FileCopyrightText: 2026 Mirzobek İdiyev <idiyevmh@gmail.com>
+msgid ""
+msgstr ""
+"Project-Id-Version: kcm_bluetooth\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-11-25 01:27+0000\n"
+"PO-Revision-Date: 2026-11-21 20:08+0500\n"
+"Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Lokalize 26.08.3\n"
+
+#, kde-format
+msgctxt "NAME OF TRANSLATORS"
+msgid "Your names"
+msgstr "Mirzobek Idiyev"
+
+#, kde-format
+msgctxt "EMAIL OF TRANSLATORS"
+msgid "Your emails"
+msgstr "idiyevmh@gmail.com"
+
+#: bluetooth.cpp:135
+#, kde-format
+msgctxt "DeviceName Network (Service)"
+msgid "%1 Network (%2)"
+msgstr "%1 tarmoği (%2)"
+
+#: bluetoothmoduledata.cpp:20
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Enable Bluetooth"
+msgstr "Bluetooth-ni yoqiş"
+
+#: ui/Device.qml:133 ui/DeviceConnectionSidebar.qml:63
+#, kde-format
+msgid "Disconnect"
+msgstr "Uziş"
+
+#: ui/Device.qml:133 ui/DeviceConnectionSidebar.qml:63
+#, kde-format
+msgid "Connect"
+msgstr "Ulaniş"
+
+#: ui/Device.qml:136
+#, kde-format
+msgid "Unblock the device first to be able to connect to it"
+msgstr "Unga ulaniş uçun avval qurilmani blokdan çiqaring"
+
+#: ui/Device.qml:157
+#, kde-format
+msgid "Type:"
+msgstr "Turi:"
+
+#: ui/Device.qml:163
+#, kde-format
+msgid "Battery:"
+msgstr "Batareya:"
+
+#: ui/Device.qml:168 ui/General.qml:49
+#, kde-format
+msgid "Address:"
+msgstr "Manzil:"
+
+#: ui/Device.qml:173
+#, kde-format
+msgid "Adapter:"
+msgstr "Adapter:"
+
+#: ui/Device.qml:179 ui/General.qml:43
+#, kde-format
+msgid "Name:"
+msgstr "Ismi:"
+
+#: ui/Device.qml:183 ui/DeviceConnectionSidebar.qml:120
+#, kde-format
+msgid "Trusted"
+msgstr "Işonçli"
+
+#: ui/Device.qml:192 ui/DeviceConnectionSidebar.qml:135
+#, kde-format
+msgid "Blocked"
+msgstr "Bloklangan"
+
+#: ui/Device.qml:198
+#, kde-format
+msgid ""
+"When enabled, all incoming connections from this device will be rejected."
+msgstr "Yoqilganda, uşbu qurilmadan barça kiruvçi ulanişlar rad etiladi."
+
+#: ui/Device.qml:204
+#, kde-format
+msgid "Send File"
+msgstr "Fayl yuboriş"
+
+#: ui/Device.qml:212
+#, kde-format
+msgid "Setup NAP Network…"
+msgstr "NAP tarmoğini sozlaş…"
+
+#: ui/Device.qml:220
+#, kde-format
+msgid "Setup DUN Network…"
+msgstr "DUN tarmoğini sozlaş…"
+
+#: ui/Device.qml:235
+#, kde-format
+msgctxt "@action:button Forget the Bluetooth device"
+msgid "Forget"
+msgstr "Unutiş"
+
+#: ui/DeviceConnectionSidebar.qml:53
+#, kde-format
+msgid "Device information"
+msgstr "Qurilma maʼlumotlari"
+
+#: ui/DeviceConnectionSidebar.qml:63
+#, kde-format
+msgid "Connecting…"
+msgstr "Ulanmoqda…"
+
+#: ui/DeviceConnectionSidebar.qml:63
+#, kde-format
+msgid "Disconnecting…"
+msgstr "Uzilmoqda…"
+
+#: ui/DeviceConnectionSidebar.qml:63
+#, kde-format
+msgid "Pair"
+msgstr "Juftlaş"
+
+#: ui/DeviceConnectionSidebar.qml:87
+#, kde-format
+msgid "Forget device"
+msgstr "Qurilmani unutiş"
+
+#: ui/DeviceConnectionSidebar.qml:98
+#, kde-format
+msgid "Are you sure you want to forget the device %1?"
+msgstr "Haqiqatan ham %1 qurilmasini unutmoqçimisiz?"
+
+#: ui/DeviceConnectionSidebar.qml:121
+#, kde-format
+msgid "Auto-accept incoming connections"
+msgstr "Kiruvçi ulanişlarni avtomatik qabul qiliş"
+
+#: ui/DeviceConnectionSidebar.qml:136
+#, kde-format
+msgid "Reject all connections from this device"
+msgstr "Uşbu qurilmadan barça ulanişlarni rad etiş"
+
+#: ui/DeviceConnectionSidebar.qml:152
+#, kde-format
+msgid "Device details"
+msgstr "Qurilma tafsilotlari"
+
+#: ui/DeviceConnectionSidebar.qml:163
+#, kde-format
+msgid "Type: %1"
+msgstr "Turi: %1"
+
+#: ui/DeviceConnectionSidebar.qml:169
+#, kde-format
+msgid "Address: %1"
+msgstr "Manzil: %1"
+
+#: ui/DeviceConnectionSidebar.qml:176
+#, kde-format
+msgid "Battery: %1"
+msgstr "Batareya: %1"
+
+#: ui/DeviceConnectionSidebar.qml:177
+#, kde-format
+msgctxt "Battery percentage level"
+msgid "%1%"
+msgstr "%1%"
+
+#: ui/DeviceConnectionSidebar.qml:183 ui/DeviceConnectionSidebar.qml:190
+#, kde-format
+msgid "Change name"
+msgstr "Nomini özgartiriş"
+
+#: ui/DeviceDelegate.qml:25
+#, kde-format
+msgid "Connected"
+msgstr "Ulangan"
+
+#: ui/DeviceDelegate.qml:31
+#, kde-format
+msgid "%1% Battery"
+msgstr "%1% batareya"
+
+#: ui/ForgetDeviceAction.qml:19
+#, kde-format
+msgctxt "@action:button %1 is the name of a Bluetooth device"
+msgid "Forget \"%1\""
+msgstr "“%1” ni unutiş"
+
+#: ui/General.qml:24
+#, kde-format
+msgid "Settings"
+msgstr "Sozlamalar"
+
+#: ui/General.qml:35
+#, kde-format
+msgid "Device:"
+msgstr "Qurilma:"
+
+#: ui/General.qml:53
+#, kde-format
+msgid "Enabled:"
+msgstr "Yoqilgan:"
+
+#: ui/General.qml:59
+#, kde-format
+msgid "Visible:"
+msgstr "Körinuvçan:"
+
+#: ui/General.qml:73
+#, kde-format
+msgid "On login:"
+msgstr "Tizimga kirişda:"
+
+#: ui/General.qml:74 ui/main_mediacenter.qml:74
+#, kde-format
+msgid "Enable Bluetooth"
+msgstr "Bluetooth-ni yoqiş"
+
+#: ui/General.qml:85
+#, kde-format
+msgid "Disable Bluetooth"
+msgstr "Bluetooth-ni öçiriş"
+
+#: ui/General.qml:96
+#, kde-format
+msgid "Restore previous status"
+msgstr "Oldingi holatni tiklaş"
+
+#: ui/General.qml:116
+#, kde-format
+msgid "When receiving files:"
+msgstr "Fayllar qabul qilinganda:"
+
+#: ui/General.qml:118
+#, kde-format
+msgid "Ask for confirmation"
+msgstr "Tasdiqlaşni söraş"
+
+#: ui/General.qml:127
+#, kde-format
+msgid "Accept for trusted devices"
+msgstr "Işonçli qurilmalar uçun qabul qiliş"
+
+#: ui/General.qml:137
+#, kde-format
+msgid "Always accept"
+msgstr "Har doim qabul qiliş"
+
+#: ui/General.qml:147
+#, kde-format
+msgid "Save files in:"
+msgstr "Fayllarni bu yerda saqlaş:"
+
+#: ui/General.qml:160 ui/General.qml:171
+#, kde-format
+msgid "Select folder"
+msgstr "Jildni tanlaş"
+
+#: ui/main.qml:34
+#, kde-format
+msgid "Pair Device…"
+msgstr "Qurilmani juftlaş…"
+
+#: ui/main.qml:41
+#, kde-format
+msgid "Configure…"
+msgstr "Sozlaş…"
+
+#: ui/main.qml:48
+#, kde-format
+msgctxt "@action: button as in, 'enable Bluetooth'"
+msgid "Enabled"
+msgstr "Yoqilgan"
+
+#: ui/main.qml:126 ui/main_mediacenter.qml:61
+#, kde-format
+msgid "No Bluetooth adapters found"
+msgstr "Bluetooth adapterlari topilmadi"
+
+#: ui/main.qml:127 ui/main_mediacenter.qml:62
+#, kde-format
+msgid "Connect an external Bluetooth adapter"
+msgstr "Taşqi Bluetooth adapterni ulang"
+
+#: ui/main.qml:136
+#, kde-format
+msgid "Bluetooth is disabled"
+msgstr "Bluetooth öçirilgan"
+
+#: ui/main.qml:142
+#, kde-format
+msgid "Enable"
+msgstr "Yoqiş"
+
+#: ui/main.qml:152
+#, kde-format
+msgid "No devices paired"
+msgstr "Juftlangan qurilmalar yöq"
+
+#: ui/main.qml:153
+#, kde-kuit-format
+msgctxt "@info"
+msgid "Click <interface>Pair Device…</interface> to pair some"
+msgstr ""
+"Ularni juftlaş uçun <interface>Qurilmani juftlaş…</interface> tugmasini "
+"bosing"
+
+#: ui/main.qml:204
+#, kde-format
+msgctxt "@action:button"
+msgid "Disconnect"
+msgstr "Uziş"
+
+#: ui/main.qml:204
+#, kde-format
+msgctxt "@action:button"
+msgid "Connect"
+msgstr "Ulaniş"
+
+#: ui/main_mediacenter.qml:20
+#, kde-format
+msgid "Bluetooth"
+msgstr "Bluetooth"
+
+#: ui/main_mediacenter.qml:92
+#, kde-format
+msgid "Paired devices"
+msgstr "Juftlangan qurilmalar"
+
+#: ui/main_mediacenter.qml:121
+#, kde-format
+msgid "Available devices"
+msgstr "Mavjud qurilmalar"
+
+#: ui/script.js:13
+#, kde-format
+msgctxt "This device is a Phone"
+msgid "Phone"
+msgstr "Telefon"
+
+#: ui/script.js:15
+#, kde-format
+msgctxt "This device is a Modem"
+msgid "Modem"
+msgstr "Modem"
+
+#: ui/script.js:17
+#, kde-format
+msgctxt "This device is a Computer"
+msgid "Computer"
+msgstr "Kompyuter"
+
+#: ui/script.js:19
+#, kde-format
+msgctxt "This device is of type Network"
+msgid "Network"
+msgstr "Tarmoq"
+
+#: ui/script.js:21
+#, kde-format
+msgctxt "This device is a Headset"
+msgid "Headset"
+msgstr "Garnitura"
+
+#: ui/script.js:23
+#, kde-format
+msgctxt "This device is a Headphones"
+msgid "Headphones"
+msgstr "Quloqçinlar"
+
+#: ui/script.js:25
+#, kde-format
+msgctxt "This device is an Audio/Video device"
+msgid "Multimedia"
+msgstr "Multimedia"
+
+#: ui/script.js:27
+#, kde-format
+msgctxt "This device is a Keyboard"
+msgid "Keyboard"
+msgstr "Tugmatag"
+
+#: ui/script.js:29
+#, kde-format
+msgctxt "This device is a Mouse"
+msgid "Mouse"
+msgstr "Siçqonça"
+
+#: ui/script.js:31
+#, kde-format
+msgctxt "This device is a Game controller"
+msgid "Game controller"
+msgstr "Öyin kontrolleri"
+
+#: ui/script.js:33
+#, kde-format
+msgctxt "This device is a Graphics Tablet (input device)"
+msgid "Tablet"
+msgstr "Planşet"
+
+#: ui/script.js:35
+#, kde-format
+msgctxt "This device is a Peripheral device"
+msgid "Peripheral"
+msgstr "Periferiya"
+
+#: ui/script.js:37
+#, kde-format
+msgctxt "This device is a Camera"
+msgid "Camera"
+msgstr "Kamera"
+
+#: ui/script.js:39
+#, kde-format
+msgctxt "This device is a Printer"
+msgid "Printer"
+msgstr "Printer"
+
+#: ui/script.js:41
+#, kde-format
+msgctxt ""
+"This device is an Imaging device (printer, scanner, camera, display, …)"
+msgid "Imaging"
+msgstr "Tasvirlaş"
+
+#: ui/script.js:43
+#, kde-format
+msgctxt "This device is a Wearable"
+msgid "Wearable"
+msgstr "Taqiladigan qurilma"
+
+#: ui/script.js:45
+#, kde-format
+msgctxt "This device is a Toy"
+msgid "Toy"
+msgstr "Öyinçoq"
+
+#: ui/script.js:47
+#, kde-format
+msgctxt "This device is a Health device"
+msgid "Health"
+msgstr "Salomatlik"
+
+#: ui/script.js:53
+#, kde-format
+msgid "File transfer"
+msgstr "Fayl uzatiş"
+
+#: ui/script.js:56
+#, kde-format
+msgid "Send file"
+msgstr "Fayl yuboriş"
+
+#: ui/script.js:59
+#, kde-format
+msgid "Input"
+msgstr "Kiritiş"
+
+#: ui/script.js:62
+#, kde-format
+msgid "Audio"
+msgstr "Audio"
+
+#: ui/script.js:65
+#, kde-format
+msgid "Network"
+msgstr "Tarmoq"
+
+#: ui/script.js:69
+#, kde-format
+msgid "Other"
+msgstr "Boşqa"
+
+#: ui/script.js:72
+#, kde-format
+msgctxt "List separator"
+msgid ", "
+msgstr ", "
