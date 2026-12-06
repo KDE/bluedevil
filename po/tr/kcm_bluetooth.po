@@ -2,21 +2,21 @@
 # This file is distributed under the same license as the bluedevil package.
 #
 # Volkan Gezer <volkangezer@gmail.com>, 2021.
-# SPDX-FileCopyrightText: 2022, 2023, 2024, 2025 Emir SARI <emir_sari@icloud.com>
+# SPDX-FileCopyrightText: 2022-2026 Emir SARI <emir_sari@icloud.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: bluedevil\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-10-13 03:21+0000\n"
-"PO-Revision-Date: 2025-12-18 14:49+0300\n"
-"Last-Translator: Emir SARI <emir_sari@îcloud.com>\n"
+"PO-Revision-Date: 2026-11-11 20:33+0300\n"
+"Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Lokalize 25.08.2\n"
+"X-Generator: Lokalize 26.08.2\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -402,21 +402,74 @@ msgctxt "List separator"
 msgid ", "
 msgstr ", "
 
+#~ msgid "Device information"
+#~ msgstr "Aygıt Bilgisi"
+
+#~ msgid "Connecting…"
+#~ msgstr "Bağlanıyor…"
+
+#~ msgid "Disconnecting…"
+#~ msgstr "Bağlantı kesiliyor…"
+
+#~ msgid "Pair"
+#~ msgstr "Eşleştir"
+
+#~ msgid "Forget device"
+#~ msgstr "Aygıtı Unut"
+
+#~ msgid "Are you sure you want to forget the device %1?"
+#~ msgstr "“%1” aygıtını unutmak istediğinizden emin misiniz?"
+
+#~ msgid "Auto-accept incoming connections"
+#~ msgstr "Gelen bağlantıları kendiliğinden kabul et"
+
+#~ msgid "Reject all connections from this device"
+#~ msgstr "Bu aygıttan gelen tüm bağlantıları reddet"
+
+#~ msgid "Device details"
+#~ msgstr "Aygıt Ayrıntıları"
+
+#~ msgid "Type: %1"
+#~ msgstr "Tür: %1"
+
+#~ msgid "Address: %1"
+#~ msgstr "Adres: %1"
+
+#~ msgid "Battery: %1"
+#~ msgstr "Pil: %1"
+
+#~ msgctxt "Battery percentage level"
+#~ msgid "%1%"
+#~ msgstr "%%1"
+
+#~ msgid "Change name"
+#~ msgstr "Adı Değiştir"
+
 #~ msgid "Connected"
 #~ msgstr "Bağlı"
+
+#~ msgctxt "@action:button"
+#~ msgid "Disconnect"
+#~ msgstr "Bağlantıyı Kes"
+
+#~ msgctxt "@action:button"
+#~ msgid "Connect"
+#~ msgstr "Bağlan"
+
+#~ msgid "Bluetooth"
+#~ msgstr "Bluetooth"
+
+#~ msgid "Paired devices"
+#~ msgstr "Eşlenmiş aygıtlar"
+
+#~ msgid "Available devices"
+#~ msgstr "Kullanılabilir aygıtlar"
 
 #~ msgid "Available"
 #~ msgstr "Kullanılabilir"
 
 #~ msgid "Forget this Device?"
 #~ msgstr "Bu Aygıtı Unut?"
-
-#~ msgid "Are you sure you want to forget \"%1\"?"
-#~ msgstr "“%1” aygıtını unutmak istediğinizden emin misiniz?"
-
-#~ msgctxt "@action:button"
-#~ msgid "Forget Device"
-#~ msgstr "Aygıtı Unut"
 
 #~ msgctxt "@action:button"
 #~ msgid "Cancel"
