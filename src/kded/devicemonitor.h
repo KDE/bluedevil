@@ -38,6 +38,7 @@ private:
     void setInitialState();
 
     void restoreState();
+    void restoreConnectedDevices();
     void restoreAdapter(BluezQt::AdapterPtr adapter);
 
     void clearPlaces();

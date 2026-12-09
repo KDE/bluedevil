@@ -85,6 +85,7 @@ void DeviceMonitor::setInitialState()
         for (BluezQt::AdapterPtr adapter : m_manager->adapters()) {
             adapter->setPowered(true);
         }
+        restoreConnectedDevices();
         // restoreAdapter() is scheduled to be called after 1 second when adapterAdded is emitted,
         // so we need to save state to make sure that adapter won't be turned off after restoreAdapter()
         saveState();
@@ -201,6 +202,11 @@ void DeviceMonitor::restoreState()
         }
     }
 
+    restoreConnectedDevices();
+}
+
+void DeviceMonitor::restoreConnectedDevices()
+{
     const QStringList &connectedDevices = GlobalSettings::connectedDevices();
 
     for (const QString &addr : connectedDevices) {
