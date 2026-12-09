@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: bluedevil\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-25 01:27+0000\n"
+"POT-Creation-Date: 2026-12-09 01:08+0000\n"
 "PO-Revision-Date: 2026-11-13 02:44+0100\n"
 "Last-Translator: Temuri Doghonadze <temuri.doghonadze@gmail.com>\n"
 "Language-Team: Georgian <kde-i18n-doc@kde.org>\n"
@@ -40,80 +40,98 @@ msgctxt "@info:tooltip"
 msgid "Enable Bluetooth"
 msgstr "ბლუთუზის ჩართვა"
 
-#: ui/Device.qml:133 ui/DeviceConnectionSidebar.qml:63
-#, kde-format
+#: ui/Device.qml:132
+#, fuzzy, kde-format
+#| msgid "Disconnect"
+msgctxt "@action:button disconnect from device"
 msgid "Disconnect"
 msgstr "გათიშვა"
 
-#: ui/Device.qml:133 ui/DeviceConnectionSidebar.qml:63
-#, kde-format
+#: ui/Device.qml:133
+#, fuzzy, kde-format
+#| msgid "Connect"
+msgctxt "@action:button connect to device"
 msgid "Connect"
 msgstr "დაკავშირება"
 
-#: ui/Device.qml:136
-#, kde-format
+#: ui/Device.qml:154
+#, fuzzy, kde-format
+#| msgid "Unblock the device first to be able to connect to it"
+msgctxt "@info:tooltip"
 msgid "Unblock the device first to be able to connect to it"
 msgstr "ჯერ განბლოკეთ მოწყობილობა, რომ შეძლოთ, დაუკავშირდეთ მას"
 
-#: ui/Device.qml:157
-#, kde-format
+#: ui/Device.qml:161
+#, fuzzy, kde-format
+#| msgid "Type:"
+msgctxt "@label type of device"
 msgid "Type:"
 msgstr "ტიპი:"
 
-#: ui/Device.qml:163
-#, kde-format
+#: ui/Device.qml:167
+#, fuzzy, kde-format
+#| msgid "Battery:"
+msgctxt "@label battery charge percentage of connected device"
 msgid "Battery:"
 msgstr "ელემენტი:"
 
-#: ui/Device.qml:168 ui/General.qml:49
-#, kde-format
+#: ui/Device.qml:174
+#, fuzzy, kde-format
+#| msgid "Address:"
+msgctxt "@label bluetooth adddess of connected device"
 msgid "Address:"
 msgstr "მისამართი:"
 
-#: ui/Device.qml:173
-#, kde-format
+#: ui/Device.qml:180
+#, fuzzy, kde-format
+#| msgid "Adapter:"
+msgctxt "@label name of the adapter used to connect to device"
 msgid "Adapter:"
 msgstr "ადაპტერი:"
 
-#: ui/Device.qml:179 ui/General.qml:43
-#, kde-format
+#: ui/Device.qml:189
+#, fuzzy, kde-format
+#| msgid "Name:"
+msgctxt "@label:textbox name of connected device, editable"
 msgid "Name:"
 msgstr "სახელი:"
 
-#: ui/Device.qml:183 ui/DeviceConnectionSidebar.qml:120
-#, kde-format
-msgid "Trusted"
-msgstr "სანდო"
+#: ui/Device.qml:194
+#, fuzzy, kde-format
+#| msgid "Forget this Device?"
+msgctxt "@option:check switch, is device trusted"
+msgid "Trust this device"
+msgstr "დავივიწყო ეს მოწყობილობა?"
 
-#: ui/Device.qml:192 ui/DeviceConnectionSidebar.qml:135
-#, kde-format
-msgid "Blocked"
-msgstr "დაბლოკილია"
+#: ui/Device.qml:201
+#, fuzzy, kde-format
+#| msgid "Auto-accept incoming connections"
+msgctxt "@option:check switch, is device blocked"
+msgid "Block all incoming connections"
+msgstr "შემომავალი კავშირების ავტოდასტური"
 
-#: ui/Device.qml:198
-#, kde-format
-msgid ""
-"When enabled, all incoming connections from this device will be rejected."
-msgstr ""
-"როცა ჩართულია, ყველა შემომავალი მიერთება დაბლოკილი მოწყობილობიდან "
-"დაუყოვნებლივ უარყოფილი იქნება."
-
-#: ui/Device.qml:204
-#, kde-format
+#: ui/Device.qml:214
+#, fuzzy, kde-format
+#| msgid "Send File"
+msgctxt "@action:button, send file to this device"
 msgid "Send File"
 msgstr "ფაილის გაგზავნა"
 
-#: ui/Device.qml:212
-#, kde-format
+#: ui/Device.qml:223
+#, fuzzy, kde-format
+#| msgid "Setup NAP Network…"
+msgctxt "@action:button"
 msgid "Setup NAP Network…"
 msgstr "NAP ქსელის მორგება…"
 
-#: ui/Device.qml:220
-#, kde-format
+#: ui/Device.qml:233
+#, fuzzy, kde-format
+#| msgid "Setup DUN Network…"
+msgctxt "@action:button"
 msgid "Setup DUN Network…"
 msgstr "DUN ქსელის მორგება…"
 
-#: ui/Device.qml:235
+#: ui/Device.qml:245
 #, kde-format
 msgctxt "@action:button Forget the Bluetooth device"
 msgid "Forget"
@@ -136,8 +154,18 @@ msgstr "მიმდინარეობს გათიშვა…"
 
 #: ui/DeviceConnectionSidebar.qml:63
 #, kde-format
+msgid "Disconnect"
+msgstr "გათიშვა"
+
+#: ui/DeviceConnectionSidebar.qml:63
+#, kde-format
 msgid "Pair"
 msgstr "წყვილი"
+
+#: ui/DeviceConnectionSidebar.qml:63
+#, kde-format
+msgid "Connect"
+msgstr "დაკავშირება"
 
 #: ui/DeviceConnectionSidebar.qml:87
 #, kde-format
@@ -149,10 +177,20 @@ msgstr "მოწყობილობის დავიწყება"
 msgid "Are you sure you want to forget the device %1?"
 msgstr "მართლა გსურთ, დაივიწყოთ მოწყობილობა %1?"
 
+#: ui/DeviceConnectionSidebar.qml:120
+#, kde-format
+msgid "Trusted"
+msgstr "სანდო"
+
 #: ui/DeviceConnectionSidebar.qml:121
 #, kde-format
 msgid "Auto-accept incoming connections"
 msgstr "შემომავალი კავშირების ავტოდასტური"
+
+#: ui/DeviceConnectionSidebar.qml:135
+#, kde-format
+msgid "Blocked"
+msgstr "დაბლოკილია"
 
 #: ui/DeviceConnectionSidebar.qml:136
 #, kde-format
@@ -207,72 +245,120 @@ msgid "Forget \"%1\""
 msgstr "\"%1\"-ის დავიწყება"
 
 #: ui/General.qml:24
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Settings"
+msgctxt "@title:window page title"
 msgid "Settings"
 msgstr "მორგება"
 
-#: ui/General.qml:35
-#, kde-format
+#: ui/General.qml:34
+#, fuzzy, kde-format
+#| msgid "Device:"
+msgctxt "@label:listbox device selector in case of multiple bt adapter"
 msgid "Device:"
 msgstr "მოწყობიობა:"
 
-#: ui/General.qml:53
-#, kde-format
-msgid "Enabled:"
-msgstr "ჩართულია:"
+#: ui/General.qml:42
+#, fuzzy, kde-format
+#| msgid "Name:"
+msgctxt "@label:textbox editable name of the selected device (adapter)"
+msgid "Name:"
+msgstr "სახელი:"
 
-#: ui/General.qml:59
+#: ui/General.qml:49
+#, fuzzy, kde-format
+#| msgid "Address:"
+msgctxt "@info bluetooth address of the selected device (adapter)"
+msgid "Address:"
+msgstr "მისამართი:"
+
+#: ui/General.qml:56
+#, fuzzy, kde-format
+#| msgid "Available devices"
+msgctxt "@option:check switch"
+msgid "Enable device"
+msgstr "ხელმისაწვდომი მოწყობილობები"
+
+#: ui/General.qml:63
 #, kde-format
-msgid "Visible:"
-msgstr "ხილული:"
+msgctxt "@option:check switch"
+msgid "Make visible to other devices"
+msgstr ""
 
 #: ui/General.qml:73
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "On login:"
+msgctxt "@title:group completes e.g. … Enable Bluetooth"
 msgid "On login:"
 msgstr "შესვლისას:"
 
-#: ui/General.qml:74 ui/main_mediacenter.qml:74
-#, kde-format
+#: ui/General.qml:75
+#, fuzzy, kde-format
+#| msgid "Enable Bluetooth"
+msgctxt "@option:radio completes On login: …"
 msgid "Enable Bluetooth"
 msgstr "ბლუთუზის ჩართვა"
 
-#: ui/General.qml:85
-#, kde-format
+#: ui/General.qml:88
+#, fuzzy, kde-format
+#| msgid "Disable Bluetooth"
+msgctxt "@option:radio completes On login: …"
 msgid "Disable Bluetooth"
 msgstr "ბლუთუზის გამორთვა"
 
-#: ui/General.qml:96
-#, kde-format
+#: ui/General.qml:101
+#, fuzzy, kde-format
+#| msgid "Restore previous status"
+msgctxt "@option:radio completes On login: …"
 msgid "Restore previous status"
 msgstr "წინა მდგომარეობის აღდგენა"
 
-#: ui/General.qml:116
-#, kde-format
+#: ui/General.qml:117
+#, fuzzy, kde-format
+#| msgid "When receiving files:"
+msgctxt "@title:group completes e.g. … Ask for confirmation"
 msgid "When receiving files:"
 msgstr "ფაილების მიღებისას:"
 
-#: ui/General.qml:118
-#, kde-format
+#: ui/General.qml:120
+#, fuzzy, kde-format
+#| msgid "Ask for confirmation"
+msgctxt "@option:radio completes When receiving files:…"
 msgid "Ask for confirmation"
 msgstr "დადასტურების მოთხოვნა"
 
-#: ui/General.qml:127
-#, kde-format
+#: ui/General.qml:130
+#, fuzzy, kde-format
+#| msgid "Accept for trusted devices"
+msgctxt "@option:radio completes When receiving files:…"
 msgid "Accept for trusted devices"
 msgstr "დადასტურება სანდო მოწყობილობებიდან"
 
-#: ui/General.qml:137
-#, kde-format
+#: ui/General.qml:141
+#, fuzzy, kde-format
+#| msgid "Always accept"
+msgctxt "@option:radio completes When receiving files:…"
 msgid "Always accept"
 msgstr "ყოველთვის მიღება"
 
-#: ui/General.qml:147
-#, kde-format
+#: ui/General.qml:151
+#, fuzzy, kde-format
+#| msgid "Save files in:"
+msgctxt "@label:textbox"
 msgid "Save files in:"
 msgstr "ფაილების შენახვა:"
 
-#: ui/General.qml:160 ui/General.qml:171
-#, kde-format
+#: ui/General.qml:165
+#, fuzzy, kde-format
+#| msgid "Select folder"
+msgctxt "@action:button tooltip/accessible only"
+msgid "Select folder"
+msgstr "საქაღალდეს არჩევა"
+
+#: ui/General.qml:179
+#, fuzzy, kde-format
+#| msgid "Select folder"
+msgctxt "@title:window dialog title"
 msgid "Select folder"
 msgstr "საქაღალდეს არჩევა"
 
@@ -341,6 +427,11 @@ msgstr "დაკავშირება"
 #, kde-format
 msgid "Bluetooth"
 msgstr "ბლუთუზი"
+
+#: ui/main_mediacenter.qml:74
+#, kde-format
+msgid "Enable Bluetooth"
+msgstr "ბლუთუზის ჩართვა"
 
 #: ui/main_mediacenter.qml:92
 #, kde-format
@@ -497,14 +588,23 @@ msgctxt "List separator"
 msgid ", "
 msgstr ", "
 
+#~ msgid ""
+#~ "When enabled, all incoming connections from this device will be rejected."
+#~ msgstr ""
+#~ "როცა ჩართულია, ყველა შემომავალი მიერთება დაბლოკილი მოწყობილობიდან "
+#~ "დაუყოვნებლივ უარყოფილი იქნება."
+
+#~ msgid "Enabled:"
+#~ msgstr "ჩართულია:"
+
+#~ msgid "Visible:"
+#~ msgstr "ხილული:"
+
 #~ msgid "%1%"
 #~ msgstr "%1%"
 
 #~ msgid "Available"
 #~ msgstr "ხელმისაწვდომია"
-
-#~ msgid "Forget this Device?"
-#~ msgstr "დავივიწყო ეს მოწყობილობა?"
 
 #~ msgctxt "@action:button"
 #~ msgid "Cancel"

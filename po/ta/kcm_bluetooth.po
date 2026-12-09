@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: bluedevil\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-25 01:27+0000\n"
+"POT-Creation-Date: 2026-12-09 01:08+0000\n"
 "PO-Revision-Date: 2025-08-10 19:52+0530\n"
 "Last-Translator: Kishore G <kishore96@gmail.com>\n"
 "Language-Team: Tamil <kde-l10n-ta@kde.org>\n"
@@ -39,81 +39,97 @@ msgctxt "@info:tooltip"
 msgid "Enable Bluetooth"
 msgstr "ஊடலையை இயக்கு"
 
-#: ui/Device.qml:133 ui/DeviceConnectionSidebar.qml:63
-#, kde-format
+#: ui/Device.qml:132
+#, fuzzy, kde-format
+#| msgid "Disconnect"
+msgctxt "@action:button disconnect from device"
 msgid "Disconnect"
 msgstr "இணைப்பை துண்டி"
 
-#: ui/Device.qml:133 ui/DeviceConnectionSidebar.qml:63
-#, kde-format
+#: ui/Device.qml:133
+#, fuzzy, kde-format
+#| msgid "Connect"
+msgctxt "@action:button connect to device"
 msgid "Connect"
 msgstr "இணை "
 
-#: ui/Device.qml:136
-#, kde-format
+#: ui/Device.qml:154
+#, fuzzy, kde-format
+#| msgid "Unblock the device first to be able to connect to it"
+msgctxt "@info:tooltip"
 msgid "Unblock the device first to be able to connect to it"
 msgstr "சாதனத்துடன் இணைய அதைத் தடுத்ததைத் திரும்பப்பெறவும்"
 
-#: ui/Device.qml:157
-#, kde-format
+#: ui/Device.qml:161
+#, fuzzy, kde-format
+#| msgid "Type:"
+msgctxt "@label type of device"
 msgid "Type:"
 msgstr "வகை:"
 
-#: ui/Device.qml:163
-#, kde-format
+#: ui/Device.qml:167
+#, fuzzy, kde-format
+#| msgid "Battery:"
+msgctxt "@label battery charge percentage of connected device"
 msgid "Battery:"
 msgstr "மின்கலம்:"
 
-#: ui/Device.qml:168 ui/General.qml:49
-#, kde-format
+#: ui/Device.qml:174
+#, fuzzy, kde-format
+#| msgid "Address:"
+msgctxt "@label bluetooth adddess of connected device"
 msgid "Address:"
 msgstr "முகவரி:"
 
-#: ui/Device.qml:173
-#, kde-format
+#: ui/Device.qml:180
+#, fuzzy, kde-format
+#| msgid "Adapter:"
+msgctxt "@label name of the adapter used to connect to device"
 msgid "Adapter:"
 msgstr "செருகி"
 
-#: ui/Device.qml:179 ui/General.qml:43
-#, kde-format
+#: ui/Device.qml:189
+#, fuzzy, kde-format
+#| msgid "Name:"
+msgctxt "@label:textbox name of connected device, editable"
 msgid "Name:"
 msgstr "பெயர்:"
 
-#: ui/Device.qml:183 ui/DeviceConnectionSidebar.qml:120
-#, kde-format
-msgid "Trusted"
-msgstr "நம்பகமானது"
-
-#: ui/Device.qml:192 ui/DeviceConnectionSidebar.qml:135
-#, kde-format
-msgid "Blocked"
-msgstr "தடுக்கப்பட்டது"
-
-#: ui/Device.qml:198
+#: ui/Device.qml:194
 #, fuzzy, kde-format
-#| msgid ""
-#| "Any incoming connections from a blocked device will be immediately "
-#| "rejected."
-msgid ""
-"When enabled, all incoming connections from this device will be rejected."
-msgstr "தடுக்கப்பட்டுள்ள சாதனத்திலிருந்து உள்வரும் இணைப்புக் கோரிக்கைகள் தானாக மறுக்கப்படும்."
+#| msgid "Forget this Device?"
+msgctxt "@option:check switch, is device trusted"
+msgid "Trust this device"
+msgstr "இந்த சாதனத்தை மறந்திடலாமா?"
 
-#: ui/Device.qml:204
+#: ui/Device.qml:201
 #, kde-format
+msgctxt "@option:check switch, is device blocked"
+msgid "Block all incoming connections"
+msgstr ""
+
+#: ui/Device.qml:214
+#, fuzzy, kde-format
+#| msgid "Send File"
+msgctxt "@action:button, send file to this device"
 msgid "Send File"
 msgstr "கோப்பை அனுப்பு"
 
-#: ui/Device.qml:212
-#, kde-format
+#: ui/Device.qml:223
+#, fuzzy, kde-format
+#| msgid "Setup NAP Network…"
+msgctxt "@action:button"
 msgid "Setup NAP Network…"
 msgstr "NAP பிணையத்தை அமை…"
 
-#: ui/Device.qml:220
-#, kde-format
+#: ui/Device.qml:233
+#, fuzzy, kde-format
+#| msgid "Setup DUN Network…"
+msgctxt "@action:button"
 msgid "Setup DUN Network…"
 msgstr "DUN பிணையத்தை அமை…"
 
-#: ui/Device.qml:235
+#: ui/Device.qml:245
 #, kde-format
 msgctxt "@action:button Forget the Bluetooth device"
 msgid "Forget"
@@ -138,8 +154,18 @@ msgstr "இணைப்பை துண்டி"
 
 #: ui/DeviceConnectionSidebar.qml:63
 #, kde-format
+msgid "Disconnect"
+msgstr "இணைப்பை துண்டி"
+
+#: ui/DeviceConnectionSidebar.qml:63
+#, kde-format
 msgid "Pair"
 msgstr ""
+
+#: ui/DeviceConnectionSidebar.qml:63
+#, kde-format
+msgid "Connect"
+msgstr "இணை "
 
 #: ui/DeviceConnectionSidebar.qml:87
 #, fuzzy, kde-format
@@ -154,10 +180,20 @@ msgstr "சாதனத்தை மற"
 msgid "Are you sure you want to forget the device %1?"
 msgstr "\"%1\" எனும் சாதனத்தை உறுதியாக மறந்திடலாமா?"
 
+#: ui/DeviceConnectionSidebar.qml:120
+#, kde-format
+msgid "Trusted"
+msgstr "நம்பகமானது"
+
 #: ui/DeviceConnectionSidebar.qml:121
 #, kde-format
 msgid "Auto-accept incoming connections"
 msgstr ""
+
+#: ui/DeviceConnectionSidebar.qml:135
+#, kde-format
+msgid "Blocked"
+msgstr "தடுக்கப்பட்டது"
 
 #: ui/DeviceConnectionSidebar.qml:136
 #, fuzzy, kde-format
@@ -219,72 +255,120 @@ msgid "Forget \"%1\""
 msgstr "\"%1\" தனை மறந்திடு"
 
 #: ui/General.qml:24
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Settings"
+msgctxt "@title:window page title"
 msgid "Settings"
 msgstr "அமைப்புகள்"
 
-#: ui/General.qml:35
-#, kde-format
+#: ui/General.qml:34
+#, fuzzy, kde-format
+#| msgid "Device:"
+msgctxt "@label:listbox device selector in case of multiple bt adapter"
 msgid "Device:"
 msgstr "சாதனம்:"
 
-#: ui/General.qml:53
-#, kde-format
-msgid "Enabled:"
-msgstr "இயக்கப்பட்டதா:"
+#: ui/General.qml:42
+#, fuzzy, kde-format
+#| msgid "Name:"
+msgctxt "@label:textbox editable name of the selected device (adapter)"
+msgid "Name:"
+msgstr "பெயர்:"
 
-#: ui/General.qml:59
+#: ui/General.qml:49
+#, fuzzy, kde-format
+#| msgid "Address:"
+msgctxt "@info bluetooth address of the selected device (adapter)"
+msgid "Address:"
+msgstr "முகவரி:"
+
+#: ui/General.qml:56
+#, fuzzy, kde-format
+#| msgid "Available"
+msgctxt "@option:check switch"
+msgid "Enable device"
+msgstr "கிடைக்கிறது"
+
+#: ui/General.qml:63
 #, kde-format
-msgid "Visible:"
-msgstr "தெரிகிறதா:"
+msgctxt "@option:check switch"
+msgid "Make visible to other devices"
+msgstr ""
 
 #: ui/General.qml:73
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "On login:"
+msgctxt "@title:group completes e.g. … Enable Bluetooth"
 msgid "On login:"
 msgstr "நுழையும்போது:"
 
-#: ui/General.qml:74 ui/main_mediacenter.qml:74
-#, kde-format
+#: ui/General.qml:75
+#, fuzzy, kde-format
+#| msgid "Enable Bluetooth"
+msgctxt "@option:radio completes On login: …"
 msgid "Enable Bluetooth"
 msgstr "ஊடலையை இயக்கு"
 
-#: ui/General.qml:85
-#, kde-format
+#: ui/General.qml:88
+#, fuzzy, kde-format
+#| msgid "Disable Bluetooth"
+msgctxt "@option:radio completes On login: …"
 msgid "Disable Bluetooth"
 msgstr "ஊடலையை முடக்கு"
 
-#: ui/General.qml:96
-#, kde-format
+#: ui/General.qml:101
+#, fuzzy, kde-format
+#| msgid "Restore previous status"
+msgctxt "@option:radio completes On login: …"
 msgid "Restore previous status"
 msgstr "முந்தைய நிலையை மீட்டமை"
 
-#: ui/General.qml:116
-#, kde-format
+#: ui/General.qml:117
+#, fuzzy, kde-format
+#| msgid "When receiving files:"
+msgctxt "@title:group completes e.g. … Ask for confirmation"
 msgid "When receiving files:"
 msgstr "கோப்புகளை பெறும்போது:"
 
-#: ui/General.qml:118
-#, kde-format
+#: ui/General.qml:120
+#, fuzzy, kde-format
+#| msgid "Ask for confirmation"
+msgctxt "@option:radio completes When receiving files:…"
 msgid "Ask for confirmation"
 msgstr "உறுதிப்படுத்து"
 
-#: ui/General.qml:127
-#, kde-format
+#: ui/General.qml:130
+#, fuzzy, kde-format
+#| msgid "Accept for trusted devices"
+msgctxt "@option:radio completes When receiving files:…"
 msgid "Accept for trusted devices"
 msgstr "நம்பகமான சாதனங்களிலிருந்து ஏற்றுக்கொள்"
 
-#: ui/General.qml:137
-#, kde-format
+#: ui/General.qml:141
+#, fuzzy, kde-format
+#| msgid "Always accept"
+msgctxt "@option:radio completes When receiving files:…"
 msgid "Always accept"
 msgstr "எப்போதும் ஏற்றுக்கொள்"
 
-#: ui/General.qml:147
-#, kde-format
+#: ui/General.qml:151
+#, fuzzy, kde-format
+#| msgid "Save files in:"
+msgctxt "@label:textbox"
 msgid "Save files in:"
 msgstr "கோப்புகளை இங்கு சேமி:"
 
-#: ui/General.qml:160 ui/General.qml:171
-#, kde-format
+#: ui/General.qml:165
+#, fuzzy, kde-format
+#| msgid "Select folder"
+msgctxt "@action:button tooltip/accessible only"
+msgid "Select folder"
+msgstr "அடைவைத் தேர்ந்தெடு"
+
+#: ui/General.qml:179
+#, fuzzy, kde-format
+#| msgid "Select folder"
+msgctxt "@title:window dialog title"
 msgid "Select folder"
 msgstr "அடைவைத் தேர்ந்தெடு"
 
@@ -354,6 +438,11 @@ msgstr "இணை "
 #, fuzzy, kde-format
 #| msgid "Enable Bluetooth"
 msgid "Bluetooth"
+msgstr "ஊடலையை இயக்கு"
+
+#: ui/main_mediacenter.qml:74
+#, kde-format
+msgid "Enable Bluetooth"
 msgstr "ஊடலையை இயக்கு"
 
 #: ui/main_mediacenter.qml:92
@@ -513,14 +602,26 @@ msgctxt "List separator"
 msgid ", "
 msgstr ", "
 
+#, fuzzy
+#~| msgid ""
+#~| "Any incoming connections from a blocked device will be immediately "
+#~| "rejected."
+#~ msgid ""
+#~ "When enabled, all incoming connections from this device will be rejected."
+#~ msgstr ""
+#~ "தடுக்கப்பட்டுள்ள சாதனத்திலிருந்து உள்வரும் இணைப்புக் கோரிக்கைகள் தானாக மறுக்கப்படும்."
+
+#~ msgid "Enabled:"
+#~ msgstr "இயக்கப்பட்டதா:"
+
+#~ msgid "Visible:"
+#~ msgstr "தெரிகிறதா:"
+
 #~ msgid "%1%"
 #~ msgstr "%1%"
 
 #~ msgid "Available"
 #~ msgstr "கிடைக்கிறது"
-
-#~ msgid "Forget this Device?"
-#~ msgstr "இந்த சாதனத்தை மறந்திடலாமா?"
 
 #~ msgctxt "@action:button"
 #~ msgid "Cancel"

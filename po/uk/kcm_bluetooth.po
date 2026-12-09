@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kcm_bluetooth\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-25 01:27+0000\n"
+"POT-Creation-Date: 2026-12-09 01:08+0000\n"
 "PO-Revision-Date: 2026-11-11 16:57+0200\n"
 "Last-Translator: Yuri Chornoivan <yurchor@ukr.net>\n"
 "Language-Team: Ukrainian <trans-uk@lists.fedoraproject.org>\n"
@@ -42,81 +42,100 @@ msgctxt "@info:tooltip"
 msgid "Enable Bluetooth"
 msgstr "Увімкнути Bluetooth"
 
-#: ui/Device.qml:133 ui/DeviceConnectionSidebar.qml:63
-#, kde-format
+#: ui/Device.qml:132
+#, fuzzy, kde-format
+#| msgid "Disconnect"
+msgctxt "@action:button disconnect from device"
 msgid "Disconnect"
 msgstr "Від’єднатися"
 
-#: ui/Device.qml:133 ui/DeviceConnectionSidebar.qml:63
-#, kde-format
+#: ui/Device.qml:133
+#, fuzzy, kde-format
+#| msgid "Connect"
+msgctxt "@action:button connect to device"
 msgid "Connect"
 msgstr "З'єднатися"
 
-#: ui/Device.qml:136
-#, kde-format
+#: ui/Device.qml:154
+#, fuzzy, kde-format
+#| msgid "Unblock the device first to be able to connect to it"
+msgctxt "@info:tooltip"
 msgid "Unblock the device first to be able to connect to it"
 msgstr ""
 "Щоб мати змогу встановити з'єднання із пристроєм, слід спочатку його "
 "розблокувати"
 
-#: ui/Device.qml:157
-#, kde-format
+#: ui/Device.qml:161
+#, fuzzy, kde-format
+#| msgid "Type:"
+msgctxt "@label type of device"
 msgid "Type:"
 msgstr "Тип:"
 
-#: ui/Device.qml:163
-#, kde-format
+#: ui/Device.qml:167
+#, fuzzy, kde-format
+#| msgid "Battery:"
+msgctxt "@label battery charge percentage of connected device"
 msgid "Battery:"
 msgstr "Акумулятор:"
 
-#: ui/Device.qml:168 ui/General.qml:49
-#, kde-format
+#: ui/Device.qml:174
+#, fuzzy, kde-format
+#| msgid "Address:"
+msgctxt "@label bluetooth adddess of connected device"
 msgid "Address:"
 msgstr "Адреса:"
 
-#: ui/Device.qml:173
-#, kde-format
+#: ui/Device.qml:180
+#, fuzzy, kde-format
+#| msgid "Adapter:"
+msgctxt "@label name of the adapter used to connect to device"
 msgid "Adapter:"
 msgstr "Адаптер:"
 
-#: ui/Device.qml:179 ui/General.qml:43
-#, kde-format
+#: ui/Device.qml:189
+#, fuzzy, kde-format
+#| msgid "Name:"
+msgctxt "@label:textbox name of connected device, editable"
 msgid "Name:"
 msgstr "Назва:"
 
-#: ui/Device.qml:183 ui/DeviceConnectionSidebar.qml:120
-#, kde-format
-msgid "Trusted"
-msgstr "Довірений"
+#: ui/Device.qml:194
+#, fuzzy, kde-format
+#| msgid "Forget this Device?"
+msgctxt "@option:check switch, is device trusted"
+msgid "Trust this device"
+msgstr "Забути про цей пристрій?"
 
-#: ui/Device.qml:192 ui/DeviceConnectionSidebar.qml:135
-#, kde-format
-msgid "Blocked"
-msgstr "Заблокований"
+#: ui/Device.qml:201
+#, fuzzy, kde-format
+#| msgid "Auto-accept incoming connections"
+msgctxt "@option:check switch, is device blocked"
+msgid "Block all incoming connections"
+msgstr "Автоматично приймати вхідні з'єднання"
 
-#: ui/Device.qml:198
-#, kde-format
-msgid ""
-"When enabled, all incoming connections from this device will be rejected."
-msgstr ""
-"Якщо позначено, в усіх вхідних з'єднаннях з цього пристрою буде відмовлено."
-
-#: ui/Device.qml:204
-#, kde-format
+#: ui/Device.qml:214
+#, fuzzy, kde-format
+#| msgid "Send File"
+msgctxt "@action:button, send file to this device"
 msgid "Send File"
 msgstr "Надіслати файл"
 
-#: ui/Device.qml:212
-#, kde-format
+#: ui/Device.qml:223
+#, fuzzy, kde-format
+#| msgid "Setup NAP Network…"
+msgctxt "@action:button"
 msgid "Setup NAP Network…"
 msgstr "Налаштувати мережу NAP…"
 
-#: ui/Device.qml:220
-#, kde-format
+#: ui/Device.qml:233
+#, fuzzy, kde-format
+#| msgid "Setup DUN Network…"
+msgctxt "@action:button"
 msgid "Setup DUN Network…"
 msgstr "Налаштувати мережу DUN…"
 
-#: ui/Device.qml:235
+#: ui/Device.qml:245
 #, kde-format
 msgctxt "@action:button Forget the Bluetooth device"
 msgid "Forget"
@@ -139,8 +158,18 @@ msgstr "Від'єднання…"
 
 #: ui/DeviceConnectionSidebar.qml:63
 #, kde-format
+msgid "Disconnect"
+msgstr "Від’єднатися"
+
+#: ui/DeviceConnectionSidebar.qml:63
+#, kde-format
 msgid "Pair"
 msgstr "Пов'язати"
+
+#: ui/DeviceConnectionSidebar.qml:63
+#, kde-format
+msgid "Connect"
+msgstr "З'єднатися"
 
 #: ui/DeviceConnectionSidebar.qml:87
 #, kde-format
@@ -152,10 +181,20 @@ msgstr "Забути пристрій"
 msgid "Are you sure you want to forget the device %1?"
 msgstr "Ви справді хочете, щоб система забула про пристрій %1?"
 
+#: ui/DeviceConnectionSidebar.qml:120
+#, kde-format
+msgid "Trusted"
+msgstr "Довірений"
+
 #: ui/DeviceConnectionSidebar.qml:121
 #, kde-format
 msgid "Auto-accept incoming connections"
 msgstr "Автоматично приймати вхідні з'єднання"
+
+#: ui/DeviceConnectionSidebar.qml:135
+#, kde-format
+msgid "Blocked"
+msgstr "Заблокований"
 
 #: ui/DeviceConnectionSidebar.qml:136
 #, kde-format
@@ -210,72 +249,120 @@ msgid "Forget \"%1\""
 msgstr "Забути про «%1»"
 
 #: ui/General.qml:24
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Settings"
+msgctxt "@title:window page title"
 msgid "Settings"
 msgstr "Параметри"
 
-#: ui/General.qml:35
-#, kde-format
+#: ui/General.qml:34
+#, fuzzy, kde-format
+#| msgid "Device:"
+msgctxt "@label:listbox device selector in case of multiple bt adapter"
 msgid "Device:"
 msgstr "Пристрій:"
 
-#: ui/General.qml:53
-#, kde-format
-msgid "Enabled:"
-msgstr "Увімкнено:"
+#: ui/General.qml:42
+#, fuzzy, kde-format
+#| msgid "Name:"
+msgctxt "@label:textbox editable name of the selected device (adapter)"
+msgid "Name:"
+msgstr "Назва:"
 
-#: ui/General.qml:59
+#: ui/General.qml:49
+#, fuzzy, kde-format
+#| msgid "Address:"
+msgctxt "@info bluetooth address of the selected device (adapter)"
+msgid "Address:"
+msgstr "Адреса:"
+
+#: ui/General.qml:56
+#, fuzzy, kde-format
+#| msgid "Available devices"
+msgctxt "@option:check switch"
+msgid "Enable device"
+msgstr "Доступні пристрої"
+
+#: ui/General.qml:63
 #, kde-format
-msgid "Visible:"
-msgstr "Видимий:"
+msgctxt "@option:check switch"
+msgid "Make visible to other devices"
+msgstr ""
 
 #: ui/General.qml:73
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "On login:"
+msgctxt "@title:group completes e.g. … Enable Bluetooth"
 msgid "On login:"
 msgstr "При вході:"
 
-#: ui/General.qml:74 ui/main_mediacenter.qml:74
-#, kde-format
+#: ui/General.qml:75
+#, fuzzy, kde-format
+#| msgid "Enable Bluetooth"
+msgctxt "@option:radio completes On login: …"
 msgid "Enable Bluetooth"
 msgstr "Увімкнути Bluetooth"
 
-#: ui/General.qml:85
-#, kde-format
+#: ui/General.qml:88
+#, fuzzy, kde-format
+#| msgid "Disable Bluetooth"
+msgctxt "@option:radio completes On login: …"
 msgid "Disable Bluetooth"
 msgstr "Вимкнути Bluetooth"
 
-#: ui/General.qml:96
-#, kde-format
+#: ui/General.qml:101
+#, fuzzy, kde-format
+#| msgid "Restore previous status"
+msgctxt "@option:radio completes On login: …"
 msgid "Restore previous status"
 msgstr "Відновлювати попередній стан"
 
-#: ui/General.qml:116
-#, kde-format
+#: ui/General.qml:117
+#, fuzzy, kde-format
+#| msgid "When receiving files:"
+msgctxt "@title:group completes e.g. … Ask for confirmation"
 msgid "When receiving files:"
 msgstr "При отриманні файлів:"
 
-#: ui/General.qml:118
-#, kde-format
+#: ui/General.qml:120
+#, fuzzy, kde-format
+#| msgid "Ask for confirmation"
+msgctxt "@option:radio completes When receiving files:…"
 msgid "Ask for confirmation"
 msgstr "Просити підтвердження"
 
-#: ui/General.qml:127
-#, kde-format
+#: ui/General.qml:130
+#, fuzzy, kde-format
+#| msgid "Accept for trusted devices"
+msgctxt "@option:radio completes When receiving files:…"
 msgid "Accept for trusted devices"
 msgstr "Приймати для довірених пристроїв"
 
-#: ui/General.qml:137
-#, kde-format
+#: ui/General.qml:141
+#, fuzzy, kde-format
+#| msgid "Always accept"
+msgctxt "@option:radio completes When receiving files:…"
 msgid "Always accept"
 msgstr "Завжди приймати"
 
-#: ui/General.qml:147
-#, kde-format
+#: ui/General.qml:151
+#, fuzzy, kde-format
+#| msgid "Save files in:"
+msgctxt "@label:textbox"
 msgid "Save files in:"
 msgstr "Зберігати файли до:"
 
-#: ui/General.qml:160 ui/General.qml:171
-#, kde-format
+#: ui/General.qml:165
+#, fuzzy, kde-format
+#| msgid "Select folder"
+msgctxt "@action:button tooltip/accessible only"
+msgid "Select folder"
+msgstr "Вибрати теку"
+
+#: ui/General.qml:179
+#, fuzzy, kde-format
+#| msgid "Select folder"
+msgctxt "@title:window dialog title"
 msgid "Select folder"
 msgstr "Вибрати теку"
 
@@ -344,6 +431,11 @@ msgstr "З'єднатися"
 #, kde-format
 msgid "Bluetooth"
 msgstr "Bluetooth"
+
+#: ui/main_mediacenter.qml:74
+#, kde-format
+msgid "Enable Bluetooth"
+msgstr "Увімкнути Bluetooth"
 
 #: ui/main_mediacenter.qml:92
 #, kde-format
@@ -500,14 +592,23 @@ msgctxt "List separator"
 msgid ", "
 msgstr ", "
 
+#~ msgid ""
+#~ "When enabled, all incoming connections from this device will be rejected."
+#~ msgstr ""
+#~ "Якщо позначено, в усіх вхідних з'єднаннях з цього пристрою буде "
+#~ "відмовлено."
+
+#~ msgid "Enabled:"
+#~ msgstr "Увімкнено:"
+
+#~ msgid "Visible:"
+#~ msgstr "Видимий:"
+
 #~ msgid "%1%"
 #~ msgstr "%1%"
 
 #~ msgid "Available"
 #~ msgstr "Доступний"
-
-#~ msgid "Forget this Device?"
-#~ msgstr "Забути про цей пристрій?"
 
 #~ msgctxt "@action:button"
 #~ msgid "Cancel"

@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: bluedevil\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-25 01:27+0000\n"
+"POT-Creation-Date: 2026-12-09 01:08+0000\n"
 "PO-Revision-Date: 2021-10-25 18:18+0200\n"
 "Last-Translator: Edward Wornar <edi.werner@gmx.de>\n"
 "Language-Team: Upper Sorbian <kde-i18n-doc@kde.org>\n"
@@ -39,78 +39,85 @@ msgctxt "@info:tooltip"
 msgid "Enable Bluetooth"
 msgstr ""
 
-#: ui/Device.qml:133 ui/DeviceConnectionSidebar.qml:63
+#: ui/Device.qml:132
 #, kde-format
+msgctxt "@action:button disconnect from device"
 msgid "Disconnect"
 msgstr ""
 
-#: ui/Device.qml:133 ui/DeviceConnectionSidebar.qml:63
+#: ui/Device.qml:133
 #, kde-format
+msgctxt "@action:button connect to device"
 msgid "Connect"
 msgstr ""
 
-#: ui/Device.qml:136
+#: ui/Device.qml:154
 #, kde-format
+msgctxt "@info:tooltip"
 msgid "Unblock the device first to be able to connect to it"
 msgstr ""
 
-#: ui/Device.qml:157
+#: ui/Device.qml:161
 #, kde-format
+msgctxt "@label type of device"
 msgid "Type:"
 msgstr ""
 
-#: ui/Device.qml:163
+#: ui/Device.qml:167
 #, kde-format
+msgctxt "@label battery charge percentage of connected device"
 msgid "Battery:"
 msgstr ""
 
-#: ui/Device.qml:168 ui/General.qml:49
+#: ui/Device.qml:174
 #, kde-format
+msgctxt "@label bluetooth adddess of connected device"
 msgid "Address:"
 msgstr ""
 
-#: ui/Device.qml:173
+#: ui/Device.qml:180
 #, kde-format
+msgctxt "@label name of the adapter used to connect to device"
 msgid "Adapter:"
 msgstr ""
 
-#: ui/Device.qml:179 ui/General.qml:43
+#: ui/Device.qml:189
 #, kde-format
+msgctxt "@label:textbox name of connected device, editable"
 msgid "Name:"
 msgstr ""
 
-#: ui/Device.qml:183 ui/DeviceConnectionSidebar.qml:120
+#: ui/Device.qml:194
 #, kde-format
-msgid "Trusted"
+msgctxt "@option:check switch, is device trusted"
+msgid "Trust this device"
 msgstr ""
 
-#: ui/Device.qml:192 ui/DeviceConnectionSidebar.qml:135
+#: ui/Device.qml:201
 #, kde-format
-msgid "Blocked"
+msgctxt "@option:check switch, is device blocked"
+msgid "Block all incoming connections"
 msgstr ""
 
-#: ui/Device.qml:198
+#: ui/Device.qml:214
 #, kde-format
-msgid ""
-"When enabled, all incoming connections from this device will be rejected."
-msgstr ""
-
-#: ui/Device.qml:204
-#, kde-format
+msgctxt "@action:button, send file to this device"
 msgid "Send File"
 msgstr ""
 
-#: ui/Device.qml:212
+#: ui/Device.qml:223
 #, kde-format
+msgctxt "@action:button"
 msgid "Setup NAP Network…"
 msgstr ""
 
-#: ui/Device.qml:220
+#: ui/Device.qml:233
 #, kde-format
+msgctxt "@action:button"
 msgid "Setup DUN Network…"
 msgstr ""
 
-#: ui/Device.qml:235
+#: ui/Device.qml:245
 #, kde-format
 msgctxt "@action:button Forget the Bluetooth device"
 msgid "Forget"
@@ -133,7 +140,17 @@ msgstr ""
 
 #: ui/DeviceConnectionSidebar.qml:63
 #, kde-format
+msgid "Disconnect"
+msgstr ""
+
+#: ui/DeviceConnectionSidebar.qml:63
+#, kde-format
 msgid "Pair"
+msgstr ""
+
+#: ui/DeviceConnectionSidebar.qml:63
+#, kde-format
+msgid "Connect"
 msgstr ""
 
 #: ui/DeviceConnectionSidebar.qml:87
@@ -146,9 +163,19 @@ msgstr ""
 msgid "Are you sure you want to forget the device %1?"
 msgstr ""
 
+#: ui/DeviceConnectionSidebar.qml:120
+#, kde-format
+msgid "Trusted"
+msgstr ""
+
 #: ui/DeviceConnectionSidebar.qml:121
 #, kde-format
 msgid "Auto-accept incoming connections"
+msgstr ""
+
+#: ui/DeviceConnectionSidebar.qml:135
+#, kde-format
+msgid "Blocked"
 msgstr ""
 
 #: ui/DeviceConnectionSidebar.qml:136
@@ -205,71 +232,103 @@ msgstr ""
 
 #: ui/General.qml:24
 #, kde-format
+msgctxt "@title:window page title"
 msgid "Settings"
 msgstr ""
 
-#: ui/General.qml:35
+#: ui/General.qml:34
 #, kde-format
+msgctxt "@label:listbox device selector in case of multiple bt adapter"
 msgid "Device:"
 msgstr ""
 
-#: ui/General.qml:53
+#: ui/General.qml:42
 #, kde-format
-msgid "Enabled:"
+msgctxt "@label:textbox editable name of the selected device (adapter)"
+msgid "Name:"
 msgstr ""
 
-#: ui/General.qml:59
+#: ui/General.qml:49
 #, kde-format
-msgid "Visible:"
+msgctxt "@info bluetooth address of the selected device (adapter)"
+msgid "Address:"
+msgstr ""
+
+#: ui/General.qml:56
+#, kde-format
+msgctxt "@option:check switch"
+msgid "Enable device"
+msgstr ""
+
+#: ui/General.qml:63
+#, kde-format
+msgctxt "@option:check switch"
+msgid "Make visible to other devices"
 msgstr ""
 
 #: ui/General.qml:73
 #, kde-format
+msgctxt "@title:group completes e.g. … Enable Bluetooth"
 msgid "On login:"
 msgstr ""
 
-#: ui/General.qml:74 ui/main_mediacenter.qml:74
+#: ui/General.qml:75
 #, kde-format
+msgctxt "@option:radio completes On login: …"
 msgid "Enable Bluetooth"
 msgstr ""
 
-#: ui/General.qml:85
+#: ui/General.qml:88
 #, kde-format
+msgctxt "@option:radio completes On login: …"
 msgid "Disable Bluetooth"
 msgstr ""
 
-#: ui/General.qml:96
+#: ui/General.qml:101
 #, kde-format
+msgctxt "@option:radio completes On login: …"
 msgid "Restore previous status"
 msgstr ""
 
-#: ui/General.qml:116
+#: ui/General.qml:117
 #, kde-format
+msgctxt "@title:group completes e.g. … Ask for confirmation"
 msgid "When receiving files:"
 msgstr ""
 
-#: ui/General.qml:118
+#: ui/General.qml:120
 #, kde-format
+msgctxt "@option:radio completes When receiving files:…"
 msgid "Ask for confirmation"
 msgstr ""
 
-#: ui/General.qml:127
+#: ui/General.qml:130
 #, kde-format
+msgctxt "@option:radio completes When receiving files:…"
 msgid "Accept for trusted devices"
 msgstr ""
 
-#: ui/General.qml:137
+#: ui/General.qml:141
 #, kde-format
+msgctxt "@option:radio completes When receiving files:…"
 msgid "Always accept"
 msgstr ""
 
-#: ui/General.qml:147
+#: ui/General.qml:151
 #, kde-format
+msgctxt "@label:textbox"
 msgid "Save files in:"
 msgstr ""
 
-#: ui/General.qml:160 ui/General.qml:171
+#: ui/General.qml:165
 #, kde-format
+msgctxt "@action:button tooltip/accessible only"
+msgid "Select folder"
+msgstr ""
+
+#: ui/General.qml:179
+#, kde-format
+msgctxt "@title:window dialog title"
 msgid "Select folder"
 msgstr ""
 
@@ -335,6 +394,11 @@ msgstr ""
 #: ui/main_mediacenter.qml:20
 #, kde-format
 msgid "Bluetooth"
+msgstr ""
+
+#: ui/main_mediacenter.qml:74
+#, kde-format
+msgid "Enable Bluetooth"
 msgstr ""
 
 #: ui/main_mediacenter.qml:92

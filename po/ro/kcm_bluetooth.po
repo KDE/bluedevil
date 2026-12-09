@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: bluedevil\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-25 01:27+0000\n"
+"POT-Creation-Date: 2026-12-09 01:08+0000\n"
 "PO-Revision-Date: 2026-02-04 13:11+0000\n"
 "Last-Translator: Sergiu Bivol <sergiu@cip.md>\n"
 "Language-Team: Romanian <kde-i18n-ro@kde.org>\n"
@@ -40,81 +40,98 @@ msgctxt "@info:tooltip"
 msgid "Enable Bluetooth"
 msgstr "Activează Bluetooth"
 
-#: ui/Device.qml:133 ui/DeviceConnectionSidebar.qml:63
-#, kde-format
+#: ui/Device.qml:132
+#, fuzzy, kde-format
+#| msgid "Disconnect"
+msgctxt "@action:button disconnect from device"
 msgid "Disconnect"
 msgstr "Deconectează"
 
-#: ui/Device.qml:133 ui/DeviceConnectionSidebar.qml:63
-#, kde-format
+#: ui/Device.qml:133
+#, fuzzy, kde-format
+#| msgid "Connect"
+msgctxt "@action:button connect to device"
 msgid "Connect"
 msgstr "Conectează"
 
-#: ui/Device.qml:136
-#, kde-format
+#: ui/Device.qml:154
+#, fuzzy, kde-format
+#| msgid "Unblock the device first to be able to connect to it"
+msgctxt "@info:tooltip"
 msgid "Unblock the device first to be able to connect to it"
 msgstr ""
 "Trebuie să deblocați dispozitivul înainte de a vă putea conecta la acesta"
 
-#: ui/Device.qml:157
-#, kde-format
+#: ui/Device.qml:161
+#, fuzzy, kde-format
+#| msgid "Type:"
+msgctxt "@label type of device"
 msgid "Type:"
 msgstr "Tip:"
 
-#: ui/Device.qml:163
-#, kde-format
+#: ui/Device.qml:167
+#, fuzzy, kde-format
+#| msgid "Battery:"
+msgctxt "@label battery charge percentage of connected device"
 msgid "Battery:"
 msgstr "Acumulator:"
 
-#: ui/Device.qml:168 ui/General.qml:49
-#, kde-format
+#: ui/Device.qml:174
+#, fuzzy, kde-format
+#| msgid "Address:"
+msgctxt "@label bluetooth adddess of connected device"
 msgid "Address:"
 msgstr "Adresă:"
 
-#: ui/Device.qml:173
-#, kde-format
+#: ui/Device.qml:180
+#, fuzzy, kde-format
+#| msgid "Adapter:"
+msgctxt "@label name of the adapter used to connect to device"
 msgid "Adapter:"
 msgstr "Adaptor:"
 
-#: ui/Device.qml:179 ui/General.qml:43
-#, kde-format
+#: ui/Device.qml:189
+#, fuzzy, kde-format
+#| msgid "Name:"
+msgctxt "@label:textbox name of connected device, editable"
 msgid "Name:"
 msgstr "Denumire:"
 
-#: ui/Device.qml:183 ui/DeviceConnectionSidebar.qml:120
-#, kde-format
-msgid "Trusted"
-msgstr "De încredere"
+#: ui/Device.qml:194
+#, fuzzy, kde-format
+#| msgid "Forget this Device?"
+msgctxt "@option:check switch, is device trusted"
+msgid "Trust this device"
+msgstr "Se uită acest dispozitiv?"
 
-#: ui/Device.qml:192 ui/DeviceConnectionSidebar.qml:135
+#: ui/Device.qml:201
 #, kde-format
-msgid "Blocked"
-msgstr "Blocat"
-
-#: ui/Device.qml:198
-#, kde-format
-msgid ""
-"When enabled, all incoming connections from this device will be rejected."
+msgctxt "@option:check switch, is device blocked"
+msgid "Block all incoming connections"
 msgstr ""
-"Când e activ, toate conexiunile de intrare de la acest dispozitiv vor fi "
-"respinse."
 
-#: ui/Device.qml:204
-#, kde-format
+#: ui/Device.qml:214
+#, fuzzy, kde-format
+#| msgid "Send File"
+msgctxt "@action:button, send file to this device"
 msgid "Send File"
 msgstr "Trimite fișier"
 
-#: ui/Device.qml:212
-#, kde-format
+#: ui/Device.qml:223
+#, fuzzy, kde-format
+#| msgid "Setup NAP Network…"
+msgctxt "@action:button"
 msgid "Setup NAP Network…"
 msgstr "Configurează rețea NAP…"
 
-#: ui/Device.qml:220
-#, kde-format
+#: ui/Device.qml:233
+#, fuzzy, kde-format
+#| msgid "Setup DUN Network…"
+msgctxt "@action:button"
 msgid "Setup DUN Network…"
 msgstr "Configurează rețea DUN…"
 
-#: ui/Device.qml:235
+#: ui/Device.qml:245
 #, kde-format
 msgctxt "@action:button Forget the Bluetooth device"
 msgid "Forget"
@@ -139,8 +156,18 @@ msgstr "Deconectează"
 
 #: ui/DeviceConnectionSidebar.qml:63
 #, kde-format
+msgid "Disconnect"
+msgstr "Deconectează"
+
+#: ui/DeviceConnectionSidebar.qml:63
+#, kde-format
 msgid "Pair"
 msgstr ""
+
+#: ui/DeviceConnectionSidebar.qml:63
+#, kde-format
+msgid "Connect"
+msgstr "Conectează"
 
 #: ui/DeviceConnectionSidebar.qml:87
 #, fuzzy, kde-format
@@ -155,10 +182,20 @@ msgstr "Uită dispozitivul"
 msgid "Are you sure you want to forget the device %1?"
 msgstr "Sigur doriți să uitați „%1”?"
 
+#: ui/DeviceConnectionSidebar.qml:120
+#, kde-format
+msgid "Trusted"
+msgstr "De încredere"
+
 #: ui/DeviceConnectionSidebar.qml:121
 #, kde-format
 msgid "Auto-accept incoming connections"
 msgstr ""
+
+#: ui/DeviceConnectionSidebar.qml:135
+#, kde-format
+msgid "Blocked"
+msgstr "Blocat"
 
 #: ui/DeviceConnectionSidebar.qml:136
 #, fuzzy, kde-format
@@ -221,72 +258,120 @@ msgid "Forget \"%1\""
 msgstr "Uită „%1”"
 
 #: ui/General.qml:24
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Settings"
+msgctxt "@title:window page title"
 msgid "Settings"
 msgstr "Configurări"
 
-#: ui/General.qml:35
-#, kde-format
+#: ui/General.qml:34
+#, fuzzy, kde-format
+#| msgid "Device:"
+msgctxt "@label:listbox device selector in case of multiple bt adapter"
 msgid "Device:"
 msgstr "Dispozitiv:"
 
-#: ui/General.qml:53
-#, kde-format
-msgid "Enabled:"
-msgstr "Activat:"
+#: ui/General.qml:42
+#, fuzzy, kde-format
+#| msgid "Name:"
+msgctxt "@label:textbox editable name of the selected device (adapter)"
+msgid "Name:"
+msgstr "Denumire:"
 
-#: ui/General.qml:59
+#: ui/General.qml:49
+#, fuzzy, kde-format
+#| msgid "Address:"
+msgctxt "@info bluetooth address of the selected device (adapter)"
+msgid "Address:"
+msgstr "Adresă:"
+
+#: ui/General.qml:56
+#, fuzzy, kde-format
+#| msgid "Available"
+msgctxt "@option:check switch"
+msgid "Enable device"
+msgstr "Disponibil"
+
+#: ui/General.qml:63
 #, kde-format
-msgid "Visible:"
-msgstr "Vizibil:"
+msgctxt "@option:check switch"
+msgid "Make visible to other devices"
+msgstr ""
 
 #: ui/General.qml:73
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "On login:"
+msgctxt "@title:group completes e.g. … Enable Bluetooth"
 msgid "On login:"
 msgstr "La autentificare:"
 
-#: ui/General.qml:74 ui/main_mediacenter.qml:74
-#, kde-format
+#: ui/General.qml:75
+#, fuzzy, kde-format
+#| msgid "Enable Bluetooth"
+msgctxt "@option:radio completes On login: …"
 msgid "Enable Bluetooth"
 msgstr "Activează Bluetooth"
 
-#: ui/General.qml:85
-#, kde-format
+#: ui/General.qml:88
+#, fuzzy, kde-format
+#| msgid "Disable Bluetooth"
+msgctxt "@option:radio completes On login: …"
 msgid "Disable Bluetooth"
 msgstr "Dezactivează Bluetooth"
 
-#: ui/General.qml:96
-#, kde-format
+#: ui/General.qml:101
+#, fuzzy, kde-format
+#| msgid "Restore previous status"
+msgctxt "@option:radio completes On login: …"
 msgid "Restore previous status"
 msgstr "Restabilește starea precedentă"
 
-#: ui/General.qml:116
-#, kde-format
+#: ui/General.qml:117
+#, fuzzy, kde-format
+#| msgid "When receiving files:"
+msgctxt "@title:group completes e.g. … Ask for confirmation"
 msgid "When receiving files:"
 msgstr "La primirea fișierelor:"
 
-#: ui/General.qml:118
-#, kde-format
+#: ui/General.qml:120
+#, fuzzy, kde-format
+#| msgid "Ask for confirmation"
+msgctxt "@option:radio completes When receiving files:…"
 msgid "Ask for confirmation"
 msgstr "Cere confirmare"
 
-#: ui/General.qml:127
-#, kde-format
+#: ui/General.qml:130
+#, fuzzy, kde-format
+#| msgid "Accept for trusted devices"
+msgctxt "@option:radio completes When receiving files:…"
 msgid "Accept for trusted devices"
 msgstr "Acceptă pentru dispozitive de încredere"
 
-#: ui/General.qml:137
-#, kde-format
+#: ui/General.qml:141
+#, fuzzy, kde-format
+#| msgid "Always accept"
+msgctxt "@option:radio completes When receiving files:…"
 msgid "Always accept"
 msgstr "Acceptă întotdeauna"
 
-#: ui/General.qml:147
-#, kde-format
+#: ui/General.qml:151
+#, fuzzy, kde-format
+#| msgid "Save files in:"
+msgctxt "@label:textbox"
 msgid "Save files in:"
 msgstr "Salvează fișierele în:"
 
-#: ui/General.qml:160 ui/General.qml:171
-#, kde-format
+#: ui/General.qml:165
+#, fuzzy, kde-format
+#| msgid "Select folder"
+msgctxt "@action:button tooltip/accessible only"
+msgid "Select folder"
+msgstr "Alege dosarul"
+
+#: ui/General.qml:179
+#, fuzzy, kde-format
+#| msgid "Select folder"
+msgctxt "@title:window dialog title"
 msgid "Select folder"
 msgstr "Alege dosarul"
 
@@ -356,6 +441,11 @@ msgstr "Conectează"
 #, kde-format
 msgid "Bluetooth"
 msgstr "Bluetooth"
+
+#: ui/main_mediacenter.qml:74
+#, kde-format
+msgid "Enable Bluetooth"
+msgstr "Activează Bluetooth"
 
 #: ui/main_mediacenter.qml:92
 #, fuzzy, kde-format
@@ -514,14 +604,23 @@ msgctxt "List separator"
 msgid ", "
 msgstr ", "
 
+#~ msgid ""
+#~ "When enabled, all incoming connections from this device will be rejected."
+#~ msgstr ""
+#~ "Când e activ, toate conexiunile de intrare de la acest dispozitiv vor fi "
+#~ "respinse."
+
+#~ msgid "Enabled:"
+#~ msgstr "Activat:"
+
+#~ msgid "Visible:"
+#~ msgstr "Vizibil:"
+
 #~ msgid "%1%"
 #~ msgstr "%1%"
 
 #~ msgid "Available"
 #~ msgstr "Disponibil"
-
-#~ msgid "Forget this Device?"
-#~ msgstr "Se uită acest dispozitiv?"
 
 #~ msgctxt "@action:button"
 #~ msgid "Cancel"

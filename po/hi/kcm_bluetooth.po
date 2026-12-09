@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: bluedevil\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-25 01:27+0000\n"
+"POT-Creation-Date: 2026-12-09 01:08+0000\n"
 "PO-Revision-Date: 2024-12-15 17:36+0530\n"
 "Last-Translator: Kali <EMAIL@ADDRESS>\n"
 "Language-Team: Hindi <fedora-trans-hi@redhat.com>\n"
@@ -40,82 +40,97 @@ msgctxt "@info:tooltip"
 msgid "Enable Bluetooth"
 msgstr "ब्लूटूथ सक्षम करें"
 
-#: ui/Device.qml:133 ui/DeviceConnectionSidebar.qml:63
-#, kde-format
+#: ui/Device.qml:132
+#, fuzzy, kde-format
+#| msgid "Disconnect"
+msgctxt "@action:button disconnect from device"
 msgid "Disconnect"
 msgstr "डिस्कनेक्ट"
 
-#: ui/Device.qml:133 ui/DeviceConnectionSidebar.qml:63
-#, kde-format
+#: ui/Device.qml:133
+#, fuzzy, kde-format
+#| msgid "Connect"
+msgctxt "@action:button connect to device"
 msgid "Connect"
 msgstr "जोड़ना"
 
-#: ui/Device.qml:136
-#, kde-format
+#: ui/Device.qml:154
+#, fuzzy, kde-format
+#| msgid "Unblock the device first to be able to connect to it"
+msgctxt "@info:tooltip"
 msgid "Unblock the device first to be able to connect to it"
 msgstr "डिवाइस से कनेक्ट होने के लिए पहले उसे अनब्लॉक करें"
 
-#: ui/Device.qml:157
-#, kde-format
+#: ui/Device.qml:161
+#, fuzzy, kde-format
+#| msgid "Type:"
+msgctxt "@label type of device"
 msgid "Type:"
 msgstr "प्रकार:"
 
-#: ui/Device.qml:163
-#, kde-format
+#: ui/Device.qml:167
+#, fuzzy, kde-format
+#| msgid "Battery:"
+msgctxt "@label battery charge percentage of connected device"
 msgid "Battery:"
 msgstr "बैटरी:"
 
-#: ui/Device.qml:168 ui/General.qml:49
-#, kde-format
+#: ui/Device.qml:174
+#, fuzzy, kde-format
+#| msgid "Address:"
+msgctxt "@label bluetooth adddess of connected device"
 msgid "Address:"
 msgstr "पता:"
 
-#: ui/Device.qml:173
-#, kde-format
+#: ui/Device.qml:180
+#, fuzzy, kde-format
+#| msgid "Adapter:"
+msgctxt "@label name of the adapter used to connect to device"
 msgid "Adapter:"
 msgstr "एडाप्टर:"
 
-#: ui/Device.qml:179 ui/General.qml:43
-#, kde-format
+#: ui/Device.qml:189
+#, fuzzy, kde-format
+#| msgid "Name:"
+msgctxt "@label:textbox name of connected device, editable"
 msgid "Name:"
 msgstr "नाम:"
 
-#: ui/Device.qml:183 ui/DeviceConnectionSidebar.qml:120
-#, kde-format
-msgid "Trusted"
-msgstr "विश्वस्त"
-
-#: ui/Device.qml:192 ui/DeviceConnectionSidebar.qml:135
-#, kde-format
-msgid "Blocked"
-msgstr "अवरोधित"
-
-#: ui/Device.qml:198
+#: ui/Device.qml:194
 #, fuzzy, kde-format
-#| msgid ""
-#| "Any incoming connections from a blocked device will be immediately "
-#| "rejected."
-msgid ""
-"When enabled, all incoming connections from this device will be rejected."
-msgstr ""
-"किसी भी अवरुद्ध डिवाइस से आने वाले किसी भी कनेक्शन को तुरंत अस्वीकार कर दिया जाएगा।"
+#| msgid "Forget this Device?"
+msgctxt "@option:check switch, is device trusted"
+msgid "Trust this device"
+msgstr "इस डिवाइस को भूल गए?"
 
-#: ui/Device.qml:204
+#: ui/Device.qml:201
 #, kde-format
+msgctxt "@option:check switch, is device blocked"
+msgid "Block all incoming connections"
+msgstr ""
+
+#: ui/Device.qml:214
+#, fuzzy, kde-format
+#| msgid "Send File"
+msgctxt "@action:button, send file to this device"
 msgid "Send File"
 msgstr "लेख्यपत्र भेज दें"
 
-#: ui/Device.qml:212
-#, kde-format
+#: ui/Device.qml:223
+#, fuzzy, kde-format
+#| msgid "Setup NAP Network…"
+msgctxt "@action:button"
 msgid "Setup NAP Network…"
 msgstr "NAP नेटवर्क सेटअप करें…"
 
-#: ui/Device.qml:220
-#, kde-format
+#: ui/Device.qml:233
+#, fuzzy, kde-format
+#| msgid "Setup DUN Network…"
+msgctxt "@action:button"
 msgid "Setup DUN Network…"
 msgstr "DUN नेटवर्क सेटअप करें…"
 
-#: ui/Device.qml:235
+#: ui/Device.qml:245
 #, kde-format
 msgctxt "@action:button Forget the Bluetooth device"
 msgid "Forget"
@@ -140,8 +155,18 @@ msgstr "डिस्कनेक्ट"
 
 #: ui/DeviceConnectionSidebar.qml:63
 #, kde-format
+msgid "Disconnect"
+msgstr "डिस्कनेक्ट"
+
+#: ui/DeviceConnectionSidebar.qml:63
+#, kde-format
 msgid "Pair"
 msgstr ""
+
+#: ui/DeviceConnectionSidebar.qml:63
+#, kde-format
+msgid "Connect"
+msgstr "जोड़ना"
 
 #: ui/DeviceConnectionSidebar.qml:87
 #, fuzzy, kde-format
@@ -156,10 +181,20 @@ msgstr "डिवाइस भूल गए"
 msgid "Are you sure you want to forget the device %1?"
 msgstr "क्या आप वाकई \"%1\" को भूलना चाहते हैं?"
 
+#: ui/DeviceConnectionSidebar.qml:120
+#, kde-format
+msgid "Trusted"
+msgstr "विश्वस्त"
+
 #: ui/DeviceConnectionSidebar.qml:121
 #, kde-format
 msgid "Auto-accept incoming connections"
 msgstr ""
+
+#: ui/DeviceConnectionSidebar.qml:135
+#, kde-format
+msgid "Blocked"
+msgstr "अवरोधित"
 
 #: ui/DeviceConnectionSidebar.qml:136
 #, fuzzy, kde-format
@@ -222,72 +257,120 @@ msgid "Forget \"%1\""
 msgstr "\"%1\" भूल जाओ"
 
 #: ui/General.qml:24
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Settings"
+msgctxt "@title:window page title"
 msgid "Settings"
 msgstr "सेटिंग्स"
 
-#: ui/General.qml:35
-#, kde-format
+#: ui/General.qml:34
+#, fuzzy, kde-format
+#| msgid "Device:"
+msgctxt "@label:listbox device selector in case of multiple bt adapter"
 msgid "Device:"
 msgstr "उपकरण:"
 
-#: ui/General.qml:53
-#, kde-format
-msgid "Enabled:"
-msgstr "सक्षम:"
+#: ui/General.qml:42
+#, fuzzy, kde-format
+#| msgid "Name:"
+msgctxt "@label:textbox editable name of the selected device (adapter)"
+msgid "Name:"
+msgstr "नाम:"
 
-#: ui/General.qml:59
+#: ui/General.qml:49
+#, fuzzy, kde-format
+#| msgid "Address:"
+msgctxt "@info bluetooth address of the selected device (adapter)"
+msgid "Address:"
+msgstr "पता:"
+
+#: ui/General.qml:56
+#, fuzzy, kde-format
+#| msgid "Available"
+msgctxt "@option:check switch"
+msgid "Enable device"
+msgstr "उपलब्ध"
+
+#: ui/General.qml:63
 #, kde-format
-msgid "Visible:"
-msgstr "दृश्यमान:"
+msgctxt "@option:check switch"
+msgid "Make visible to other devices"
+msgstr ""
 
 #: ui/General.qml:73
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "On login:"
+msgctxt "@title:group completes e.g. … Enable Bluetooth"
 msgid "On login:"
 msgstr "लॉगिन पर:"
 
-#: ui/General.qml:74 ui/main_mediacenter.qml:74
-#, kde-format
+#: ui/General.qml:75
+#, fuzzy, kde-format
+#| msgid "Enable Bluetooth"
+msgctxt "@option:radio completes On login: …"
 msgid "Enable Bluetooth"
 msgstr "ब्लूटूथ सक्षम करें"
 
-#: ui/General.qml:85
-#, kde-format
+#: ui/General.qml:88
+#, fuzzy, kde-format
+#| msgid "Disable Bluetooth"
+msgctxt "@option:radio completes On login: …"
 msgid "Disable Bluetooth"
 msgstr "ब्लूटूथ अक्षम करें"
 
-#: ui/General.qml:96
-#, kde-format
+#: ui/General.qml:101
+#, fuzzy, kde-format
+#| msgid "Restore previous status"
+msgctxt "@option:radio completes On login: …"
 msgid "Restore previous status"
 msgstr "पिछली स्थिति बहाल करें"
 
-#: ui/General.qml:116
-#, kde-format
+#: ui/General.qml:117
+#, fuzzy, kde-format
+#| msgid "When receiving files:"
+msgctxt "@title:group completes e.g. … Ask for confirmation"
 msgid "When receiving files:"
 msgstr "फ़ाइलें प्राप्त करते समय:"
 
-#: ui/General.qml:118
-#, kde-format
+#: ui/General.qml:120
+#, fuzzy, kde-format
+#| msgid "Ask for confirmation"
+msgctxt "@option:radio completes When receiving files:…"
 msgid "Ask for confirmation"
 msgstr "पुष्टि हेतु पूछें"
 
-#: ui/General.qml:127
-#, kde-format
+#: ui/General.qml:130
+#, fuzzy, kde-format
+#| msgid "Accept for trusted devices"
+msgctxt "@option:radio completes When receiving files:…"
 msgid "Accept for trusted devices"
 msgstr "विश्वसनीय डिवाइस के लिए स्वीकार करें"
 
-#: ui/General.qml:137
-#, kde-format
+#: ui/General.qml:141
+#, fuzzy, kde-format
+#| msgid "Always accept"
+msgctxt "@option:radio completes When receiving files:…"
 msgid "Always accept"
 msgstr "सदैव स्वीकार करें"
 
-#: ui/General.qml:147
-#, kde-format
+#: ui/General.qml:151
+#, fuzzy, kde-format
+#| msgid "Save files in:"
+msgctxt "@label:textbox"
 msgid "Save files in:"
 msgstr "फ़ाइलें यहां सहेजें:"
 
-#: ui/General.qml:160 ui/General.qml:171
-#, kde-format
+#: ui/General.qml:165
+#, fuzzy, kde-format
+#| msgid "Select folder"
+msgctxt "@action:button tooltip/accessible only"
+msgid "Select folder"
+msgstr "फ़ोल्डर चुनें"
+
+#: ui/General.qml:179
+#, fuzzy, kde-format
+#| msgid "Select folder"
+msgctxt "@title:window dialog title"
 msgid "Select folder"
 msgstr "फ़ोल्डर चुनें"
 
@@ -357,6 +440,11 @@ msgstr "जोड़ना"
 #, fuzzy, kde-format
 #| msgid "Enable Bluetooth"
 msgid "Bluetooth"
+msgstr "ब्लूटूथ सक्षम करें"
+
+#: ui/main_mediacenter.qml:74
+#, kde-format
+msgid "Enable Bluetooth"
 msgstr "ब्लूटूथ सक्षम करें"
 
 #: ui/main_mediacenter.qml:92
@@ -516,14 +604,26 @@ msgctxt "List separator"
 msgid ", "
 msgstr ","
 
+#, fuzzy
+#~| msgid ""
+#~| "Any incoming connections from a blocked device will be immediately "
+#~| "rejected."
+#~ msgid ""
+#~ "When enabled, all incoming connections from this device will be rejected."
+#~ msgstr ""
+#~ "किसी भी अवरुद्ध डिवाइस से आने वाले किसी भी कनेक्शन को तुरंत अस्वीकार कर दिया जाएगा।"
+
+#~ msgid "Enabled:"
+#~ msgstr "सक्षम:"
+
+#~ msgid "Visible:"
+#~ msgstr "दृश्यमान:"
+
 #~ msgid "%1%"
 #~ msgstr "%1%"
 
 #~ msgid "Available"
 #~ msgstr "उपलब्ध"
-
-#~ msgid "Forget this Device?"
-#~ msgstr "इस डिवाइस को भूल गए?"
 
 #~ msgctxt "@action:button"
 #~ msgid "Cancel"
