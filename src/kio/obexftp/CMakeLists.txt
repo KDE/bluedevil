@@ -18,7 +18,6 @@ add_library(kio_obexftp MODULE ${kio_obexftp_SRCS})
 target_link_libraries(kio_obexftp
     Qt::Core
     Qt::DBus
-    Qt::Network
 
     KF6::BluezQt
     KF6::CoreAddons

@@ -18,8 +18,6 @@ ecm_target_qml_sources(bluedevilcomponents SOURCES
 target_link_libraries(bluedevilcomponents PRIVATE
     Qt::Core
     Qt::Qml
-    Qt::Quick
-    KF6::BluezQt
     KF6::I18n
     KF6::Solid
  )

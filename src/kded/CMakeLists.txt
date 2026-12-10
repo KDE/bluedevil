@@ -40,5 +40,4 @@ target_link_libraries(kded_bluedevil
     KF6::KIOCore
     KF6::KIOFileWidgets
     KF6::Notifications
-    KF6::WindowSystem
 )

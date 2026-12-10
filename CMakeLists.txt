@@ -32,7 +32,6 @@ find_package(KF6 ${KF6_MIN_VERSION} REQUIRED COMPONENTS
     KCMUtils
     KIO
     Notifications
-    Service
     Solid
     Svg
     WidgetsAddons
