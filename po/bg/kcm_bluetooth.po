@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: bluedevil\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-09 01:08+0000\n"
-"PO-Revision-Date: 2026-11-11 17:23+0100\n"
+"PO-Revision-Date: 2026-12-09 15:52+0100\n"
 "Last-Translator: Mincho Kondarev <mkondarev@yahoo.de>\n"
 "Language-Team: Bulgarian <kde-i18n-doc@kde.org>\n"
 "Language: bg\n"
@@ -40,92 +40,79 @@ msgid "Enable Bluetooth"
 msgstr "Активиране на Bluetooth"
 
 #: ui/Device.qml:132
-#, fuzzy, kde-format
-#| msgid "Disconnect"
+#, kde-format
 msgctxt "@action:button disconnect from device"
 msgid "Disconnect"
 msgstr "Прекъсване на връзката"
 
 #: ui/Device.qml:133
-#, fuzzy, kde-format
-#| msgid "Connect"
+#, kde-format
 msgctxt "@action:button connect to device"
 msgid "Connect"
 msgstr "Свързване"
 
 #: ui/Device.qml:154
-#, fuzzy, kde-format
-#| msgid "Unblock the device first to be able to connect to it"
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Unblock the device first to be able to connect to it"
 msgstr "Първо отблокирайте устройството, за да можете да се свържете с него"
 
 #: ui/Device.qml:161
-#, fuzzy, kde-format
-#| msgid "Type:"
+#, kde-format
 msgctxt "@label type of device"
 msgid "Type:"
 msgstr "Вид:"
 
 #: ui/Device.qml:167
-#, fuzzy, kde-format
-#| msgid "Battery:"
+#, kde-format
 msgctxt "@label battery charge percentage of connected device"
 msgid "Battery:"
 msgstr "Батерия:"
 
 #: ui/Device.qml:174
-#, fuzzy, kde-format
-#| msgid "Address:"
+#, kde-format
 msgctxt "@label bluetooth adddess of connected device"
 msgid "Address:"
 msgstr "Адрес:"
 
 #: ui/Device.qml:180
-#, fuzzy, kde-format
-#| msgid "Adapter:"
+#, kde-format
 msgctxt "@label name of the adapter used to connect to device"
 msgid "Adapter:"
 msgstr "Адаптер:"
 
 #: ui/Device.qml:189
-#, fuzzy, kde-format
-#| msgid "Name:"
+#, kde-format
 msgctxt "@label:textbox name of connected device, editable"
 msgid "Name:"
 msgstr "Име:"
 
 #: ui/Device.qml:194
-#, fuzzy, kde-format
-#| msgid "Forget device"
+#, kde-format
 msgctxt "@option:check switch, is device trusted"
 msgid "Trust this device"
-msgstr "Забравяне на устройство"
+msgstr "Доверяване на това устройство"
 
 #: ui/Device.qml:201
-#, fuzzy, kde-format
-#| msgid "Auto-accept incoming connections"
+#, kde-format
 msgctxt "@option:check switch, is device blocked"
 msgid "Block all incoming connections"
-msgstr "Автоматично приемане на входящи връзки"
+msgstr "Блокиране на всички входящи връзки"
 
 #: ui/Device.qml:214
-#, fuzzy, kde-format
-#| msgid "Send File"
+#, kde-format
 msgctxt "@action:button, send file to this device"
 msgid "Send File"
 msgstr "Изпращане на файл"
 
 #: ui/Device.qml:223
-#, fuzzy, kde-format
-#| msgid "Setup NAP Network…"
+#, kde-format
 msgctxt "@action:button"
 msgid "Setup NAP Network…"
 msgstr "Настройване на NAP мрежа…"
 
 #: ui/Device.qml:233
-#, fuzzy, kde-format
-#| msgid "Setup DUN Network…"
+#, kde-format
 msgctxt "@action:button"
 msgid "Setup DUN Network…"
 msgstr "Настройване на DUN мрежа…"
@@ -244,122 +231,106 @@ msgid "Forget \"%1\""
 msgstr "Забравяне на „%1“?"
 
 #: ui/General.qml:24
-#, fuzzy, kde-format
-#| msgid "Settings"
+#, kde-format
 msgctxt "@title:window page title"
 msgid "Settings"
 msgstr "Настройки"
 
 #: ui/General.qml:34
-#, fuzzy, kde-format
-#| msgid "Device:"
+#, kde-format
 msgctxt "@label:listbox device selector in case of multiple bt adapter"
 msgid "Device:"
 msgstr "Устройство:"
 
 #: ui/General.qml:42
-#, fuzzy, kde-format
-#| msgid "Name:"
+#, kde-format
 msgctxt "@label:textbox editable name of the selected device (adapter)"
 msgid "Name:"
 msgstr "Име:"
 
 #: ui/General.qml:49
-#, fuzzy, kde-format
-#| msgid "Address:"
+#, kde-format
 msgctxt "@info bluetooth address of the selected device (adapter)"
 msgid "Address:"
 msgstr "Адрес:"
 
 #: ui/General.qml:56
-#, fuzzy, kde-format
-#| msgid "Available devices"
+#, kde-format
 msgctxt "@option:check switch"
 msgid "Enable device"
-msgstr "Налични устройства"
+msgstr "Активиране на устройството"
 
 #: ui/General.qml:63
 #, kde-format
 msgctxt "@option:check switch"
 msgid "Make visible to other devices"
-msgstr ""
+msgstr "Видим за другите устройства"
 
 #: ui/General.qml:73
-#, fuzzy, kde-format
-#| msgid "On login:"
+#, kde-format
 msgctxt "@title:group completes e.g. … Enable Bluetooth"
 msgid "On login:"
 msgstr "При влизане:"
 
 #: ui/General.qml:75
-#, fuzzy, kde-format
-#| msgid "Enable Bluetooth"
+#, kde-format
 msgctxt "@option:radio completes On login: …"
 msgid "Enable Bluetooth"
 msgstr "Активиране на Bluetooth"
 
 #: ui/General.qml:88
-#, fuzzy, kde-format
-#| msgid "Disable Bluetooth"
+#, kde-format
 msgctxt "@option:radio completes On login: …"
 msgid "Disable Bluetooth"
 msgstr "Изключване на Bluetooth"
 
 #: ui/General.qml:101
-#, fuzzy, kde-format
-#| msgid "Restore previous status"
+#, kde-format
 msgctxt "@option:radio completes On login: …"
 msgid "Restore previous status"
 msgstr "Възстановяване на предишно състояние"
 
 #: ui/General.qml:117
-#, fuzzy, kde-format
-#| msgid "When receiving files:"
+#, kde-format
 msgctxt "@title:group completes e.g. … Ask for confirmation"
 msgid "When receiving files:"
 msgstr "При получаване на файлове:"
 
 #: ui/General.qml:120
-#, fuzzy, kde-format
-#| msgid "Ask for confirmation"
+#, kde-format
 msgctxt "@option:radio completes When receiving files:…"
 msgid "Ask for confirmation"
-msgstr "Изискване на  потвърждение"
+msgstr "Изискване на потвърждение"
 
 #: ui/General.qml:130
-#, fuzzy, kde-format
-#| msgid "Accept for trusted devices"
+#, kde-format
 msgctxt "@option:radio completes When receiving files:…"
 msgid "Accept for trusted devices"
-msgstr "Приемане само на надеждни устройства"
+msgstr "Приемане за надеждни устройства"
 
 #: ui/General.qml:141
-#, fuzzy, kde-format
-#| msgid "Always accept"
+#, kde-format
 msgctxt "@option:radio completes When receiving files:…"
 msgid "Always accept"
 msgstr "Приемане винаги"
 
 #: ui/General.qml:151
-#, fuzzy, kde-format
-#| msgid "Save files in:"
+#, kde-format
 msgctxt "@label:textbox"
 msgid "Save files in:"
-msgstr "Запазване на файлове като:"
+msgstr "Запазване на файлове в:"
 
 #: ui/General.qml:165
-#, fuzzy, kde-format
-#| msgid "Select folder"
+#, kde-format
 msgctxt "@action:button tooltip/accessible only"
 msgid "Select folder"
-msgstr "Избор на папка"
+msgstr "Избиране на папка"
 
 #: ui/General.qml:179
-#, fuzzy, kde-format
-#| msgid "Select folder"
+#, kde-format
 msgctxt "@title:window dialog title"
 msgid "Select folder"
-msgstr "Избор на папка"
+msgstr "Избиране на папка"
 
 #: ui/main.qml:34
 #, kde-format
