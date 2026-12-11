@@ -20,7 +20,7 @@ QtObject {
     property var registerCallForDeviceUbi: null
 
     function open(device: BluezQt.Device): void {
-        const dialog = dialogComponent.createObject(this, { device, deviceName: device.name });
+        const dialog = dialogComponent.createObject(this, { device, deviceName: device.name }) as Kirigami.PromptDialog;
         dialog.open();
     }
 
@@ -36,8 +36,8 @@ QtObject {
             // Not bound to the device: it can be gone while the dialog is still closing
             required property string deviceName
 
-            title: i18nd("bluedevil", "Forget this Device?")
-            subtitle: i18nd("bluedevil", "Are you sure you want to forget \"%1\"?", deviceName)
+            title: i18ndc("bluedevil", "@title:window dialog tilte", "Forget this Device?")
+            subtitle: i18ndc("bluedevil", "@info %1 is device name", "Are you sure you want to forget \"%1\"?", deviceName)
 
             parent: root.parent
             showCloseButton: false

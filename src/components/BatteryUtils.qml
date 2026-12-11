@@ -93,7 +93,7 @@ QtObject {
 
         if (identifier === "") {
             return percentageValid
-                ? root.__i18n.i18n("%1% Battery", battery.percentage)
+                ? root.__i18n.i18nc("@info battery level %1 is value in percent", "%1% Battery", battery.percentage)
                 : root.__i18n.i18nc("@info Bluetooth battery level is unknown", "Battery level unknown");
         }
 

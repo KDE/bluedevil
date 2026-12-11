@@ -31,28 +31,26 @@ KCMUtils.ScrollViewKCM {
 
     actions: [
         Kirigami.Action {
-            text: i18n("Pair Device…")
+            text: i18nc("@action:button", "Pair Device…")
             icon.name: "list-add-symbolic"
             onTriggered: root.KCMUtils.ConfigModule.runWizard(root)
             visible: BluezQt.Manager.bluetoothOperational
             displayHint: Kirigami.DisplayHint.KeepVisible
         },
         Kirigami.Action {
-            text: i18n("Configure…")
+            text: i18nc("@action:button", "Configure…")
             icon.name: "configure-symbolic"
             onTriggered: root.KCMUtils.ConfigModule.push("General.qml")
             visible: BluezQt.Manager.bluetoothOperational
         },
         Kirigami.Action {
             id: toggleBluetoothAction
-            text: i18nc("@action: button as in, 'enable Bluetooth'", "Enabled")
+            text: i18nc("@option:check switch, as in, 'enable Bluetooth'", "Enabled")
             icon.name: "network-bluetooth-symbolic"
             checkable: true
             checked: BluezQt.Manager.bluetoothOperational
             visible: BluezQt.Manager.rfkill.state !== BluezQt.Rfkill.Unknown
-            onToggled: source => {
-                root.toggleBluetooth();
-            }
+            onToggled: root.toggleBluetooth()
             displayComponent: QQC2.Switch {
                 action: toggleBluetoothAction
             }
@@ -123,8 +121,8 @@ KCMUtils.ScrollViewKCM {
             // bluetooth is disabled even when there are physical devices
             visible: BluezQt.Manager.rfkill.state === BluezQt.Rfkill.Unknown
             icon.name: "edit-none"
-            text: i18n("No Bluetooth adapters found")
-            explanation: i18n("Connect an external Bluetooth adapter")
+            text: i18nc("@info:status", "No Bluetooth adapters found")
+            explanation: i18nc("@info:usagetip", "Connect an external Bluetooth adapter")
             width: parent.width - (Kirigami.Units.largeSpacing * 4)
             anchors.centerIn: parent
         }
@@ -133,13 +131,13 @@ KCMUtils.ScrollViewKCM {
             id: bluetoothDisabledMessage
             visible: BluezQt.Manager.operational && !BluezQt.Manager.bluetoothOperational && !noBluetoothMessage.visible
             icon.name: "network-bluetooth-inactive"
-            text: i18n("Bluetooth is disabled")
+            text: i18nc("@info:status", "Bluetooth is disabled")
             width: parent.width - (Kirigami.Units.largeSpacing * 4)
             anchors.centerIn: parent
 
             helpfulAction: Kirigami.Action {
                 icon.name: "network-bluetooth-symbolic"
-                text: i18n("Enable")
+                text: i18nc("@action:button helpfulAction enable bluetooth", "Enable")
                 onTriggered: {
                     root.setBluetoothEnabled(true);
                 }
@@ -149,8 +147,8 @@ KCMUtils.ScrollViewKCM {
         Kirigami.PlaceholderMessage {
             visible: !noBluetoothMessage.visible && !bluetoothDisabledMessage.visible && list.count === 0
             icon.name: "network-bluetooth-activated"
-            text: i18n("No devices paired")
-            explanation: xi18nc("@info", "Click <interface>Pair Device…</interface> to pair some")
+            text: i18nc("@info:status", "No devices paired")
+            explanation: xi18nc("@info:usagetip", "Click <interface>Pair Device…</interface> to pair some")
             width: parent.width - (Kirigami.Units.largeSpacing * 4)
             anchors.centerIn: parent
         }

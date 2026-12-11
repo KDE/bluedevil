@@ -35,6 +35,7 @@ PlasmoidItem {
         toggleBluetoothAction: root.toggleBluetoothAction
         toggleBadgeAction: root.toggleBadgeAction
         configureAction: root.configureAction
+        onSetBluetoothEnabledRequested: enable => root.setBluetoothEnabled(enable)
     }
 
     Plasmoid.status: BluezQt.Manager.bluetoothOperational ? PlasmaCore.Types.ActiveStatus : PlasmaCore.Types.PassiveStatus
@@ -49,27 +50,27 @@ PlasmoidItem {
         }
         return "network-bluetooth-symbolic";
     }
-    toolTipMainText: i18n("Bluetooth")
+    toolTipMainText: i18nc("@info:tooltip widget tooltip main", "Bluetooth")
     toolTipSubText: {
         const connectedDevices = BluezQt.Manager.connectedDevices;
         if (BluezQt.Manager.bluetoothBlocked) {
-            return i18n("Bluetooth is disabled; middle-click to enable");
+            return i18nc("@info:tooltip widget tooltip sub", "Bluetooth is disabled; middle-click to enable");
         }
         if (!BluezQt.Manager.bluetoothOperational) {
             if (BluezQt.Manager.adapters.length === 0) {
-                return i18n("No adapters available");
+                return i18nc("@info:tooltip widget tooltip sub", "No adapters available");
             }
-            return i18n("Bluetooth is offline");
+            return i18nc("@info:tooltip widget tooltip sub", "Bluetooth is offline");
         }
 
-        const hint = i18n("Middle-click to disable Bluetooth");
+        const hint = i18nc("@info:tooltip widget tooltip sub", "Middle-click to disable Bluetooth");
 
         if (connectedDevices.length === 0) {
-            return "%1\n%2".arg(i18n("No connected devices")).arg(hint);
+            return "%1\n%2".arg(i18nc("@info:tooltip widget tooltip sub", "No connected devices")).arg(hint);
 
         } else if (connectedDevices.length === 1) {
             const device = connectedDevices[0];
-            const name = i18n("%1 connected", device.name);
+            const name = i18nc("@info:tooltip widget tooltip sub %1 is device name", "%1 connected", device.name);
             const batteryText = BluedevilComponents.BatteryUtils.batteryLabels(device).join(" · ");
             let text = batteryText !== "" ? "%1 · %2".arg(name).arg(batteryText) : name;
             return "%1\n%2".arg(text).arg(hint);
@@ -112,9 +113,7 @@ PlasmoidItem {
             checkable: true
             checked: BluezQt.Manager.bluetoothOperational
             visible: BluezQt.Manager.bluetoothBlocked || BluezQt.Manager.adapters.length > 0
-            onTriggered: checked => {
-                root.setBluetoothEnabled(checked);
-            }
+            onTriggered: root.setBluetoothEnabled(checked);
         },
         PlasmaCore.Action {
             id: addDeviceAction
@@ -122,7 +121,7 @@ PlasmoidItem {
             icon.name: "list-add-symbolic"
             priority: PlasmaCore.Action.HighPriority
             visible: !BluezQt.Manager.bluetoothBlocked
-            onTriggered: checked => PlasmaBt.LaunchApp.launchWizard()
+            onTriggered: PlasmaBt.LaunchApp.launchWizard()
         },
         PlasmaCore.Action {
             id: toggleBadgeAction
@@ -131,9 +130,7 @@ PlasmoidItem {
             alwaysShowAsMenu: true
             checkable: true
             checked: Plasmoid.configuration.showNumberOfConnectedDevices
-            onTriggered: checked => {
-                Plasmoid.configuration.showNumberOfConnectedDevices = checked;
-            }
+            onTriggered: Plasmoid.configuration.showNumberOfConnectedDevices = checked;
         }
     ]
 
@@ -141,7 +138,7 @@ PlasmoidItem {
         id: configureAction
         text: i18nc("@action:inmenu", "Configure &Bluetooth…")
         icon.name: "configure-symbolic"
-        onTriggered: checked => KCMUtils.KCMLauncher.openSystemSettings("kcm_bluetooth")
+        onTriggered: KCMUtils.KCMLauncher.openSystemSettings("kcm_bluetooth")
     }
 
     Component.onCompleted: {

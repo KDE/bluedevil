@@ -13,7 +13,6 @@ import QtQuick.Controls as QQC2
 
 import org.kde.bluezqt as BluezQt
 import org.kde.kirigami as Kirigami
-import org.kde.ksvg as KSvg
 import org.kde.plasma.components as PlasmaComponents3
 import org.kde.plasma.core as PlasmaCore
 import org.kde.plasma.extras as PlasmaExtras
@@ -31,6 +30,8 @@ PlasmaExtras.Representation {
     required property PlasmaCore.Action configureAction
 
     readonly property bool emptyList: BluezQt.Manager.devices.length === 0
+
+    signal setBluetoothEnabledRequested(bool enable)
 
     implicitWidth: Kirigami.Units.gridUnit * 24
     implicitHeight: Kirigami.Units.gridUnit * 24
@@ -70,17 +71,17 @@ PlasmaExtras.Representation {
         text: root.addDeviceAction.text
         icon.name: root.addDeviceAction.icon.name
 
-        onTriggered: source => root.addDeviceAction.trigger()
+        onTriggered: root.addDeviceAction.trigger()
     }
 
     // Unlike the associated Plasma Action, this one is for a non-checkable button
     QQC2.Action {
         id: enableBluetoothAction
 
-        text: i18n("Enable")
+        text: i18nc("@action:button enable bluetooth", "Enable")
         icon.name: root.toggleBluetoothAction.icon.name
 
-        onTriggered: source => root.plasmoidItem.setBluetoothEnabled(true)
+        onTriggered: root.setBluetoothEnabledRequested(true)
     }
 
     header: Toolbar {
@@ -103,7 +104,7 @@ PlasmaExtras.Representation {
         // HACK: workaround for https://bugreports.qt.io/browse/QTBUG-83890
         PlasmaComponents3.ScrollBar.horizontal.policy: PlasmaComponents3.ScrollBar.AlwaysOff
 
-        contentWidth: availableWidth - contentItem.leftMargin - contentItem.rightMargin
+        contentWidth: availableWidth - listView.leftMargin - listView.rightMargin
 
         contentItem: ListView {
             id: listView
@@ -153,11 +154,11 @@ PlasmaExtras.Representation {
                         // We cannot use the adapter count here because that can be zero when
                         // bluetooth is disabled even when there are physical devices
                         if (BluezQt.Manager.rfkill.state === BluezQt.Rfkill.Unknown) {
-                            return i18n("No Bluetooth adapters available");
+                            return i18nc("@info:status", "No Bluetooth adapters available");
                         } else if (!BluezQt.Manager.bluetoothOperational) {
-                            return i18n("Bluetooth is disabled");
+                            return i18nc("@info:status", "Bluetooth is disabled");
                         } else if (root.emptyList) {
-                            return i18n("No devices paired");
+                            return i18nc("@info:status", "No devices paired");
                         } else {
                             return "";
                         }

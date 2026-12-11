@@ -19,7 +19,7 @@ Kirigami.Action {
     text: i18nc("@action:button %1 is the name of a Bluetooth device", "Forget \"%1\"", device?.name ?? "");
     icon.name: "edit-delete-remove-symbolic"
 
-    onTriggered: source => {
+    onTriggered: {
         // Device may get deleted, in which case the action becomes invalid and should not be triggered.
         if (dialog !== null && device !== null) {
             dialog.open(device);
