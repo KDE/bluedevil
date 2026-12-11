@@ -58,7 +58,7 @@ PlasmaExtras.ExpandableListItem {
             }
         }
         enabled: !root.isBusy
-        onTriggered: source => {
+        onTriggered: {
             if (root.model.Blocked) {
                 root.model.Device.blocked = false;
             } else {
@@ -72,9 +72,8 @@ PlasmaExtras.ExpandableListItem {
             id: browseFilesButton
             enabled: root.model.Uuids.indexOf(BluezQt.Services.ObexFileTransfer) !== -1
             icon.name: "folder-symbolic"
-            text: i18n("Browse Files")
-
-            onTriggered: source => {
+            text: i18nc("@action:button browse files on device", "Browse Files")
+            onTriggered: {
                 const url = "obexftp://%1/".arg(root.model.Address.replace(/:/g, "-"));
                 Qt.openUrlExternally(url);
             }
@@ -83,17 +82,14 @@ PlasmaExtras.ExpandableListItem {
             id: sendFileButton
             enabled: root.model.Uuids.indexOf(BluezQt.Services.ObexObjectPush) !== -1
             icon.name: "document-share-symbolic"
-            text: i18n("Send File")
-
-            onTriggered: source => {
-                PlasmaBt.LaunchApp.launchSendFile(root.model.Ubi);
-            }
+            text: i18nc("@action:button send file to device", "Send File")
+            onTriggered: PlasmaBt.LaunchApp.launchSendFile(root.model.Ubi);
         },
         QQC2.Action {
             id: forgetButton
             icon.name: "edit-delete-remove-symbolic"
             text: i18nc("@action:button Forget a Bluetooth device", "Forget")
-            onTriggered: source => {
+            onTriggered: {
                 root.forgetDeviceDialog.open(root.model.Device);
             }
         },
@@ -102,7 +98,7 @@ PlasmaExtras.ExpandableListItem {
             enabled: Plasmoid.configuration.showBlockedDevicesInTray && !root.model.Blocked
             icon.name: "object-locked-symbolic"
             text: i18nc("@action:button Block a Bluetooth device", "Block")
-            onTriggered: source => {
+            onTriggered: {
                 if (root.model.Device) {
                     root.model.Device.blocked = true;
                 }
@@ -149,7 +145,7 @@ PlasmaExtras.ExpandableListItem {
                 }
 
                 PlasmaExtras.MenuItem {
-                    text: i18n("Copy")
+                    text: i18nc("@action:inmenu copy text to clipboard", "Copy")
                     icon: "edit-copy-symbolic"
                     enabled: contextMenu.text !== ""
                     onClicked: clipboard.content = contextMenu.text
@@ -176,7 +172,7 @@ PlasmaExtras.ExpandableListItem {
                 }
 
                 onPressed: mouse => {
-                    const item = detailsGrid.childAt(mouse.x, mouse.y) as PlasmaComponents3.Label;
+                    const item = detailsGrid.childAt(mouse.x, mouse.y) as DetailLabel;
                     if (!item || !item.isContent) {
                         return; // only let users copy the value on the right
                     }
@@ -201,18 +197,20 @@ PlasmaExtras.ExpandableListItem {
                     columns: 2
                     rowSpacing: Kirigami.Units.smallSpacing / 4
 
+                    component DetailLabel: PlasmaComponents3.Label {
+                        required property int index
+                        required property string modelData
+
+                        readonly property bool isContent: index % 2
+                    }
+
                     Repeater {
                         id: repeater
 
                         model: root.currentDeviceDetails
 
-                        PlasmaComponents3.Label {
+                        delegate: DetailLabel {
                             id: detailLabel
-
-                            required property int index
-                            required property string modelData
-
-                            readonly property bool isContent: index % 2
 
                             Layout.fillWidth: true
 
@@ -252,7 +250,7 @@ PlasmaExtras.ExpandableListItem {
     on__IsTrustedChanged: root.createContent()
 
     function boolToString(value: bool): string {
-        return value ? i18n("Yes") : i18n("No");
+        return value ? i18nc("@label property is true, e.g. Trusted", "Yes") : i18nc("@label property is false, e.g. Trusted", "No");
     }
 
     function adapterName(adapter: BluezQt.Adapter): string {
@@ -266,14 +264,14 @@ PlasmaExtras.ExpandableListItem {
         const details = [];
 
         if (model.Name !== model.RemoteName) {
-            details.push(i18n("Remote Name"));
+            details.push(i18nc("@label remote name of device", "Remote Name"));
             details.push(model.RemoteName);
         }
 
-        details.push(i18n("Address"));
+        details.push(i18nc("@label technical bluetooth address", "Address"));
         details.push(model.Address);
 
-        details.push(i18n("Paired"));
+        details.push(i18nc("@label paired state", "Paired"));
         details.push(boolToString(model.Paired));
 
         details.push(i18nc("@label", "Connection policy"));
@@ -285,7 +283,7 @@ PlasmaExtras.ExpandableListItem {
             details.push(i18nc("@option:radio", "Must connect manually"));
         }
 
-        details.push(i18n("Adapter"));
+        details.push(i18nc("@label adapter connected to device", "Adapter"));
         details.push(adapterName(model.Adapter));
 
         currentDeviceDetails = details;
@@ -293,15 +291,15 @@ PlasmaExtras.ExpandableListItem {
 
     function infoText(): string {
         if (model.Connecting) {
-            return i18n("Connecting");
+            return i18nc("@info:status connecting to device", "Connecting");
         } else if (model.Disconnecting) {
-            return i18n("Disconnecting");
+            return i18nc("@info:status disconnecting from device", "Disconnecting");
         }
 
         const labels = [];
 
         if (model.ConnectionFailed) {
-            labels.push(i18n("Connection failed"));
+            labels.push(i18nc("@info:status connection attempt failed", "Connection failed"));
         }
 
         const batteryLabels = BluedevilComponents.BatteryUtils.batteryLabels(model.Device);
@@ -311,60 +309,60 @@ PlasmaExtras.ExpandableListItem {
 
         switch (model.Type) {
         case BluezQt.Device.Headset:
-            labels.push(i18n("Headset"));
+            labels.push(i18nc("@label bluetooth device type", "Headset"));
             break;
         case BluezQt.Device.Headphones:
-            labels.push("Headphones");
+            labels.push(i18nc("@label bluetooth device type", "Headphones"));
             break;
         case BluezQt.Device.OtherAudio:
-            labels.push(i18n("Audio device"));
+            labels.push(i18nc("@label bluetooth device type", "Audio device"));
             break;
 
         case BluezQt.Device.Keyboard:
-            labels.push(i18n("Keyboard"));
+            labels.push(i18nc("@label bluetooth device type", "Keyboard"));
             break;
         case BluezQt.Device.Mouse:
-            labels.push(i18n("Mouse"));
+            labels.push(i18nc("@label bluetooth device type", "Mouse"));
             break;
         case BluezQt.Device.Joypad:
-            labels.push(i18n("Game controller"));
+            labels.push(i18nc("@label bluetooth device type", "Game controller"));
             break;
         case BluezQt.Device.Tablet:
-            labels.push(i18n("Drawing tablet"));
+            labels.push(i18nc("@label bluetooth device type", "Drawing tablet"));
             break;
 
         case BluezQt.Device.Phone:
-            labels.push(i18n("Phone"));
+            labels.push(i18nc("@label bluetooth device type", "Phone"));
             break;
         case BluezQt.Device.Camera:
-            labels.push(i18n("Camera"));
+            labels.push(i18nc("@label bluetooth device type", "Camera"));
             break;
         case BluezQt.Device.Printer:
-            labels.push(i18n("Printer"));
+            labels.push(i18nc("@label bluetooth device type", "Printer"));
             break;
 
         default:
             const profiles = [];
 
             if (model.Uuids.indexOf(BluezQt.Services.ObexFileTransfer) !== -1) {
-                profiles.push(i18n("File transfer"));
+                profiles.push(i18nc("@label bluetooth device type/capability", "File transfer"));
             }
             if (model.Uuids.indexOf(BluezQt.Services.ObexObjectPush) !== -1) {
-                profiles.push(i18n("Send file"));
+                profiles.push(i18nc("@label bluetooth device type/capability", "Send file"));
             }
             if (model.Uuids.indexOf(BluezQt.Services.HumanInterfaceDevice) !== -1) {
-                profiles.push(i18n("Input"));
+                profiles.push(i18nc("@label bluetooth device type/capability", "Input"));
             }
             if (model.Uuids.indexOf(BluezQt.Services.AdvancedAudioDistribution) !== -1) {
-                profiles.push(i18n("Audio"));
+                profiles.push(i18nc("@label bluetooth device type/capability", "Audio"));
             }
             if (model.Uuids.indexOf(BluezQt.Services.Nap) !== -1) {
-                profiles.push(i18n("Network"));
+                profiles.push(i18nc("@label bluetooth device type/capability", "Network"));
             }
 
             if (profiles.length === 0) {
                 // None of the above
-                profiles.push(i18n("Other device"));
+                profiles.push(i18nc("@label bluetooth unknown device type", "Other device"));
             }
 
             labels.push(profiles.join(", "));
