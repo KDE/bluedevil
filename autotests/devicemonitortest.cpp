@@ -57,9 +57,12 @@ public:
 
     void prepareForSleep(bool active)
     {
-        QDBusMessage signal = QDBusMessage::createSignal(u"/org/freedesktop/login1"_s, u"org.freedesktop.login1.Manager"_s, u"PrepareForSleep"_s);
-        signal << active;
-        m_connection.send(signal);
+        sendLogindSignal(u"PrepareForSleep"_s, active);
+    }
+
+    void prepareForShutdown(bool active)
+    {
+        sendLogindSignal(u"PrepareForShutdown"_s, active);
     }
 
     void removeAdapter()
@@ -155,6 +158,13 @@ private:
         return objects;
     }
 
+    void sendLogindSignal(const QString &name, bool active)
+    {
+        QDBusMessage signal = QDBusMessage::createSignal(u"/org/freedesktop/login1"_s, u"org.freedesktop.login1.Manager"_s, name);
+        signal << active;
+        m_connection.send(signal);
+    }
+
     void sendInterfacesAdded(const QString &path, const Interfaces &interfaces)
     {
         QDBusMessage signal = QDBusMessage::createSignal(u"/"_s, u"org.freedesktop.DBus.ObjectManager"_s, u"InterfacesAdded"_s);
@@ -195,8 +205,13 @@ private Q_SLOTS:
     void reconnectsWhenAdapterReturnsAfterResume();
     void reconnectsWhenAdapterIsResetJustAfterResume();
     void leavesDeviceDisconnectedBeforeSleepAlone();
+    void reconnectsAfterReboot();
+    void savesOnExitAfterCancelledShutdown();
 
 private:
+    void startDaemon();
+    void restart();
+
     QProcess m_bus;
     QString m_busAddress;
     std::unique_ptr<FakeSystem> m_system;
@@ -248,6 +263,15 @@ void DeviceMonitorTest::init()
     m_system = std::make_unique<FakeSystem>(QDBusConnection::connectToBus(m_busAddress, u"fakesystem"_s));
     QVERIFY(m_system->start());
 
+    startDaemon();
+    QVERIFY(m_system->powerRequests > 0);
+    QVERIFY(m_system->deviceConnected);
+    m_system->powerRequests = 0;
+    m_system->connectRequests = 0;
+}
+
+void DeviceMonitorTest::startDaemon()
+{
     const auto factory = KPluginFactory::loadFactory(KPluginMetaData(QStringLiteral(KDED_PLUGIN_PATH)));
     QVERIFY2(factory, qPrintable(factory.errorString));
     m_daemon.reset(factory.plugin->create<KDEDModule>());
@@ -256,10 +280,16 @@ void DeviceMonitorTest::init()
     // The daemon restores the adapter's state one second after finding it. Let that
     // finish, so that it doesn't get mixed up with what the tests do.
     QTest::qWait(1500);
-    QVERIFY(m_system->powerRequests > 0);
-    QVERIFY(m_system->deviceConnected);
-    m_system->powerRequests = 0;
-    m_system->connectRequests = 0;
+}
+
+// Ends the session and starts a new one, with the device disconnected
+void DeviceMonitorTest::restart()
+{
+    cleanup();
+    m_system = std::make_unique<FakeSystem>(QDBusConnection::connectToBus(m_busAddress, u"fakesystem"_s));
+    m_system->deviceConnected = false;
+    QVERIFY(m_system->start());
+    startDaemon();
 }
 
 void DeviceMonitorTest::cleanup()
@@ -353,6 +383,32 @@ void DeviceMonitorTest::leavesDeviceDisconnectedBeforeSleepAlone()
     QTest::qWait(300);
     QCOMPARE(m_system->connectRequests, 0);
     m_system->setDeviceConnected(true);
+}
+
+void DeviceMonitorTest::reconnectsAfterReboot()
+{
+    // bluetoothd may be stopped before the session is, which removes everything
+    m_system->prepareForShutdown(true);
+    m_system->removeAdapter();
+    QTest::qWait(100);
+
+    restart();
+
+    QVERIFY(m_system->deviceConnected);
+}
+
+void DeviceMonitorTest::savesOnExitAfterCancelledShutdown()
+{
+    m_system->prepareForShutdown(true);
+    m_system->prepareForShutdown(false);
+    m_system->setDeviceConnected(false);
+    QTest::qWait(100);
+
+    restart();
+
+    QCOMPARE(m_system->connectRequests, 0);
+    m_system->setDeviceConnected(true);
+    QTest::qWait(100);
 }
 
 QTEST_GUILESS_MAIN(DeviceMonitorTest)

@@ -63,6 +63,12 @@ DeviceMonitor::DeviceMonitor(BlueDevilDaemon *daemon)
                                          QStringLiteral("PrepareForSleep"),
                                          this,
                                          SLOT(login1PrepareForSleep(bool)));
+    QDBusConnection::systemBus().connect(QStringLiteral("org.freedesktop.login1"),
+                                         QStringLiteral("/org/freedesktop/login1"),
+                                         QStringLiteral("org.freedesktop.login1.Manager"),
+                                         QStringLiteral("PrepareForShutdown"),
+                                         this,
+                                         SLOT(login1PrepareForShutdown(bool)));
 
     // Before setting the initial state, we need to wait for the manager to be operational
     if (m_manager->isOperational()) {
@@ -164,8 +170,27 @@ void DeviceMonitor::login1PrepareForSleep(bool active)
     }
 }
 
+void DeviceMonitor::login1PrepareForShutdown(bool active)
+{
+    if (!m_isParentValid) {
+        return;
+    }
+
+    // Save the state now, because bluetoothd may be stopped before we are. By then all devices are
+    // disconnected, so don't save it again on exit, unless the shutdown is cancelled.
+    if (active) {
+        qCDebug(BLUEDEVIL_KDED_LOG) << "About to shut down";
+        saveState();
+    }
+    m_isShuttingDown = active;
+}
+
 void DeviceMonitor::saveState()
 {
+    if (m_isShuttingDown) {
+        return;
+    }
+
     KConfigGroup adaptersGroup = GlobalSettings::self()->config()->group("Adapters");
 
     if (m_manager->isBluetoothBlocked()) {

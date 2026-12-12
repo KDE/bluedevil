@@ -34,6 +34,7 @@ private Q_SLOTS:
 
     void deviceConnectedChanged(bool connected);
     void login1PrepareForSleep(bool active);
+    void login1PrepareForShutdown(bool active);
 
 private:
     void setInitialState();
@@ -49,6 +50,7 @@ private:
 
     BluezQt::Manager *m_manager;
     bool m_isParentValid;
+    bool m_isShuttingDown = false;
     QDeadlineTimer m_resumeDeadline;
     KFilePlacesModel *m_places = nullptr;
 };
