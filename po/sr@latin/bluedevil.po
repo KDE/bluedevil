@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: bluedevil\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-04 01:03+0000\n"
-"PO-Revision-Date: 2026-10-03 22:09+0200\n"
+"PO-Revision-Date: 2026-12-11 18:18+0100\n"
 "Last-Translator: Nemanja Hiršl <nemhirsl@gmail.com>\n"
 "Language-Team: Serbian <kde-i18n-sr@kde.org>\n"
 "Language: sr@latin\n"
@@ -34,30 +34,30 @@ msgstr "caslav.ilic@gmx.net,nemhirsl@gmail.com"
 #, kde-format
 msgctxt "@label Bluetooth battery for the left earbud"
 msgid "Left"
-msgstr ""
+msgstr "Leva"
 
 #: components/BatteryUtils.qml:81
 #, kde-format
 msgctxt "@label Bluetooth battery for the right earbud"
 msgid "Right"
-msgstr ""
+msgstr "Desna"
 
 #: components/BatteryUtils.qml:83
 #, kde-format
 msgctxt "@label Bluetooth battery for the charging case"
 msgid "Case"
-msgstr ""
+msgstr "Kutija"
 
 #: components/BatteryUtils.qml:96
 #, kde-format
 msgid "%1% Battery"
-msgstr ""
+msgstr "Baterija na %1%"
 
 #: components/BatteryUtils.qml:97
 #, kde-format
 msgctxt "@info Bluetooth battery level is unknown"
 msgid "Battery level unknown"
-msgstr ""
+msgstr "Nivo baterije nepoznat"
 
 #: components/BatteryUtils.qml:102
 #, kde-format
@@ -65,13 +65,13 @@ msgctxt ""
 "@info Bluetooth component battery level; %1 is the component name and %2 is "
 "the percentage"
 msgid "%1: %2%"
-msgstr ""
+msgstr "%1: %2%"
 
 #: components/BatteryUtils.qml:103
 #, kde-format
 msgctxt "@info Bluetooth component battery level; %1 is the component name"
 msgid "%1: Unknown"
-msgstr ""
+msgstr "%1: nepoznato"
 
 #: components/ForgetDeviceDialog.qml:39
 #, kde-format
