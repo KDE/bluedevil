@@ -19,7 +19,13 @@
 #include <BluezQt/Adapter>
 #include <BluezQt/Device>
 #include <BluezQt/Manager>
+#include <BluezQt/PendingCall>
 #include <BluezQt/Services>
+
+using namespace std::chrono_literals;
+
+// How long after resuming an adapter that appears is considered to be one that was reset by it
+static constexpr auto s_adapterResetTimeout = 30s;
 
 DeviceMonitor::DeviceMonitor(BlueDevilDaemon *daemon)
     : QObject(daemon)
@@ -153,6 +159,7 @@ void DeviceMonitor::login1PrepareForSleep(bool active)
         saveState();
     } else {
         qCDebug(BLUEDEVIL_KDED_LOG) << "About to resume";
+        m_resumeDeadline.setRemainingTime(s_adapterResetTimeout);
         restoreState();
     }
 }
@@ -222,7 +229,14 @@ void DeviceMonitor::restoreAdapter(BluezQt::AdapterPtr adapter)
     KConfigGroup adaptersGroup = GlobalSettings::self()->config()->group("Adapters");
 
     const QString &key = QStringLiteral("%1_powered").arg(adapter->address());
-    adapter->setPowered(adaptersGroup.readEntry<bool>(key, true));
+    const bool powered = adaptersGroup.readEntry<bool>(key, true);
+    BluezQt::PendingCall *call = adapter->setPowered(powered);
+
+    // Some adapters are reset when resuming from suspend. Their devices can't be connected until
+    // the adapter is back and powered on, which is too late for restoreState(), so do it now.
+    if (powered && !m_resumeDeadline.hasExpired()) {
+        connect(call, &BluezQt::PendingCall::finished, this, &DeviceMonitor::restoreConnectedDevices);
+    }
 }
 
 void DeviceMonitor::clearPlaces()

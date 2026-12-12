@@ -7,6 +7,7 @@
 
 #pragma once
 
+#include <QDeadlineTimer>
 #include <QObject>
 
 #include <BluezQt/Types>
@@ -48,5 +49,6 @@ private:
 
     BluezQt::Manager *m_manager;
     bool m_isParentValid;
+    QDeadlineTimer m_resumeDeadline;
     KFilePlacesModel *m_places = nullptr;
 };
