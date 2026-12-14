@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-24 17:04+0000\n"
+"POT-Creation-Date: 2026-12-14 00:28+0000\n"
 "PO-Revision-Date: 2026-04-26 22:58+0200\n"
 "Last-Translator: Shinjo Park <kde@peremen.name>\n"
 "Language-Team: Korean <kde-kr@kde.org>\n"
@@ -59,259 +59,309 @@ msgctxt "Notification when the connection failed due to NotReady"
 msgid "The device is not ready"
 msgstr "장치가 준비되지 않았음"
 
-#: qml/DeviceItem.qml:41
+#: qml/DeviceItem.qml:53
 #, kde-format
+msgctxt "@action:button Unblock a Bluetooth device"
+msgid "Unblock"
+msgstr ""
+
+#: qml/DeviceItem.qml:55
+#, fuzzy, kde-format
+#| msgid "Disconnect"
+msgctxt "@action:button"
 msgid "Disconnect"
 msgstr "연결 끊기"
 
-#: qml/DeviceItem.qml:41
-#, kde-format
+#: qml/DeviceItem.qml:57
+#, fuzzy, kde-format
+#| msgid "Connect"
+msgctxt "@action:button"
 msgid "Connect"
 msgstr "연결"
 
-#: qml/DeviceItem.qml:52
+#: qml/DeviceItem.qml:75
 #, kde-format
 msgid "Browse Files"
 msgstr "파일 탐색"
 
-#: qml/DeviceItem.qml:63
+#: qml/DeviceItem.qml:86
 #, kde-format
 msgid "Send File"
 msgstr "파일 보내기"
 
-#: qml/DeviceItem.qml:72
+#: qml/DeviceItem.qml:95
 #, kde-format
 msgctxt "@action:button Forget a Bluetooth device"
 msgid "Forget"
 msgstr "잊기"
 
-#: qml/DeviceItem.qml:118
+#: qml/DeviceItem.qml:104
+#, fuzzy, kde-format
+#| msgctxt "@title:column Blocked Bluetooth devices"
+#| msgid "Blocked"
+msgctxt "@action:button Block a Bluetooth device"
+msgid "Block"
+msgstr "차단됨"
+
+#: qml/DeviceItem.qml:152
 #, kde-format
 msgid "Copy"
 msgstr "복사"
 
-#: qml/DeviceItem.qml:214
+#: qml/DeviceItem.qml:255
 #, kde-format
 msgid "Yes"
 msgstr "예"
 
-#: qml/DeviceItem.qml:214
+#: qml/DeviceItem.qml:255
 #, kde-format
 msgid "No"
 msgstr "아니요"
 
-#: qml/DeviceItem.qml:220
+#: qml/DeviceItem.qml:261
 #, kde-format
 msgctxt "@label %1 is human-readable adapter name, %2 is HCI"
 msgid "%1 (%2)"
 msgstr "%1(%2)"
 
-#: qml/DeviceItem.qml:228
+#: qml/DeviceItem.qml:269
 #, kde-format
 msgid "Remote Name"
 msgstr "원격 이름"
 
-#: qml/DeviceItem.qml:232
+#: qml/DeviceItem.qml:273
 #, kde-format
 msgid "Address"
 msgstr "주소"
 
-#: qml/DeviceItem.qml:235
+#: qml/DeviceItem.qml:276
 #, kde-format
 msgid "Paired"
 msgstr "페어링됨"
 
-#: qml/DeviceItem.qml:238
-#, kde-format
-msgid "Trusted"
-msgstr "신뢰함"
+#: qml/DeviceItem.qml:279
+#, fuzzy, kde-format
+#| msgid "Connection failed"
+msgctxt "@label"
+msgid "Connection policy"
+msgstr "연결 실패"
 
-#: qml/DeviceItem.qml:241
+#: qml/DeviceItem.qml:281
+#, fuzzy, kde-format
+#| msgctxt "@title:column Blocked Bluetooth devices"
+#| msgid "Blocked"
+msgctxt "@option:radio"
+msgid "Blocked"
+msgstr "차단됨"
+
+#: qml/DeviceItem.qml:283
+#, kde-format
+msgctxt "@option:radio"
+msgid "Can connect automatically"
+msgstr ""
+
+#: qml/DeviceItem.qml:285
+#, kde-format
+msgctxt "@option:radio"
+msgid "Must connect manually"
+msgstr ""
+
+#: qml/DeviceItem.qml:288
 #, kde-format
 msgid "Adapter"
 msgstr "어댑터"
 
-#: qml/DeviceItem.qml:249
+#: qml/DeviceItem.qml:296
 #, kde-format
 msgid "Connecting"
 msgstr "연결 중"
 
-#: qml/DeviceItem.qml:251
+#: qml/DeviceItem.qml:298
 #, kde-format
 msgid "Disconnecting"
 msgstr "연결 끊는 중"
 
-#: qml/DeviceItem.qml:257
+#: qml/DeviceItem.qml:304
 #, kde-format
 msgid "Connection failed"
 msgstr "연결 실패"
 
-#: qml/DeviceItem.qml:267
+#: qml/DeviceItem.qml:314
 #, kde-format
 msgid "Headset"
 msgstr "헤드셋"
 
-#: qml/DeviceItem.qml:273
+#: qml/DeviceItem.qml:320
 #, kde-format
 msgid "Audio device"
 msgstr "오디오 장치"
 
-#: qml/DeviceItem.qml:277
+#: qml/DeviceItem.qml:324
 #, kde-format
 msgid "Keyboard"
 msgstr "키보드"
 
-#: qml/DeviceItem.qml:280
+#: qml/DeviceItem.qml:327
 #, kde-format
 msgid "Mouse"
 msgstr "마우스"
 
-#: qml/DeviceItem.qml:283
+#: qml/DeviceItem.qml:330
 #, kde-format
 msgid "Joypad"
 msgstr "조이스틱"
 
-#: qml/DeviceItem.qml:286
+#: qml/DeviceItem.qml:333
 #, kde-format
 msgid "Drawing tablet"
 msgstr "그래픽 태블릿"
 
-#: qml/DeviceItem.qml:290
+#: qml/DeviceItem.qml:337
 #, kde-format
 msgid "Phone"
 msgstr "휴대폰"
 
-#: qml/DeviceItem.qml:293
+#: qml/DeviceItem.qml:340
 #, kde-format
 msgid "Camera"
 msgstr "카메라"
 
-#: qml/DeviceItem.qml:296
+#: qml/DeviceItem.qml:343
 #, kde-format
 msgid "Printer"
 msgstr "프린터"
 
-#: qml/DeviceItem.qml:303
+#: qml/DeviceItem.qml:350
 #, kde-format
 msgid "File transfer"
 msgstr "파일 전송"
 
-#: qml/DeviceItem.qml:306
+#: qml/DeviceItem.qml:353
 #, kde-format
 msgid "Send file"
 msgstr "파일 보내기"
 
-#: qml/DeviceItem.qml:309
+#: qml/DeviceItem.qml:356
 #, kde-format
 msgid "Input"
 msgstr "입력"
 
-#: qml/DeviceItem.qml:312
+#: qml/DeviceItem.qml:359
 #, kde-format
 msgid "Audio"
 msgstr "오디오"
 
-#: qml/DeviceItem.qml:315
+#: qml/DeviceItem.qml:362
 #, kde-format
 msgid "Network"
 msgstr "네트워크"
 
-#: qml/DeviceItem.qml:320
+#: qml/DeviceItem.qml:367
 #, kde-format
 msgid "Other device"
 msgstr "기타 장치"
 
-#: qml/FullRepresentation.qml:80
+#: qml/FullRepresentation.qml:81
 #, kde-format
 msgid "Enable"
 msgstr "활성화"
 
-#: qml/FullRepresentation.qml:156
+#: qml/FullRepresentation.qml:158
 #, kde-format
 msgid "No Bluetooth adapters available"
 msgstr "사용 가능한 블루투스 어댑터 없음"
 
-#: qml/FullRepresentation.qml:158
+#: qml/FullRepresentation.qml:160
 #, kde-format
 msgid "Bluetooth is disabled"
 msgstr "블루투스가 비활성화되어 있음"
 
-#: qml/FullRepresentation.qml:160
+#: qml/FullRepresentation.qml:162
 #, kde-format
 msgid "No devices paired"
 msgstr "페어링된 장치 없음"
 
-#: qml/main.qml:52
+#: qml/main.qml:54
 #, kde-format
 msgid "Bluetooth"
 msgstr "블루투스"
 
-#: qml/main.qml:56
+#: qml/main.qml:58
 #, kde-format
 msgid "Bluetooth is disabled; middle-click to enable"
 msgstr "블루투스가 비활성화되어 있음, 활성화하려면 가운데 단추로 클릭"
 
-#: qml/main.qml:60
+#: qml/main.qml:62
 #, kde-format
 msgid "No adapters available"
 msgstr "사용 가능한 어댑터 없음"
 
-#: qml/main.qml:62
+#: qml/main.qml:64
 #, kde-format
 msgid "Bluetooth is offline"
 msgstr "블루투스가 오프라인임"
 
-#: qml/main.qml:65
+#: qml/main.qml:67
 #, kde-format
 msgid "Middle-click to disable Bluetooth"
 msgstr "가운데 단추로 클릭하여 블루투스 비활성화"
 
-#: qml/main.qml:68
+#: qml/main.qml:70
 #, kde-format
 msgid "No connected devices"
 msgstr "연결된 장치 없음"
 
-#: qml/main.qml:72
+#: qml/main.qml:74
 #, kde-format
 msgid "%1 connected"
 msgstr "%1 연결됨"
 
-#: qml/main.qml:78
+#: qml/main.qml:80
 #, kde-format
 msgctxt "Number of connected devices"
 msgid "%1 connected device"
 msgid_plural "%1 connected devices"
 msgstr[0] "연결된 장치 %1개"
 
-#: qml/main.qml:109
+#: qml/main.qml:111
 #, kde-format
 msgctxt "@option:check"
 msgid "Enable Bluetooth"
 msgstr "블루투스 활성화"
 
-#: qml/main.qml:121
+#: qml/main.qml:123
 #, kde-format
 msgctxt "@action:button"
 msgid "Pair Device…"
 msgstr "장치 페어링…"
 
-#: qml/main.qml:129
+#: qml/main.qml:131
 #, kde-format
 msgctxt "@item:inmenu"
 msgid "Show badge with number of connected devices"
 msgstr "연결된 장치 개수가 표시된 배지 표시"
 
 #: qml/main.qml:142
+#, fuzzy, kde-format
+#| msgid "No connected devices"
+msgctxt "@item:inmenu"
+msgid "Show blocked devices"
+msgstr "연결된 장치 없음"
+
+#: qml/main.qml:153
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Configure &Bluetooth…"
 msgstr "블루투스 설정(&B)…"
 
-#: qml/Toolbar.qml:73
+#: qml/Toolbar.qml:74
 #, kde-format
 msgctxt "@action:button opens hamburger menu"
 msgid "More actions"
 msgstr "더 많은 동작"
+
+#~ msgid "Trusted"
+#~ msgstr "신뢰함"
 
 #~ msgid "%1% Battery"
 #~ msgstr "배터리 %1%"

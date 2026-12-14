@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: bluedevil\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-09 01:08+0000\n"
+"POT-Creation-Date: 2026-12-14 01:09+0000\n"
 "PO-Revision-Date: 2021-10-25 18:18+0200\n"
 "Last-Translator: Edward Wornar <edi.werner@gmx.de>\n"
 "Language-Team: Upper Sorbian <kde-i18n-doc@kde.org>\n"
@@ -39,85 +39,91 @@ msgctxt "@info:tooltip"
 msgid "Enable Bluetooth"
 msgstr ""
 
-#: ui/Device.qml:132
+#: ui/Device.qml:135
 #, kde-format
 msgctxt "@action:button disconnect from device"
 msgid "Disconnect"
 msgstr ""
 
-#: ui/Device.qml:133
+#: ui/Device.qml:136
 #, kde-format
 msgctxt "@action:button connect to device"
 msgid "Connect"
 msgstr ""
 
-#: ui/Device.qml:154
+#: ui/Device.qml:157
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Unblock the device first to be able to connect to it"
 msgstr ""
 
-#: ui/Device.qml:161
+#: ui/Device.qml:164
 #, kde-format
 msgctxt "@label type of device"
 msgid "Type:"
 msgstr ""
 
-#: ui/Device.qml:167
+#: ui/Device.qml:170
 #, kde-format
 msgctxt "@label battery charge percentage of connected device"
 msgid "Battery:"
 msgstr ""
 
-#: ui/Device.qml:174
+#: ui/Device.qml:177
 #, kde-format
 msgctxt "@label bluetooth adddess of connected device"
 msgid "Address:"
 msgstr ""
 
-#: ui/Device.qml:180
+#: ui/Device.qml:183
 #, kde-format
 msgctxt "@label name of the adapter used to connect to device"
 msgid "Adapter:"
 msgstr ""
 
-#: ui/Device.qml:189
+#: ui/Device.qml:192
 #, kde-format
 msgctxt "@label:textbox name of connected device, editable"
 msgid "Name:"
 msgstr ""
 
-#: ui/Device.qml:194
+#: ui/Device.qml:197
 #, kde-format
-msgctxt "@option:check switch, is device trusted"
-msgid "Trust this device"
+msgctxt "@option:check"
+msgid "Allow device to connect automatically"
 msgstr ""
 
-#: ui/Device.qml:201
+#: ui/Device.qml:210
 #, kde-format
-msgctxt "@option:check switch, is device blocked"
-msgid "Block all incoming connections"
+msgctxt "@option:check"
+msgid "Require manual connection"
 msgstr ""
 
-#: ui/Device.qml:214
+#: ui/Device.qml:223
+#, kde-format
+msgctxt "@option:check"
+msgid "Block all connections"
+msgstr ""
+
+#: ui/Device.qml:242
 #, kde-format
 msgctxt "@action:button, send file to this device"
 msgid "Send File"
 msgstr ""
 
-#: ui/Device.qml:223
+#: ui/Device.qml:251
 #, kde-format
 msgctxt "@action:button"
 msgid "Setup NAP Network…"
 msgstr ""
 
-#: ui/Device.qml:233
+#: ui/Device.qml:261
 #, kde-format
 msgctxt "@action:button"
 msgid "Setup DUN Network…"
 msgstr ""
 
-#: ui/Device.qml:245
+#: ui/Device.qml:273
 #, kde-format
 msgctxt "@action:button Forget the Bluetooth device"
 msgid "Forget"
@@ -165,7 +171,8 @@ msgstr ""
 
 #: ui/DeviceConnectionSidebar.qml:120
 #, kde-format
-msgid "Trusted"
+msgctxt "@option:check"
+msgid "Connect automatically"
 msgstr ""
 
 #: ui/DeviceConnectionSidebar.qml:121
@@ -379,13 +386,19 @@ msgctxt "@info"
 msgid "Click <interface>Pair Device…</interface> to pair some"
 msgstr ""
 
-#: ui/main.qml:204
+#: ui/main.qml:206
+#, kde-format
+msgctxt "@action:button"
+msgid "Unblock"
+msgstr ""
+
+#: ui/main.qml:208
 #, kde-format
 msgctxt "@action:button"
 msgid "Disconnect"
 msgstr ""
 
-#: ui/main.qml:204
+#: ui/main.qml:210
 #, kde-format
 msgctxt "@action:button"
 msgid "Connect"

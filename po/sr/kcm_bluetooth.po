@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: bluedevil\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-09 01:08+0000\n"
+"POT-Creation-Date: 2026-12-14 01:09+0000\n"
 "PO-Revision-Date: 2026-12-11 18:18+0100\n"
 "Last-Translator: Nemanja Hiršl <nemhirsl@gmail.com>\n"
 "Language-Team: Serbian <kde-i18n-sr@kde.org>\n"
@@ -42,85 +42,93 @@ msgctxt "@info:tooltip"
 msgid "Enable Bluetooth"
 msgstr "Укључи блутут"
 
-#: ui/Device.qml:132
+#: ui/Device.qml:135
 #, kde-format
 msgctxt "@action:button disconnect from device"
 msgid "Disconnect"
 msgstr "Прекини везу"
 
-#: ui/Device.qml:133
+#: ui/Device.qml:136
 #, kde-format
 msgctxt "@action:button connect to device"
 msgid "Connect"
 msgstr "Повежи"
 
-#: ui/Device.qml:154
+#: ui/Device.qml:157
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Unblock the device first to be able to connect to it"
 msgstr "Прво одблокирајте уређај да бисте могли да се повежете са њим"
 
-#: ui/Device.qml:161
+#: ui/Device.qml:164
 #, kde-format
 msgctxt "@label type of device"
 msgid "Type:"
 msgstr "Тип:"
 
-#: ui/Device.qml:167
+#: ui/Device.qml:170
 #, kde-format
 msgctxt "@label battery charge percentage of connected device"
 msgid "Battery:"
 msgstr "Батерија:"
 
-#: ui/Device.qml:174
+#: ui/Device.qml:177
 #, kde-format
 msgctxt "@label bluetooth adddess of connected device"
 msgid "Address:"
 msgstr "Адреса:"
 
-#: ui/Device.qml:180
+#: ui/Device.qml:183
 #, kde-format
 msgctxt "@label name of the adapter used to connect to device"
 msgid "Adapter:"
 msgstr "Адаптер:"
 
-#: ui/Device.qml:189
+#: ui/Device.qml:192
 #, kde-format
 msgctxt "@label:textbox name of connected device, editable"
 msgid "Name:"
 msgstr "Име:"
 
-#: ui/Device.qml:194
+#: ui/Device.qml:197
 #, kde-format
-msgctxt "@option:check switch, is device trusted"
-msgid "Trust this device"
-msgstr "Веруј овом уређају"
+msgctxt "@option:check"
+msgid "Allow device to connect automatically"
+msgstr ""
 
-#: ui/Device.qml:201
+#: ui/Device.qml:210
 #, kde-format
-msgctxt "@option:check switch, is device blocked"
-msgid "Block all incoming connections"
+msgctxt "@option:check"
+msgid "Require manual connection"
+msgstr ""
+
+#: ui/Device.qml:223
+#, fuzzy, kde-format
+#| msgctxt "@option:check switch, is device blocked"
+#| msgid "Block all incoming connections"
+msgctxt "@option:check"
+msgid "Block all connections"
 msgstr "Блокирај све долазне везе"
 
-#: ui/Device.qml:214
+#: ui/Device.qml:242
 #, kde-format
 msgctxt "@action:button, send file to this device"
 msgid "Send File"
 msgstr "Пошаљи фајл"
 
-#: ui/Device.qml:223
+#: ui/Device.qml:251
 #, kde-format
 msgctxt "@action:button"
 msgid "Setup NAP Network…"
 msgstr "Постави НАП мрежу…"
 
-#: ui/Device.qml:233
+#: ui/Device.qml:261
 #, kde-format
 msgctxt "@action:button"
 msgid "Setup DUN Network…"
 msgstr "Постави ДУН мрежу…"
 
-#: ui/Device.qml:245
+#: ui/Device.qml:273
 #, kde-format
 msgctxt "@action:button Forget the Bluetooth device"
 msgid "Forget"
@@ -168,8 +176,9 @@ msgstr "Желите ли заиста да заборавите уређај %1
 
 #: ui/DeviceConnectionSidebar.qml:120
 #, kde-format
-msgid "Trusted"
-msgstr "Поуздан"
+msgctxt "@option:check"
+msgid "Connect automatically"
+msgstr ""
 
 #: ui/DeviceConnectionSidebar.qml:121
 #, kde-format
@@ -385,13 +394,19 @@ msgid "Click <interface>Pair Device…</interface> to pair some"
 msgstr ""
 "Кликните на <interface>Упари уређај…</interface> да бисте упарили уређаје"
 
-#: ui/main.qml:204
+#: ui/main.qml:206
+#, kde-format
+msgctxt "@action:button"
+msgid "Unblock"
+msgstr ""
+
+#: ui/main.qml:208
 #, kde-format
 msgctxt "@action:button"
 msgid "Disconnect"
 msgstr "Прекини везу"
 
-#: ui/main.qml:204
+#: ui/main.qml:210
 #, kde-format
 msgctxt "@action:button"
 msgid "Connect"
@@ -561,3 +576,10 @@ msgstr "друго"
 msgctxt "List separator"
 msgid ", "
 msgstr ", "
+
+#~ msgctxt "@option:check switch, is device trusted"
+#~ msgid "Trust this device"
+#~ msgstr "Веруј овом уређају"
+
+#~ msgid "Trusted"
+#~ msgstr "Поуздан"

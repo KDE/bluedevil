@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-24 17:04+0000\n"
+"POT-Creation-Date: 2026-12-14 00:28+0000\n"
 "PO-Revision-Date: 2026-02-26 10:07+0200\n"
 "Last-Translator: Tommi Nieminen <translator@legisign.org>\n"
 "Language-Team: Finnish <kde-i18n-doc@kde.org>\n"
@@ -60,224 +60,264 @@ msgctxt "Notification when the connection failed due to NotReady"
 msgid "The device is not ready"
 msgstr "Laite ei ole valmis"
 
-#: qml/DeviceItem.qml:41
+#: qml/DeviceItem.qml:53
 #, kde-format
+msgctxt "@action:button Unblock a Bluetooth device"
+msgid "Unblock"
+msgstr ""
+
+#: qml/DeviceItem.qml:55
+#, fuzzy, kde-format
+#| msgid "Disconnect"
+msgctxt "@action:button"
 msgid "Disconnect"
 msgstr "Katkaise yhteys"
 
-#: qml/DeviceItem.qml:41
-#, kde-format
+#: qml/DeviceItem.qml:57
+#, fuzzy, kde-format
+#| msgid "Connect"
+msgctxt "@action:button"
 msgid "Connect"
 msgstr "Yhdistä"
 
-#: qml/DeviceItem.qml:52
+#: qml/DeviceItem.qml:75
 #, kde-format
 msgid "Browse Files"
 msgstr "Selaa tiedostoja"
 
-#: qml/DeviceItem.qml:63
+#: qml/DeviceItem.qml:86
 #, kde-format
 msgid "Send File"
 msgstr "Lähetä tiedosto"
 
-#: qml/DeviceItem.qml:72
+#: qml/DeviceItem.qml:95
 #, kde-format
 msgctxt "@action:button Forget a Bluetooth device"
 msgid "Forget"
 msgstr "Unohda"
 
-#: qml/DeviceItem.qml:118
+#: qml/DeviceItem.qml:104
+#, fuzzy, kde-format
+#| msgctxt "@title:column Blocked Bluetooth devices"
+#| msgid "Blocked"
+msgctxt "@action:button Block a Bluetooth device"
+msgid "Block"
+msgstr "Estetty"
+
+#: qml/DeviceItem.qml:152
 #, kde-format
 msgid "Copy"
 msgstr "Kopioi"
 
-#: qml/DeviceItem.qml:214
+#: qml/DeviceItem.qml:255
 #, kde-format
 msgid "Yes"
 msgstr "Kyllä"
 
-#: qml/DeviceItem.qml:214
+#: qml/DeviceItem.qml:255
 #, kde-format
 msgid "No"
 msgstr "Ei"
 
-#: qml/DeviceItem.qml:220
+#: qml/DeviceItem.qml:261
 #, kde-format
 msgctxt "@label %1 is human-readable adapter name, %2 is HCI"
 msgid "%1 (%2)"
 msgstr "%1 (%2)"
 
-#: qml/DeviceItem.qml:228
+#: qml/DeviceItem.qml:269
 #, kde-format
 msgid "Remote Name"
 msgstr "Etänimi"
 
-#: qml/DeviceItem.qml:232
+#: qml/DeviceItem.qml:273
 #, kde-format
 msgid "Address"
 msgstr "Osoite"
 
-#: qml/DeviceItem.qml:235
+#: qml/DeviceItem.qml:276
 #, kde-format
 msgid "Paired"
 msgstr "Laitepari"
 
-#: qml/DeviceItem.qml:238
-#, kde-format
-msgid "Trusted"
-msgstr "Luotettu"
+#: qml/DeviceItem.qml:279
+#, fuzzy, kde-format
+#| msgid "Connection failed"
+msgctxt "@label"
+msgid "Connection policy"
+msgstr "Yhteydenotto epäonnistui"
 
-#: qml/DeviceItem.qml:241
+#: qml/DeviceItem.qml:281
+#, fuzzy, kde-format
+#| msgctxt "@title:column Blocked Bluetooth devices"
+#| msgid "Blocked"
+msgctxt "@option:radio"
+msgid "Blocked"
+msgstr "Estetty"
+
+#: qml/DeviceItem.qml:283
+#, kde-format
+msgctxt "@option:radio"
+msgid "Can connect automatically"
+msgstr ""
+
+#: qml/DeviceItem.qml:285
+#, kde-format
+msgctxt "@option:radio"
+msgid "Must connect manually"
+msgstr ""
+
+#: qml/DeviceItem.qml:288
 #, kde-format
 msgid "Adapter"
 msgstr "Sovitin"
 
-#: qml/DeviceItem.qml:249
+#: qml/DeviceItem.qml:296
 #, kde-format
 msgid "Connecting"
 msgstr "Yhdistetään"
 
-#: qml/DeviceItem.qml:251
+#: qml/DeviceItem.qml:298
 #, kde-format
 msgid "Disconnecting"
 msgstr "Katkaistaan yhteys"
 
-#: qml/DeviceItem.qml:257
+#: qml/DeviceItem.qml:304
 #, kde-format
 msgid "Connection failed"
 msgstr "Yhteydenotto epäonnistui"
 
-#: qml/DeviceItem.qml:267
+#: qml/DeviceItem.qml:314
 #, kde-format
 msgid "Headset"
 msgstr "Kuulokemikrofoni"
 
-#: qml/DeviceItem.qml:273
+#: qml/DeviceItem.qml:320
 #, kde-format
 msgid "Audio device"
 msgstr "Äänilaite"
 
-#: qml/DeviceItem.qml:277
+#: qml/DeviceItem.qml:324
 #, kde-format
 msgid "Keyboard"
 msgstr "Näppäimistö"
 
-#: qml/DeviceItem.qml:280
+#: qml/DeviceItem.qml:327
 #, kde-format
 msgid "Mouse"
 msgstr "Hiiri"
 
-#: qml/DeviceItem.qml:283
+#: qml/DeviceItem.qml:330
 #, kde-format
 msgid "Joypad"
 msgstr "Peliohjain"
 
-#: qml/DeviceItem.qml:286
+#: qml/DeviceItem.qml:333
 #, kde-format
 msgid "Drawing tablet"
 msgstr "Piirtopöytä"
 
-#: qml/DeviceItem.qml:290
+#: qml/DeviceItem.qml:337
 #, kde-format
 msgid "Phone"
 msgstr "Puhelin"
 
-#: qml/DeviceItem.qml:293
+#: qml/DeviceItem.qml:340
 #, kde-format
 msgid "Camera"
 msgstr "Kamera"
 
-#: qml/DeviceItem.qml:296
+#: qml/DeviceItem.qml:343
 #, kde-format
 msgid "Printer"
 msgstr "Tulostin"
 
-#: qml/DeviceItem.qml:303
+#: qml/DeviceItem.qml:350
 #, kde-format
 msgid "File transfer"
 msgstr "Tiedostonsiirto"
 
-#: qml/DeviceItem.qml:306
+#: qml/DeviceItem.qml:353
 #, kde-format
 msgid "Send file"
 msgstr "Tiedoston lähetys"
 
-#: qml/DeviceItem.qml:309
+#: qml/DeviceItem.qml:356
 #, kde-format
 msgid "Input"
 msgstr "Syöte"
 
-#: qml/DeviceItem.qml:312
+#: qml/DeviceItem.qml:359
 #, kde-format
 msgid "Audio"
 msgstr "Ääni"
 
-#: qml/DeviceItem.qml:315
+#: qml/DeviceItem.qml:362
 #, kde-format
 msgid "Network"
 msgstr "Verkko"
 
-#: qml/DeviceItem.qml:320
+#: qml/DeviceItem.qml:367
 #, kde-format
 msgid "Other device"
 msgstr "Muu laite"
 
-#: qml/FullRepresentation.qml:80
+#: qml/FullRepresentation.qml:81
 #, kde-format
 msgid "Enable"
 msgstr "Käytä"
 
-#: qml/FullRepresentation.qml:156
+#: qml/FullRepresentation.qml:158
 #, kde-format
 msgid "No Bluetooth adapters available"
 msgstr "Ei Bluetooth-sovittimia käytettävissä"
 
-#: qml/FullRepresentation.qml:158
+#: qml/FullRepresentation.qml:160
 #, kde-format
 msgid "Bluetooth is disabled"
 msgstr "Bluetooth ei ole käytössä"
 
-#: qml/FullRepresentation.qml:160
+#: qml/FullRepresentation.qml:162
 #, kde-format
 msgid "No devices paired"
 msgstr "Ei paritettuja laitteita"
 
-#: qml/main.qml:52
+#: qml/main.qml:54
 #, kde-format
 msgid "Bluetooth"
 msgstr "Bluetooth"
 
-#: qml/main.qml:56
+#: qml/main.qml:58
 #, kde-format
 msgid "Bluetooth is disabled; middle-click to enable"
 msgstr "Bluetooth ei ole käytössä: ota käyttöön hiiren keskinapsautuksella"
 
-#: qml/main.qml:60
+#: qml/main.qml:62
 #, kde-format
 msgid "No adapters available"
 msgstr "Ei sovittimia käytettävissä"
 
-#: qml/main.qml:62
+#: qml/main.qml:64
 #, kde-format
 msgid "Bluetooth is offline"
 msgstr "Bluetooth on offline"
 
-#: qml/main.qml:65
+#: qml/main.qml:67
 #, kde-format
 msgid "Middle-click to disable Bluetooth"
 msgstr "Poista Bluetooth käytöstä hiiren keskinapsautuksella"
 
-#: qml/main.qml:68
+#: qml/main.qml:70
 #, kde-format
 msgid "No connected devices"
 msgstr "Ei yhdistettyjä laitteita"
 
-#: qml/main.qml:72
+#: qml/main.qml:74
 #, kde-format
 msgid "%1 connected"
 msgstr "%1 kytketty"
 
-#: qml/main.qml:78
+#: qml/main.qml:80
 #, kde-format
 msgctxt "Number of connected devices"
 msgid "%1 connected device"
@@ -285,35 +325,45 @@ msgid_plural "%1 connected devices"
 msgstr[0] "%1 yhdistetty laite"
 msgstr[1] "%1 yhdistettyä laitetta"
 
-#: qml/main.qml:109
+#: qml/main.qml:111
 #, kde-format
 msgctxt "@option:check"
 msgid "Enable Bluetooth"
 msgstr "Ota Bluetooth käyttöön"
 
-#: qml/main.qml:121
+#: qml/main.qml:123
 #, kde-format
 msgctxt "@action:button"
 msgid "Pair Device…"
 msgstr "Kytke laite pariksi…"
 
-#: qml/main.qml:129
+#: qml/main.qml:131
 #, kde-format
 msgctxt "@item:inmenu"
 msgid "Show badge with number of connected devices"
 msgstr "Kuvake yhdistettyjen laitteiden määrällä"
 
 #: qml/main.qml:142
+#, fuzzy, kde-format
+#| msgid "No connected devices"
+msgctxt "@item:inmenu"
+msgid "Show blocked devices"
+msgstr "Ei yhdistettyjä laitteita"
+
+#: qml/main.qml:153
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Configure &Bluetooth…"
 msgstr "&Bluetooth-asetukset…"
 
-#: qml/Toolbar.qml:73
+#: qml/Toolbar.qml:74
 #, kde-format
 msgctxt "@action:button opens hamburger menu"
 msgid "More actions"
 msgstr "Lisää toimintoja"
+
+#~ msgid "Trusted"
+#~ msgstr "Luotettu"
 
 #~ msgid "%1% Battery"
 #~ msgstr "%1 % akkua"

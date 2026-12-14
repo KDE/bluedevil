@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: bluedevil\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-09 01:08+0000\n"
+"POT-Creation-Date: 2026-12-14 01:09+0000\n"
 "PO-Revision-Date: 2026-12-09 15:52+0100\n"
 "Last-Translator: Mincho Kondarev <mkondarev@yahoo.de>\n"
 "Language-Team: Bulgarian <kde-i18n-doc@kde.org>\n"
@@ -39,85 +39,93 @@ msgctxt "@info:tooltip"
 msgid "Enable Bluetooth"
 msgstr "Активиране на Bluetooth"
 
-#: ui/Device.qml:132
+#: ui/Device.qml:135
 #, kde-format
 msgctxt "@action:button disconnect from device"
 msgid "Disconnect"
 msgstr "Прекъсване на връзката"
 
-#: ui/Device.qml:133
+#: ui/Device.qml:136
 #, kde-format
 msgctxt "@action:button connect to device"
 msgid "Connect"
 msgstr "Свързване"
 
-#: ui/Device.qml:154
+#: ui/Device.qml:157
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Unblock the device first to be able to connect to it"
 msgstr "Първо отблокирайте устройството, за да можете да се свържете с него"
 
-#: ui/Device.qml:161
+#: ui/Device.qml:164
 #, kde-format
 msgctxt "@label type of device"
 msgid "Type:"
 msgstr "Вид:"
 
-#: ui/Device.qml:167
+#: ui/Device.qml:170
 #, kde-format
 msgctxt "@label battery charge percentage of connected device"
 msgid "Battery:"
 msgstr "Батерия:"
 
-#: ui/Device.qml:174
+#: ui/Device.qml:177
 #, kde-format
 msgctxt "@label bluetooth adddess of connected device"
 msgid "Address:"
 msgstr "Адрес:"
 
-#: ui/Device.qml:180
+#: ui/Device.qml:183
 #, kde-format
 msgctxt "@label name of the adapter used to connect to device"
 msgid "Adapter:"
 msgstr "Адаптер:"
 
-#: ui/Device.qml:189
+#: ui/Device.qml:192
 #, kde-format
 msgctxt "@label:textbox name of connected device, editable"
 msgid "Name:"
 msgstr "Име:"
 
-#: ui/Device.qml:194
+#: ui/Device.qml:197
 #, kde-format
-msgctxt "@option:check switch, is device trusted"
-msgid "Trust this device"
-msgstr "Доверяване на това устройство"
+msgctxt "@option:check"
+msgid "Allow device to connect automatically"
+msgstr ""
 
-#: ui/Device.qml:201
+#: ui/Device.qml:210
 #, kde-format
-msgctxt "@option:check switch, is device blocked"
-msgid "Block all incoming connections"
+msgctxt "@option:check"
+msgid "Require manual connection"
+msgstr ""
+
+#: ui/Device.qml:223
+#, fuzzy, kde-format
+#| msgctxt "@option:check switch, is device blocked"
+#| msgid "Block all incoming connections"
+msgctxt "@option:check"
+msgid "Block all connections"
 msgstr "Блокиране на всички входящи връзки"
 
-#: ui/Device.qml:214
+#: ui/Device.qml:242
 #, kde-format
 msgctxt "@action:button, send file to this device"
 msgid "Send File"
 msgstr "Изпращане на файл"
 
-#: ui/Device.qml:223
+#: ui/Device.qml:251
 #, kde-format
 msgctxt "@action:button"
 msgid "Setup NAP Network…"
 msgstr "Настройване на NAP мрежа…"
 
-#: ui/Device.qml:233
+#: ui/Device.qml:261
 #, kde-format
 msgctxt "@action:button"
 msgid "Setup DUN Network…"
 msgstr "Настройване на DUN мрежа…"
 
-#: ui/Device.qml:245
+#: ui/Device.qml:273
 #, kde-format
 msgctxt "@action:button Forget the Bluetooth device"
 msgid "Forget"
@@ -165,8 +173,9 @@ msgstr "Сигурни ли сте, че искате да забравите у
 
 #: ui/DeviceConnectionSidebar.qml:120
 #, kde-format
-msgid "Trusted"
-msgstr "Доверен"
+msgctxt "@option:check"
+msgid "Connect automatically"
+msgstr ""
 
 #: ui/DeviceConnectionSidebar.qml:121
 #, kde-format
@@ -381,13 +390,19 @@ msgstr ""
 "За да сдвоите нови устройства, щракнете върху бутона <interface> Сдвояване "
 "на устройство…</interface>."
 
-#: ui/main.qml:204
+#: ui/main.qml:206
+#, kde-format
+msgctxt "@action:button"
+msgid "Unblock"
+msgstr ""
+
+#: ui/main.qml:208
 #, kde-format
 msgctxt "@action:button"
 msgid "Disconnect"
 msgstr "Прекъсване на връзката"
 
-#: ui/main.qml:204
+#: ui/main.qml:210
 #, kde-format
 msgctxt "@action:button"
 msgid "Connect"
@@ -557,6 +572,13 @@ msgstr "Друго"
 msgctxt "List separator"
 msgid ", "
 msgstr ", "
+
+#~ msgctxt "@option:check switch, is device trusted"
+#~ msgid "Trust this device"
+#~ msgstr "Доверяване на това устройство"
+
+#~ msgid "Trusted"
+#~ msgstr "Доверен"
 
 #~ msgid ""
 #~ "When enabled, all incoming connections from this device will be rejected."

@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: bluedevil\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-09 01:08+0000\n"
+"POT-Creation-Date: 2026-12-14 01:09+0000\n"
 "PO-Revision-Date: 2022-07-26 15:51+0400\n"
 "Last-Translator: Kheyyam <xxmn77@gmail.com>\n"
 "Language-Team: Azerbaijani <kde-i18n-doc@kde.org>\n"
@@ -40,95 +40,100 @@ msgctxt "@info:tooltip"
 msgid "Enable Bluetooth"
 msgstr "Bluetooth'u açın"
 
-#: ui/Device.qml:132
+#: ui/Device.qml:135
 #, fuzzy, kde-format
 #| msgid "Disconnect"
 msgctxt "@action:button disconnect from device"
 msgid "Disconnect"
 msgstr "Ayırmaq"
 
-#: ui/Device.qml:133
+#: ui/Device.qml:136
 #, fuzzy, kde-format
 #| msgid "Connect"
 msgctxt "@action:button connect to device"
 msgid "Connect"
 msgstr "Qoşmaq"
 
-#: ui/Device.qml:154
+#: ui/Device.qml:157
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Unblock the device first to be able to connect to it"
 msgstr ""
 
-#: ui/Device.qml:161
+#: ui/Device.qml:164
 #, fuzzy, kde-format
 #| msgid "Type:"
 msgctxt "@label type of device"
 msgid "Type:"
 msgstr "Növü:"
 
-#: ui/Device.qml:167
+#: ui/Device.qml:170
 #, kde-format
 msgctxt "@label battery charge percentage of connected device"
 msgid "Battery:"
 msgstr ""
 
-#: ui/Device.qml:174
+#: ui/Device.qml:177
 #, fuzzy, kde-format
 #| msgid "Address:"
 msgctxt "@label bluetooth adddess of connected device"
 msgid "Address:"
 msgstr "Ünvan:"
 
-#: ui/Device.qml:180
+#: ui/Device.qml:183
 #, fuzzy, kde-format
 #| msgid "Adapter:"
 msgctxt "@label name of the adapter used to connect to device"
 msgid "Adapter:"
 msgstr "Uzlaşdırıcı:"
 
-#: ui/Device.qml:189
+#: ui/Device.qml:192
 #, fuzzy, kde-format
 #| msgid "Name:"
 msgctxt "@label:textbox name of connected device, editable"
 msgid "Name:"
 msgstr "Adı:"
 
-#: ui/Device.qml:194
-#, fuzzy, kde-format
-#| msgid "Forget this Device?"
-msgctxt "@option:check switch, is device trusted"
-msgid "Trust this device"
-msgstr "Bu cihaz unudulsun?"
-
-#: ui/Device.qml:201
+#: ui/Device.qml:197
 #, kde-format
-msgctxt "@option:check switch, is device blocked"
-msgid "Block all incoming connections"
+msgctxt "@option:check"
+msgid "Allow device to connect automatically"
 msgstr ""
 
-#: ui/Device.qml:214
+#: ui/Device.qml:210
+#, kde-format
+msgctxt "@option:check"
+msgid "Require manual connection"
+msgstr ""
+
+#: ui/Device.qml:223
+#, kde-format
+msgctxt "@option:check"
+msgid "Block all connections"
+msgstr ""
+
+#: ui/Device.qml:242
 #, fuzzy, kde-format
 #| msgid "Send File"
 msgctxt "@action:button, send file to this device"
 msgid "Send File"
 msgstr "Fayl göndərmək"
 
-#: ui/Device.qml:223
+#: ui/Device.qml:251
 #, fuzzy, kde-format
 #| msgid "Setup NAP Network…"
 msgctxt "@action:button"
 msgid "Setup NAP Network…"
 msgstr "NAP Şəbəkəsini qurun..."
 
-#: ui/Device.qml:233
+#: ui/Device.qml:261
 #, fuzzy, kde-format
 #| msgid "Setup DUN Network…"
 msgctxt "@action:button"
 msgid "Setup DUN Network…"
 msgstr "DUN Şəbəkəsini qurun"
 
-#: ui/Device.qml:245
+#: ui/Device.qml:273
 #, fuzzy, kde-format
 #| msgctxt "@action:button %1 is the name of a Bluetooth device"
 #| msgid "Forget \"%1\""
@@ -183,8 +188,9 @@ msgstr "\"%1\" cihazını unutmaq istədiyinizə əminsiniz?"
 
 #: ui/DeviceConnectionSidebar.qml:120
 #, kde-format
-msgid "Trusted"
-msgstr "Güvən Səviyyəsi"
+msgctxt "@option:check"
+msgid "Connect automatically"
+msgstr ""
 
 #: ui/DeviceConnectionSidebar.qml:121
 #, kde-format
@@ -417,14 +423,20 @@ msgctxt "@info"
 msgid "Click <interface>Pair Device…</interface> to pair some"
 msgstr ""
 
-#: ui/main.qml:204
+#: ui/main.qml:206
+#, kde-format
+msgctxt "@action:button"
+msgid "Unblock"
+msgstr ""
+
+#: ui/main.qml:208
 #, fuzzy, kde-format
 #| msgid "Disconnect"
 msgctxt "@action:button"
 msgid "Disconnect"
 msgstr "Ayırmaq"
 
-#: ui/main.qml:204
+#: ui/main.qml:210
 #, fuzzy, kde-format
 #| msgid "Connect"
 msgctxt "@action:button"
@@ -604,6 +616,15 @@ msgstr ""
 msgctxt "List separator"
 msgid ", "
 msgstr ""
+
+#, fuzzy
+#~| msgid "Forget this Device?"
+#~ msgctxt "@option:check switch, is device trusted"
+#~ msgid "Trust this device"
+#~ msgstr "Bu cihaz unudulsun?"
+
+#~ msgid "Trusted"
+#~ msgstr "Güvən Səviyyəsi"
 
 #~ msgid "Enabled:"
 #~ msgstr "Aktivdir:"

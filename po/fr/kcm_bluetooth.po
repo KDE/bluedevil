@@ -14,7 +14,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: bluedevil\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-09 01:08+0000\n"
+"POT-Creation-Date: 2026-12-14 01:09+0000\n"
 "PO-Revision-Date: 2026-11-12 09:36+0100\n"
 "Last-Translator: Xavier Besnard <xavier.besnard@kde.org>\n"
 "Language-Team: fr\n"
@@ -54,98 +54,103 @@ msgctxt "@info:tooltip"
 msgid "Enable Bluetooth"
 msgstr "Activer le Bluetooth"
 
-#: ui/Device.qml:132
+#: ui/Device.qml:135
 #, fuzzy, kde-format
 #| msgid "Disconnect"
 msgctxt "@action:button disconnect from device"
 msgid "Disconnect"
 msgstr "Déconnecter"
 
-#: ui/Device.qml:133
+#: ui/Device.qml:136
 #, fuzzy, kde-format
 #| msgid "Connect"
 msgctxt "@action:button connect to device"
 msgid "Connect"
 msgstr "Connecter"
 
-#: ui/Device.qml:154
+#: ui/Device.qml:157
 #, fuzzy, kde-format
 #| msgid "Unblock the device first to be able to connect to it"
 msgctxt "@info:tooltip"
 msgid "Unblock the device first to be able to connect to it"
 msgstr "Débloquez d'abord le périphérique pour pouvoir vous y connecter"
 
-#: ui/Device.qml:161
+#: ui/Device.qml:164
 #, fuzzy, kde-format
 #| msgid "Type:"
 msgctxt "@label type of device"
 msgid "Type:"
 msgstr "Type :"
 
-#: ui/Device.qml:167
+#: ui/Device.qml:170
 #, fuzzy, kde-format
 #| msgid "Battery:"
 msgctxt "@label battery charge percentage of connected device"
 msgid "Battery:"
 msgstr "Batterie :"
 
-#: ui/Device.qml:174
+#: ui/Device.qml:177
 #, fuzzy, kde-format
 #| msgid "Address:"
 msgctxt "@label bluetooth adddess of connected device"
 msgid "Address:"
 msgstr "Adresse :"
 
-#: ui/Device.qml:180
+#: ui/Device.qml:183
 #, fuzzy, kde-format
 #| msgid "Adapter:"
 msgctxt "@label name of the adapter used to connect to device"
 msgid "Adapter:"
 msgstr "Adaptateur :"
 
-#: ui/Device.qml:189
+#: ui/Device.qml:192
 #, fuzzy, kde-format
 #| msgid "Name:"
 msgctxt "@label:textbox name of connected device, editable"
 msgid "Name:"
 msgstr "Nom :"
 
-#: ui/Device.qml:194
-#, fuzzy, kde-format
-#| msgid "Forget this Device?"
-msgctxt "@option:check switch, is device trusted"
-msgid "Trust this device"
-msgstr "Oublier ce périphérique ?"
+#: ui/Device.qml:197
+#, kde-format
+msgctxt "@option:check"
+msgid "Allow device to connect automatically"
+msgstr ""
 
-#: ui/Device.qml:201
+#: ui/Device.qml:210
+#, kde-format
+msgctxt "@option:check"
+msgid "Require manual connection"
+msgstr ""
+
+#: ui/Device.qml:223
 #, fuzzy, kde-format
 #| msgid "Auto-accept incoming connections"
-msgctxt "@option:check switch, is device blocked"
-msgid "Block all incoming connections"
+msgctxt "@option:check"
+msgid "Block all connections"
 msgstr "Accepter automatiquement les connexions entrantes"
 
-#: ui/Device.qml:214
+#: ui/Device.qml:242
 #, fuzzy, kde-format
 #| msgid "Send File"
 msgctxt "@action:button, send file to this device"
 msgid "Send File"
 msgstr "Envoyer un fichier"
 
-#: ui/Device.qml:223
+#: ui/Device.qml:251
 #, fuzzy, kde-format
 #| msgid "Setup NAP Network…"
 msgctxt "@action:button"
 msgid "Setup NAP Network…"
 msgstr "Configurer un réseau NAP..."
 
-#: ui/Device.qml:233
+#: ui/Device.qml:261
 #, fuzzy, kde-format
 #| msgid "Setup DUN Network…"
 msgctxt "@action:button"
 msgid "Setup DUN Network…"
 msgstr "Configurer un réseau DUN…"
 
-#: ui/Device.qml:245
+#: ui/Device.qml:273
 #, kde-format
 msgctxt "@action:button Forget the Bluetooth device"
 msgid "Forget"
@@ -193,8 +198,9 @@ msgstr "Voulez-vous vraiment oublier le périphérique %1 ?"
 
 #: ui/DeviceConnectionSidebar.qml:120
 #, kde-format
-msgid "Trusted"
-msgstr "Fiable"
+msgctxt "@option:check"
+msgid "Connect automatically"
+msgstr ""
 
 #: ui/DeviceConnectionSidebar.qml:121
 #, kde-format
@@ -425,13 +431,19 @@ msgstr ""
 "Cliquez sur <interface>Associer un périphérique...</interface> pour "
 "l'associer à d'autres"
 
-#: ui/main.qml:204
+#: ui/main.qml:206
+#, kde-format
+msgctxt "@action:button"
+msgid "Unblock"
+msgstr ""
+
+#: ui/main.qml:208
 #, kde-format
 msgctxt "@action:button"
 msgid "Disconnect"
 msgstr "Se déconnecter"
 
-#: ui/main.qml:204
+#: ui/main.qml:210
 #, kde-format
 msgctxt "@action:button"
 msgid "Connect"
@@ -601,6 +613,15 @@ msgstr "Autre"
 msgctxt "List separator"
 msgid ", "
 msgstr ", "
+
+#, fuzzy
+#~| msgid "Forget this Device?"
+#~ msgctxt "@option:check switch, is device trusted"
+#~ msgid "Trust this device"
+#~ msgstr "Oublier ce périphérique ?"
+
+#~ msgid "Trusted"
+#~ msgstr "Fiable"
 
 #~ msgid ""
 #~ "When enabled, all incoming connections from this device will be rejected."

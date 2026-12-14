@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-09 01:08+0000\n"
+"POT-Creation-Date: 2026-12-14 01:09+0000\n"
 "PO-Revision-Date: 2026-11-21 23:33+0100\n"
 "Last-Translator: Shinjo Park <kde@peremen.name>\n"
 "Language-Team: Korean <kde-kr@kde.org>\n"
@@ -39,98 +39,103 @@ msgctxt "@info:tooltip"
 msgid "Enable Bluetooth"
 msgstr "블루투스 활성화"
 
-#: ui/Device.qml:132
+#: ui/Device.qml:135
 #, fuzzy, kde-format
 #| msgid "Disconnect"
 msgctxt "@action:button disconnect from device"
 msgid "Disconnect"
 msgstr "연결 끊기"
 
-#: ui/Device.qml:133
+#: ui/Device.qml:136
 #, fuzzy, kde-format
 #| msgid "Connect"
 msgctxt "@action:button connect to device"
 msgid "Connect"
 msgstr "연결"
 
-#: ui/Device.qml:154
+#: ui/Device.qml:157
 #, fuzzy, kde-format
 #| msgid "Unblock the device first to be able to connect to it"
 msgctxt "@info:tooltip"
 msgid "Unblock the device first to be able to connect to it"
 msgstr "장치에 연결하려면 차단을 해제하십시오"
 
-#: ui/Device.qml:161
+#: ui/Device.qml:164
 #, fuzzy, kde-format
 #| msgid "Type:"
 msgctxt "@label type of device"
 msgid "Type:"
 msgstr "종류:"
 
-#: ui/Device.qml:167
+#: ui/Device.qml:170
 #, fuzzy, kde-format
 #| msgid "Battery:"
 msgctxt "@label battery charge percentage of connected device"
 msgid "Battery:"
 msgstr "배터리:"
 
-#: ui/Device.qml:174
+#: ui/Device.qml:177
 #, fuzzy, kde-format
 #| msgid "Address:"
 msgctxt "@label bluetooth adddess of connected device"
 msgid "Address:"
 msgstr "주소:"
 
-#: ui/Device.qml:180
+#: ui/Device.qml:183
 #, fuzzy, kde-format
 #| msgid "Adapter:"
 msgctxt "@label name of the adapter used to connect to device"
 msgid "Adapter:"
 msgstr "어댑터:"
 
-#: ui/Device.qml:189
+#: ui/Device.qml:192
 #, fuzzy, kde-format
 #| msgid "Name:"
 msgctxt "@label:textbox name of connected device, editable"
 msgid "Name:"
 msgstr "이름:"
 
-#: ui/Device.qml:194
-#, fuzzy, kde-format
-#| msgid "Forget this Device?"
-msgctxt "@option:check switch, is device trusted"
-msgid "Trust this device"
-msgstr "이 장치를 삭제하시겠습니까?"
+#: ui/Device.qml:197
+#, kde-format
+msgctxt "@option:check"
+msgid "Allow device to connect automatically"
+msgstr ""
 
-#: ui/Device.qml:201
+#: ui/Device.qml:210
+#, kde-format
+msgctxt "@option:check"
+msgid "Require manual connection"
+msgstr ""
+
+#: ui/Device.qml:223
 #, fuzzy, kde-format
 #| msgid "Auto-accept incoming connections"
-msgctxt "@option:check switch, is device blocked"
-msgid "Block all incoming connections"
+msgctxt "@option:check"
+msgid "Block all connections"
 msgstr "들어오는 연결 자동으로 수락"
 
-#: ui/Device.qml:214
+#: ui/Device.qml:242
 #, fuzzy, kde-format
 #| msgid "Send File"
 msgctxt "@action:button, send file to this device"
 msgid "Send File"
 msgstr "파일 보내기"
 
-#: ui/Device.qml:223
+#: ui/Device.qml:251
 #, fuzzy, kde-format
 #| msgid "Setup NAP Network…"
 msgctxt "@action:button"
 msgid "Setup NAP Network…"
 msgstr "NAP 네트워크 설정…"
 
-#: ui/Device.qml:233
+#: ui/Device.qml:261
 #, fuzzy, kde-format
 #| msgid "Setup DUN Network…"
 msgctxt "@action:button"
 msgid "Setup DUN Network…"
 msgstr "DUN 네트워크 설정…"
 
-#: ui/Device.qml:245
+#: ui/Device.qml:273
 #, kde-format
 msgctxt "@action:button Forget the Bluetooth device"
 msgid "Forget"
@@ -178,8 +183,9 @@ msgstr "\"%1\" 장치를 잊도록 하시겠습니까?"
 
 #: ui/DeviceConnectionSidebar.qml:120
 #, kde-format
-msgid "Trusted"
-msgstr "신뢰함"
+msgctxt "@option:check"
+msgid "Connect automatically"
+msgstr ""
 
 #: ui/DeviceConnectionSidebar.qml:121
 #, kde-format
@@ -408,13 +414,19 @@ msgctxt "@info"
 msgid "Click <interface>Pair Device…</interface> to pair some"
 msgstr "<interface>장치 페어링…</interface>을 클릭해서 페어링하십시오"
 
-#: ui/main.qml:204
+#: ui/main.qml:206
+#, kde-format
+msgctxt "@action:button"
+msgid "Unblock"
+msgstr ""
+
+#: ui/main.qml:208
 #, kde-format
 msgctxt "@action:button"
 msgid "Disconnect"
 msgstr "연결 끊기"
 
-#: ui/main.qml:204
+#: ui/main.qml:210
 #, kde-format
 msgctxt "@action:button"
 msgid "Connect"
@@ -584,6 +596,15 @@ msgstr "기타"
 msgctxt "List separator"
 msgid ", "
 msgstr ", "
+
+#, fuzzy
+#~| msgid "Forget this Device?"
+#~ msgctxt "@option:check switch, is device trusted"
+#~ msgid "Trust this device"
+#~ msgstr "이 장치를 삭제하시겠습니까?"
+
+#~ msgid "Trusted"
+#~ msgstr "신뢰함"
 
 #~ msgid ""
 #~ "When enabled, all incoming connections from this device will be rejected."

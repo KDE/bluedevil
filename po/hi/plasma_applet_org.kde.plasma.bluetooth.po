@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: bluedevil\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-24 17:04+0000\n"
+"POT-Creation-Date: 2026-12-14 00:28+0000\n"
 "PO-Revision-Date: 2024-12-15 17:36+0530\n"
 "Last-Translator: Kali <EMAIL@ADDRESS>\n"
 "Language-Team: Hindi <fedora-trans-hi@redhat.com>\n"
@@ -60,224 +60,260 @@ msgctxt "Notification when the connection failed due to NotReady"
 msgid "The device is not ready"
 msgstr "डिवाइस तैयार नहीं है"
 
-#: qml/DeviceItem.qml:41
+#: qml/DeviceItem.qml:53
 #, kde-format
+msgctxt "@action:button Unblock a Bluetooth device"
+msgid "Unblock"
+msgstr ""
+
+#: qml/DeviceItem.qml:55
+#, fuzzy, kde-format
+#| msgid "Disconnect"
+msgctxt "@action:button"
 msgid "Disconnect"
 msgstr "डिस्कनेक्ट"
 
-#: qml/DeviceItem.qml:41
-#, kde-format
+#: qml/DeviceItem.qml:57
+#, fuzzy, kde-format
+#| msgid "Connect"
+msgctxt "@action:button"
 msgid "Connect"
 msgstr "जोड़ना"
 
-#: qml/DeviceItem.qml:52
+#: qml/DeviceItem.qml:75
 #, kde-format
 msgid "Browse Files"
 msgstr "फ़ाइलों को ब्राउज़ करें"
 
-#: qml/DeviceItem.qml:63
+#: qml/DeviceItem.qml:86
 #, kde-format
 msgid "Send File"
 msgstr "लेख्यपत्र भेज दें"
 
-#: qml/DeviceItem.qml:72
+#: qml/DeviceItem.qml:95
 #, kde-format
 msgctxt "@action:button Forget a Bluetooth device"
 msgid "Forget"
 msgstr ""
 
-#: qml/DeviceItem.qml:118
+#: qml/DeviceItem.qml:104
+#, kde-format
+msgctxt "@action:button Block a Bluetooth device"
+msgid "Block"
+msgstr ""
+
+#: qml/DeviceItem.qml:152
 #, kde-format
 msgid "Copy"
 msgstr "प्रतिलिपि"
 
-#: qml/DeviceItem.qml:214
+#: qml/DeviceItem.qml:255
 #, kde-format
 msgid "Yes"
 msgstr "हाँ"
 
-#: qml/DeviceItem.qml:214
+#: qml/DeviceItem.qml:255
 #, kde-format
 msgid "No"
 msgstr "नहीं"
 
-#: qml/DeviceItem.qml:220
+#: qml/DeviceItem.qml:261
 #, kde-format
 msgctxt "@label %1 is human-readable adapter name, %2 is HCI"
 msgid "%1 (%2)"
 msgstr "%1 (%2)"
 
-#: qml/DeviceItem.qml:228
+#: qml/DeviceItem.qml:269
 #, kde-format
 msgid "Remote Name"
 msgstr "रिमोट नाम"
 
-#: qml/DeviceItem.qml:232
+#: qml/DeviceItem.qml:273
 #, kde-format
 msgid "Address"
 msgstr "पता"
 
-#: qml/DeviceItem.qml:235
+#: qml/DeviceItem.qml:276
 #, kde-format
 msgid "Paired"
 msgstr "युग्मित"
 
-#: qml/DeviceItem.qml:238
-#, kde-format
-msgid "Trusted"
-msgstr "विश्वस्त"
-
-#: qml/DeviceItem.qml:241
-#, kde-format
-msgid "Adapter"
-msgstr "अनुकूलक"
-
-#: qml/DeviceItem.qml:249
-#, kde-format
-msgid "Connecting"
-msgstr "कनेक्ट"
-
-#: qml/DeviceItem.qml:251
-#, kde-format
-msgid "Disconnecting"
-msgstr "डिस्कनेक्ट कर रहा है"
-
-#: qml/DeviceItem.qml:257
-#, kde-format
-msgid "Connection failed"
+#: qml/DeviceItem.qml:279
+#, fuzzy, kde-format
+#| msgid "Connection failed"
+msgctxt "@label"
+msgid "Connection policy"
 msgstr "कनेक्शन विफल"
 
-#: qml/DeviceItem.qml:267
+#: qml/DeviceItem.qml:281
 #, kde-format
-msgid "Headset"
-msgstr ""
-
-#: qml/DeviceItem.qml:273
-#, kde-format
-msgid "Audio device"
-msgstr "ऑडियो डिवाइस"
-
-#: qml/DeviceItem.qml:277
-#, kde-format
-msgid "Keyboard"
-msgstr ""
-
-#: qml/DeviceItem.qml:280
-#, kde-format
-msgid "Mouse"
+msgctxt "@option:radio"
+msgid "Blocked"
 msgstr ""
 
 #: qml/DeviceItem.qml:283
 #, kde-format
+msgctxt "@option:radio"
+msgid "Can connect automatically"
+msgstr ""
+
+#: qml/DeviceItem.qml:285
+#, kde-format
+msgctxt "@option:radio"
+msgid "Must connect manually"
+msgstr ""
+
+#: qml/DeviceItem.qml:288
+#, kde-format
+msgid "Adapter"
+msgstr "अनुकूलक"
+
+#: qml/DeviceItem.qml:296
+#, kde-format
+msgid "Connecting"
+msgstr "कनेक्ट"
+
+#: qml/DeviceItem.qml:298
+#, kde-format
+msgid "Disconnecting"
+msgstr "डिस्कनेक्ट कर रहा है"
+
+#: qml/DeviceItem.qml:304
+#, kde-format
+msgid "Connection failed"
+msgstr "कनेक्शन विफल"
+
+#: qml/DeviceItem.qml:314
+#, kde-format
+msgid "Headset"
+msgstr ""
+
+#: qml/DeviceItem.qml:320
+#, kde-format
+msgid "Audio device"
+msgstr "ऑडियो डिवाइस"
+
+#: qml/DeviceItem.qml:324
+#, kde-format
+msgid "Keyboard"
+msgstr ""
+
+#: qml/DeviceItem.qml:327
+#, kde-format
+msgid "Mouse"
+msgstr ""
+
+#: qml/DeviceItem.qml:330
+#, kde-format
 msgid "Joypad"
 msgstr ""
 
-#: qml/DeviceItem.qml:286
+#: qml/DeviceItem.qml:333
 #, kde-format
 msgid "Drawing tablet"
 msgstr ""
 
-#: qml/DeviceItem.qml:290
+#: qml/DeviceItem.qml:337
 #, kde-format
 msgid "Phone"
 msgstr "फ़ोन"
 
-#: qml/DeviceItem.qml:293
+#: qml/DeviceItem.qml:340
 #, kde-format
 msgid "Camera"
 msgstr ""
 
-#: qml/DeviceItem.qml:296
+#: qml/DeviceItem.qml:343
 #, kde-format
 msgid "Printer"
 msgstr ""
 
-#: qml/DeviceItem.qml:303
+#: qml/DeviceItem.qml:350
 #, kde-format
 msgid "File transfer"
 msgstr "दस्तावेज हस्तांतरण"
 
-#: qml/DeviceItem.qml:306
+#: qml/DeviceItem.qml:353
 #, kde-format
 msgid "Send file"
 msgstr "लेख्यपत्र भेज दें"
 
-#: qml/DeviceItem.qml:309
+#: qml/DeviceItem.qml:356
 #, kde-format
 msgid "Input"
 msgstr "इनपुट"
 
-#: qml/DeviceItem.qml:312
+#: qml/DeviceItem.qml:359
 #, kde-format
 msgid "Audio"
 msgstr "ऑडियो"
 
-#: qml/DeviceItem.qml:315
+#: qml/DeviceItem.qml:362
 #, kde-format
 msgid "Network"
 msgstr "नेटवर्क"
 
-#: qml/DeviceItem.qml:320
+#: qml/DeviceItem.qml:367
 #, kde-format
 msgid "Other device"
 msgstr "अन्य डिवाइस"
 
-#: qml/FullRepresentation.qml:80
+#: qml/FullRepresentation.qml:81
 #, kde-format
 msgid "Enable"
 msgstr "सक्षम"
 
-#: qml/FullRepresentation.qml:156
+#: qml/FullRepresentation.qml:158
 #, kde-format
 msgid "No Bluetooth adapters available"
 msgstr "कोई ब्लूटूथ एडाप्टर उपलब्ध नहीं है"
 
-#: qml/FullRepresentation.qml:158
+#: qml/FullRepresentation.qml:160
 #, kde-format
 msgid "Bluetooth is disabled"
 msgstr "ब्लूटूथ अक्षम है"
 
-#: qml/FullRepresentation.qml:160
+#: qml/FullRepresentation.qml:162
 #, kde-format
 msgid "No devices paired"
 msgstr "कोई डिवाइस युग्मित नहीं है"
 
-#: qml/main.qml:52
+#: qml/main.qml:54
 #, kde-format
 msgid "Bluetooth"
 msgstr "ब्लूटूथ"
 
-#: qml/main.qml:56
+#: qml/main.qml:58
 #, kde-format
 msgid "Bluetooth is disabled; middle-click to enable"
 msgstr "ब्लूटूथ अक्षम है; सक्षम करने के लिए मध्य-क्लिक करें"
 
-#: qml/main.qml:60
+#: qml/main.qml:62
 #, kde-format
 msgid "No adapters available"
 msgstr "कोई एडाप्टर उपलब्ध नहीं है"
 
-#: qml/main.qml:62
+#: qml/main.qml:64
 #, kde-format
 msgid "Bluetooth is offline"
 msgstr "ब्लूटूथ ऑफ़लाइन है"
 
-#: qml/main.qml:65
+#: qml/main.qml:67
 #, kde-format
 msgid "Middle-click to disable Bluetooth"
 msgstr "ब्लूटूथ को अक्षम करने के लिए मध्य-क्लिक करें"
 
-#: qml/main.qml:68
+#: qml/main.qml:70
 #, kde-format
 msgid "No connected devices"
 msgstr "कोई कनेक्टेड डिवाइस नहीं"
 
-#: qml/main.qml:72
+#: qml/main.qml:74
 #, kde-format
 msgid "%1 connected"
 msgstr "%1 कनेक्टेड"
 
-#: qml/main.qml:78
+#: qml/main.qml:80
 #, kde-format
 msgctxt "Number of connected devices"
 msgid "%1 connected device"
@@ -285,21 +321,21 @@ msgid_plural "%1 connected devices"
 msgstr[0] "%1 कनेक्टेड डिवाइस"
 msgstr[1] "%1 कनेक्टेड डिवाइस"
 
-#: qml/main.qml:109
+#: qml/main.qml:111
 #, fuzzy, kde-format
 #| msgid "Enable Bluetooth"
 msgctxt "@option:check"
 msgid "Enable Bluetooth"
 msgstr "ब्लूटूथ सक्षम करें"
 
-#: qml/main.qml:121
+#: qml/main.qml:123
 #, fuzzy, kde-format
 #| msgid "Pair Device…"
 msgctxt "@action:button"
 msgid "Pair Device…"
 msgstr "डिवाइस युग्मित करें…"
 
-#: qml/main.qml:129
+#: qml/main.qml:131
 #, fuzzy, kde-format
 #| msgid "No connected devices"
 msgctxt "@item:inmenu"
@@ -308,16 +344,26 @@ msgstr "कोई कनेक्टेड डिवाइस नहीं"
 
 #: qml/main.qml:142
 #, fuzzy, kde-format
+#| msgid "No connected devices"
+msgctxt "@item:inmenu"
+msgid "Show blocked devices"
+msgstr "कोई कनेक्टेड डिवाइस नहीं"
+
+#: qml/main.qml:153
+#, fuzzy, kde-format
 #| msgid "Configure &Bluetooth…"
 msgctxt "@action:inmenu"
 msgid "Configure &Bluetooth…"
 msgstr "ब्लूटूथ कॉन्फ़िगर करें…"
 
-#: qml/Toolbar.qml:73
+#: qml/Toolbar.qml:74
 #, kde-format
 msgctxt "@action:button opens hamburger menu"
 msgid "More actions"
 msgstr ""
+
+#~ msgid "Trusted"
+#~ msgstr "विश्वस्त"
 
 #~ msgid "%1% Battery"
 #~ msgstr "%1% बैटरी"

@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: bluedevil\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-09 01:08+0000\n"
+"POT-Creation-Date: 2026-12-14 01:09+0000\n"
 "PO-Revision-Date: 2026-11-03 22:25+0900\n"
 "Last-Translator: Mint <5602mint@gmail.com>\n"
 "Language-Team: Japanese <kde-jp@kde.org>\n"
@@ -41,98 +41,102 @@ msgctxt "@info:tooltip"
 msgid "Enable Bluetooth"
 msgstr "Bluetooth を有効化"
 
-#: ui/Device.qml:132
+#: ui/Device.qml:135
 #, fuzzy, kde-format
 #| msgid "Disconnect"
 msgctxt "@action:button disconnect from device"
 msgid "Disconnect"
 msgstr "切断"
 
-#: ui/Device.qml:133
+#: ui/Device.qml:136
 #, fuzzy, kde-format
 #| msgid "Connect"
 msgctxt "@action:button connect to device"
 msgid "Connect"
 msgstr "接続"
 
-#: ui/Device.qml:154
+#: ui/Device.qml:157
 #, fuzzy, kde-format
 #| msgid "Unblock the device first to be able to connect to it"
 msgctxt "@info:tooltip"
 msgid "Unblock the device first to be able to connect to it"
 msgstr "デバイスに接続するにはまずブロックを解除してください"
 
-#: ui/Device.qml:161
+#: ui/Device.qml:164
 #, fuzzy, kde-format
 #| msgid "Type:"
 msgctxt "@label type of device"
 msgid "Type:"
 msgstr "種類:"
 
-#: ui/Device.qml:167
+#: ui/Device.qml:170
 #, fuzzy, kde-format
 #| msgid "Battery:"
 msgctxt "@label battery charge percentage of connected device"
 msgid "Battery:"
 msgstr "バッテリ:"
 
-#: ui/Device.qml:174
+#: ui/Device.qml:177
 #, fuzzy, kde-format
 #| msgid "Address:"
 msgctxt "@label bluetooth adddess of connected device"
 msgid "Address:"
 msgstr "アドレス:"
 
-#: ui/Device.qml:180
+#: ui/Device.qml:183
 #, fuzzy, kde-format
 #| msgid "Adapter:"
 msgctxt "@label name of the adapter used to connect to device"
 msgid "Adapter:"
 msgstr "アダプタ:"
 
-#: ui/Device.qml:189
+#: ui/Device.qml:192
 #, fuzzy, kde-format
 #| msgid "Name:"
 msgctxt "@label:textbox name of connected device, editable"
 msgid "Name:"
 msgstr "名前:"
 
-#: ui/Device.qml:194
-#, fuzzy, kde-format
-#| msgctxt "@action:button"
-#| msgid "Forget Device"
-msgctxt "@option:check switch, is device trusted"
-msgid "Trust this device"
-msgstr "デバイスを削除"
-
-#: ui/Device.qml:201
+#: ui/Device.qml:197
 #, kde-format
-msgctxt "@option:check switch, is device blocked"
-msgid "Block all incoming connections"
+msgctxt "@option:check"
+msgid "Allow device to connect automatically"
 msgstr ""
 
-#: ui/Device.qml:214
+#: ui/Device.qml:210
+#, kde-format
+msgctxt "@option:check"
+msgid "Require manual connection"
+msgstr ""
+
+#: ui/Device.qml:223
+#, kde-format
+msgctxt "@option:check"
+msgid "Block all connections"
+msgstr ""
+
+#: ui/Device.qml:242
 #, fuzzy, kde-format
 #| msgid "Send File"
 msgctxt "@action:button, send file to this device"
 msgid "Send File"
 msgstr "ファイルを送信"
 
-#: ui/Device.qml:223
+#: ui/Device.qml:251
 #, fuzzy, kde-format
 #| msgid "Setup NAP Network…"
 msgctxt "@action:button"
 msgid "Setup NAP Network…"
 msgstr "NAP ネットワークのセットアップ..."
 
-#: ui/Device.qml:233
+#: ui/Device.qml:261
 #, fuzzy, kde-format
 #| msgid "Setup DUN Network…"
 msgctxt "@action:button"
 msgid "Setup DUN Network…"
 msgstr "DUN ネットワークのセットアップ..."
 
-#: ui/Device.qml:245
+#: ui/Device.qml:273
 #, kde-format
 msgctxt "@action:button Forget the Bluetooth device"
 msgid "Forget"
@@ -185,8 +189,9 @@ msgstr "本当に \"%1\" を削除しますか？"
 
 #: ui/DeviceConnectionSidebar.qml:120
 #, kde-format
-msgid "Trusted"
-msgstr "信頼済"
+msgctxt "@option:check"
+msgid "Connect automatically"
+msgstr ""
 
 #: ui/DeviceConnectionSidebar.qml:121
 #, kde-format
@@ -424,14 +429,20 @@ msgstr ""
 "<interface>デバイスとペアリング...</interface>をクリックしてペアリングしてく"
 "ださい"
 
-#: ui/main.qml:204
+#: ui/main.qml:206
+#, kde-format
+msgctxt "@action:button"
+msgid "Unblock"
+msgstr ""
+
+#: ui/main.qml:208
 #, fuzzy, kde-format
 #| msgid "Disconnect"
 msgctxt "@action:button"
 msgid "Disconnect"
 msgstr "切断"
 
-#: ui/main.qml:204
+#: ui/main.qml:210
 #, fuzzy, kde-format
 #| msgid "Connect"
 msgctxt "@action:button"
@@ -604,6 +615,16 @@ msgstr "その他"
 msgctxt "List separator"
 msgid ", "
 msgstr "、"
+
+#, fuzzy
+#~| msgctxt "@action:button"
+#~| msgid "Forget Device"
+#~ msgctxt "@option:check switch, is device trusted"
+#~ msgid "Trust this device"
+#~ msgstr "デバイスを削除"
+
+#~ msgid "Trusted"
+#~ msgstr "信頼済"
 
 #~ msgid ""
 #~ "When enabled, all incoming connections from this device will be rejected."

@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: bluedevil\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-09 01:08+0000\n"
+"POT-Creation-Date: 2026-12-14 01:09+0000\n"
 "PO-Revision-Date: 2026-12-09 06:11+0100\n"
 "Last-Translator: Temuri Doghonadze <temuri.doghonadze@gmail.com>\n"
 "Language-Team: Georgian <kde-i18n-doc@kde.org>\n"
@@ -40,85 +40,93 @@ msgctxt "@info:tooltip"
 msgid "Enable Bluetooth"
 msgstr "ბლუთუზის ჩართვა"
 
-#: ui/Device.qml:132
+#: ui/Device.qml:135
 #, kde-format
 msgctxt "@action:button disconnect from device"
 msgid "Disconnect"
 msgstr "გათიშვა"
 
-#: ui/Device.qml:133
+#: ui/Device.qml:136
 #, kde-format
 msgctxt "@action:button connect to device"
 msgid "Connect"
 msgstr "დაკავშირება"
 
-#: ui/Device.qml:154
+#: ui/Device.qml:157
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Unblock the device first to be able to connect to it"
 msgstr "ჯერ განბლოკეთ მოწყობილობა, რომ შეძლოთ, დაუკავშირდეთ მას"
 
-#: ui/Device.qml:161
+#: ui/Device.qml:164
 #, kde-format
 msgctxt "@label type of device"
 msgid "Type:"
 msgstr "ტიპი:"
 
-#: ui/Device.qml:167
+#: ui/Device.qml:170
 #, kde-format
 msgctxt "@label battery charge percentage of connected device"
 msgid "Battery:"
 msgstr "ელემენტი:"
 
-#: ui/Device.qml:174
+#: ui/Device.qml:177
 #, kde-format
 msgctxt "@label bluetooth adddess of connected device"
 msgid "Address:"
 msgstr "მისამართი:"
 
-#: ui/Device.qml:180
+#: ui/Device.qml:183
 #, kde-format
 msgctxt "@label name of the adapter used to connect to device"
 msgid "Adapter:"
 msgstr "ადაპტერი:"
 
-#: ui/Device.qml:189
+#: ui/Device.qml:192
 #, kde-format
 msgctxt "@label:textbox name of connected device, editable"
 msgid "Name:"
 msgstr "სახელი:"
 
-#: ui/Device.qml:194
+#: ui/Device.qml:197
 #, kde-format
-msgctxt "@option:check switch, is device trusted"
-msgid "Trust this device"
-msgstr "მოწყობილობის ნდობა"
+msgctxt "@option:check"
+msgid "Allow device to connect automatically"
+msgstr ""
 
-#: ui/Device.qml:201
+#: ui/Device.qml:210
 #, kde-format
-msgctxt "@option:check switch, is device blocked"
-msgid "Block all incoming connections"
+msgctxt "@option:check"
+msgid "Require manual connection"
+msgstr ""
+
+#: ui/Device.qml:223
+#, fuzzy, kde-format
+#| msgctxt "@option:check switch, is device blocked"
+#| msgid "Block all incoming connections"
+msgctxt "@option:check"
+msgid "Block all connections"
 msgstr "ყველა შემომავალი კავშირის დაბლოკვა"
 
-#: ui/Device.qml:214
+#: ui/Device.qml:242
 #, kde-format
 msgctxt "@action:button, send file to this device"
 msgid "Send File"
 msgstr "ფაილის გაგზავნა"
 
-#: ui/Device.qml:223
+#: ui/Device.qml:251
 #, kde-format
 msgctxt "@action:button"
 msgid "Setup NAP Network…"
 msgstr "NAP ქსელის მორგება…"
 
-#: ui/Device.qml:233
+#: ui/Device.qml:261
 #, kde-format
 msgctxt "@action:button"
 msgid "Setup DUN Network…"
 msgstr "DUN ქსელის მორგება…"
 
-#: ui/Device.qml:245
+#: ui/Device.qml:273
 #, kde-format
 msgctxt "@action:button Forget the Bluetooth device"
 msgid "Forget"
@@ -166,8 +174,9 @@ msgstr "მართლა გსურთ, დაივიწყოთ მო�
 
 #: ui/DeviceConnectionSidebar.qml:120
 #, kde-format
-msgid "Trusted"
-msgstr "სანდო"
+msgctxt "@option:check"
+msgid "Connect automatically"
+msgstr ""
 
 #: ui/DeviceConnectionSidebar.qml:121
 #, kde-format
@@ -382,13 +391,19 @@ msgstr ""
 "დასაწყვილებლად დააწკაპუნეთ <interface>მოწყობილობის დაწყვილების…</interface> "
 "ღილაკზე"
 
-#: ui/main.qml:204
+#: ui/main.qml:206
+#, kde-format
+msgctxt "@action:button"
+msgid "Unblock"
+msgstr ""
+
+#: ui/main.qml:208
 #, kde-format
 msgctxt "@action:button"
 msgid "Disconnect"
 msgstr "გათიშვა"
 
-#: ui/main.qml:204
+#: ui/main.qml:210
 #, kde-format
 msgctxt "@action:button"
 msgid "Connect"
@@ -558,6 +573,13 @@ msgstr "სხვა"
 msgctxt "List separator"
 msgid ", "
 msgstr ", "
+
+#~ msgctxt "@option:check switch, is device trusted"
+#~ msgid "Trust this device"
+#~ msgstr "მოწყობილობის ნდობა"
+
+#~ msgid "Trusted"
+#~ msgstr "სანდო"
 
 #~ msgid ""
 #~ "When enabled, all incoming connections from this device will be rejected."

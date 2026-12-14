@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdeorg\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-09 01:08+0000\n"
+"POT-Creation-Date: 2026-12-14 01:09+0000\n"
 "PO-Revision-Date: 2024-04-22 15:58\n"
 "Last-Translator: \n"
 "Language-Team: Chinese Simplified\n"
@@ -40,85 +40,93 @@ msgctxt "@info:tooltip"
 msgid "Enable Bluetooth"
 msgstr "启用蓝牙"
 
-#: ui/Device.qml:132
+#: ui/Device.qml:135
 #, kde-format
 msgctxt "@action:button disconnect from device"
 msgid "Disconnect"
 msgstr "断开连接"
 
-#: ui/Device.qml:133
+#: ui/Device.qml:136
 #, kde-format
 msgctxt "@action:button connect to device"
 msgid "Connect"
 msgstr "连接"
 
-#: ui/Device.qml:154
+#: ui/Device.qml:157
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Unblock the device first to be able to connect to it"
 msgstr "请先解除设备的屏蔽状态，然后才能连接它"
 
-#: ui/Device.qml:161
+#: ui/Device.qml:164
 #, kde-format
 msgctxt "@label type of device"
 msgid "Type:"
 msgstr "类型："
 
-#: ui/Device.qml:167
+#: ui/Device.qml:170
 #, kde-format
 msgctxt "@label battery charge percentage of connected device"
 msgid "Battery:"
 msgstr "电量："
 
-#: ui/Device.qml:174
+#: ui/Device.qml:177
 #, kde-format
 msgctxt "@label bluetooth adddess of connected device"
 msgid "Address:"
 msgstr "地址："
 
-#: ui/Device.qml:180
+#: ui/Device.qml:183
 #, kde-format
 msgctxt "@label name of the adapter used to connect to device"
 msgid "Adapter:"
 msgstr "适配器："
 
-#: ui/Device.qml:189
+#: ui/Device.qml:192
 #, kde-format
 msgctxt "@label:textbox name of connected device, editable"
 msgid "Name:"
 msgstr "名称："
 
-#: ui/Device.qml:194
+#: ui/Device.qml:197
 #, kde-format
-msgctxt "@option:check switch, is device trusted"
-msgid "Trust this device"
-msgstr "信任此设备"
+msgctxt "@option:check"
+msgid "Allow device to connect automatically"
+msgstr ""
 
-#: ui/Device.qml:201
+#: ui/Device.qml:210
 #, kde-format
-msgctxt "@option:check switch, is device blocked"
-msgid "Block all incoming connections"
+msgctxt "@option:check"
+msgid "Require manual connection"
+msgstr ""
+
+#: ui/Device.qml:223
+#, fuzzy, kde-format
+#| msgctxt "@option:check switch, is device blocked"
+#| msgid "Block all incoming connections"
+msgctxt "@option:check"
+msgid "Block all connections"
 msgstr "阻止所有传入的连接"
 
-#: ui/Device.qml:214
+#: ui/Device.qml:242
 #, kde-format
 msgctxt "@action:button, send file to this device"
 msgid "Send File"
 msgstr "发送文件"
 
-#: ui/Device.qml:223
+#: ui/Device.qml:251
 #, kde-format
 msgctxt "@action:button"
 msgid "Setup NAP Network…"
 msgstr "设置 NAP 网络…"
 
-#: ui/Device.qml:233
+#: ui/Device.qml:261
 #, kde-format
 msgctxt "@action:button"
 msgid "Setup DUN Network…"
 msgstr "设置 DUN 网络…"
 
-#: ui/Device.qml:245
+#: ui/Device.qml:273
 #, kde-format
 msgctxt "@action:button Forget the Bluetooth device"
 msgid "Forget"
@@ -166,8 +174,9 @@ msgstr "您确定要忘记设备 %1 吗？"
 
 #: ui/DeviceConnectionSidebar.qml:120
 #, kde-format
-msgid "Trusted"
-msgstr "已信任"
+msgctxt "@option:check"
+msgid "Connect automatically"
+msgstr ""
 
 #: ui/DeviceConnectionSidebar.qml:121
 #, kde-format
@@ -380,13 +389,19 @@ msgctxt "@info"
 msgid "Click <interface>Pair Device…</interface> to pair some"
 msgstr "点击 <interface>配对设备…</interface> 进行配对"
 
-#: ui/main.qml:204
+#: ui/main.qml:206
+#, kde-format
+msgctxt "@action:button"
+msgid "Unblock"
+msgstr ""
+
+#: ui/main.qml:208
 #, kde-format
 msgctxt "@action:button"
 msgid "Disconnect"
 msgstr "断开连接"
 
-#: ui/main.qml:204
+#: ui/main.qml:210
 #, kde-format
 msgctxt "@action:button"
 msgid "Connect"
@@ -556,3 +571,10 @@ msgstr "其他"
 msgctxt "List separator"
 msgid ", "
 msgstr "，"
+
+#~ msgctxt "@option:check switch, is device trusted"
+#~ msgid "Trust this device"
+#~ msgstr "信任此设备"
+
+#~ msgid "Trusted"
+#~ msgstr "已信任"
