@@ -16,6 +16,7 @@ import org.kde.kirigami as Kirigami
 import org.kde.kcmutils as KCMUtils
 
 import org.kde.bluezqt as BluezQt
+import org.kde.bluedevil.kcm
 import org.kde.bluedevil.components as BluedevilComponents
 
 import "script.js" as Script
@@ -27,6 +28,8 @@ KCMUtils.SimpleKCM {
     readonly property var batteryLabels: BluedevilComponents.BatteryUtils.batteryLabels(device)
 
     title: device.name
+
+    QQC2.ButtonGroup { id: connectionPolicyGroup }
 
     Connections {
         target: root.device
@@ -190,17 +193,42 @@ KCMUtils.SimpleKCM {
                     }
                 }
                 Kirigami.FormEntry {
-                    contentItem: QQC2.Switch {
-                        text: i18nc("@option:check switch, is device trusted", "Trust this device")
-                        checked: root.device.trusted
-                        onClicked: root.device.trusted = !root.device.trusted
+                    contentItem: QQC2.RadioButton {
+                        text: i18nc("@option:check", "Allow device to connect automatically")
+                        QQC2.ButtonGroup.group: connectionPolicyGroup
+                        checked: root.device.trusted && !root.device.blocked
+                        onToggled: {
+                            if (checked) {
+                                root.device.trusted = true;
+                                root.device.blocked = false;
+                            }
+                        }
                     }
                 }
                 Kirigami.FormEntry {
-                    contentItem: QQC2.Switch {
-                        text: i18nc("@option:check switch, is device blocked", "Block all incoming connections")
+                    contentItem: QQC2.RadioButton {
+                        text: i18nc("@option:check", "Require manual connection")
+                        QQC2.ButtonGroup.group: connectionPolicyGroup
+                        checked: !root.device.trusted && !root.device.blocked
+                        onToggled: {
+                            if (checked) {
+                                root.device.trusted = false;
+                                root.device.blocked = false;
+                            }
+                        }
+                    }
+                }
+                Kirigami.FormEntry {
+                    contentItem: QQC2.RadioButton {
+                        text: i18nc("@option:check", "Block all connections")
+                        QQC2.ButtonGroup.group: connectionPolicyGroup
                         checked: root.device.blocked
-                        onClicked: root.device.blocked = !root.device.blocked
+                        onToggled: {
+                            if (checked) {
+                                root.device.trusted = false;
+                                root.device.blocked = true;
+                            }
+                        }
                     }
                 }
 

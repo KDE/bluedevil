@@ -20,6 +20,7 @@ import org.kde.kquickcontrolsaddons as KQuickControlsAddons
 import org.kde.ksvg as KSvg
 import org.kde.plasma.components as PlasmaComponents3
 import org.kde.plasma.extras as PlasmaExtras
+import org.kde.plasma.plasmoid
 import org.kde.plasma.private.bluetooth as PlasmaBt
 
 PlasmaExtras.ExpandableListItem {
@@ -36,11 +37,33 @@ PlasmaExtras.ExpandableListItem {
     title: model.DeviceFullName
     subtitle: infoText()
     isBusy: model.Connecting || model.Disconnecting
+
     defaultActionButtonAction: QQC2.Action {
-        icon.name: root.model.Connected ? "network-disconnect-symbolic" : "network-connect-symbolic"
-        text: root.model.Connected ? i18n("Disconnect") : i18n("Connect")
+        icon.name: {
+            if (root.model.Blocked) {
+                return "object-unlocked-symbolic";
+            } else if (root.model.Connected) {
+                return "network-disconnect-symbolic";
+            } else {
+                return "network-connect-symbolic";
+            }
+        }
+        text: {
+            if (root.model.Blocked) {
+                return i18nc("@action:button Unblock a Bluetooth device", "Unblock");
+            } else if (root.model.Connected) {
+                return i18nc("@action:button", "Disconnect");
+            } else {
+                return i18nc("@action:button", "Connect");
+            }
+        }
+        enabled: !root.isBusy
         onTriggered: source => {
-            root.toggleDevice();
+            if (root.model.Blocked) {
+                root.model.Device.blocked = false;
+            } else {
+                root.toggleDevice();
+            }
         }
     }
 
@@ -73,7 +96,18 @@ PlasmaExtras.ExpandableListItem {
             onTriggered: source => {
                 root.forgetDeviceDialog.open(root.model.Device);
             }
-        }
+        },
+        QQC2.Action {
+            id: blockButton
+            enabled: Plasmoid.configuration.showBlockedDevicesInTray && !root.model.Blocked
+            icon.name: "object-locked-symbolic"
+            text: i18nc("@action:button Block a Bluetooth device", "Block")
+            onTriggered: source => {
+                if (root.model.Device) {
+                    root.model.Device.blocked = true;
+                }
+            }
+        },
     ]
 
     customExpandedViewContent: Component {
@@ -210,6 +244,13 @@ PlasmaExtras.ExpandableListItem {
         }
     }
 
+    // React to device blocked state changes to update details dynamically
+    readonly property bool __isBlocked: model.Blocked
+    on__IsBlockedChanged: root.createContent()
+    // React to device trusted state changes to update details dynamically
+    readonly property bool __isTrusted: model.Trusted
+    on__IsTrustedChanged: root.createContent()
+
     function boolToString(value: bool): string {
         return value ? i18n("Yes") : i18n("No");
     }
@@ -235,8 +276,14 @@ PlasmaExtras.ExpandableListItem {
         details.push(i18n("Paired"));
         details.push(boolToString(model.Paired));
 
-        details.push(i18n("Trusted"));
-        details.push(boolToString(model.Trusted));
+        details.push(i18nc("@label", "Connection policy"));
+        if (model.Blocked) {
+            details.push(i18nc("@option:radio", "Blocked"));
+        } else if (model.Trusted) {
+            details.push(i18nc("@option:radio", "Can connect automatically"));
+        } else {
+            details.push(i18nc("@option:radio", "Must connect manually"));
+        }
 
         details.push(i18n("Adapter"));
         details.push(adapterName(model.Adapter));

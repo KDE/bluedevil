@@ -201,12 +201,29 @@ KCMUtils.ScrollViewKCM {
 
                 actions: [
                     Kirigami.Action {
-                        text: delegate.model.Connected ? i18nc("@action:button", "Disconnect") : i18nc("@action:button", "Connect")
-                        icon.name: delegate.model.Connected ? "network-disconnect-symbolic" : "network-connect-symbolic"
-                        visible: !delegate.model.Blocked
+                        text: {
+                            if (delegate.model.Blocked) {
+                                return i18nc("@action:button", "Unblock");
+                            } else if (delegate.model.Connected) {
+                                return i18nc("@action:button", "Disconnect");
+                            } else {
+                                return i18nc("@action:button", "Connect");
+                            }
+                        }
+                        icon.name: {
+                            if (delegate.model.Blocked) {
+                                return "object-unlocked-symbolic";
+                            } else if (delegate.model.Connected) {
+                                return "network-disconnect-symbolic";
+                            } else {
+                                return "network-connect-symbolic";
+                            }
+                        }
 
                         onTriggered: {
-                            if (delegate.model.Connected) {
+                            if (delegate.model.Blocked) {
+                                delegate.model.Device.blocked = false;
+                            } else if (delegate.model.Connected) {
                                 root.makeCall(delegate.model.Device.disconnectFromDevice())
                             } else {
                                 root.makeCall(delegate.model.Device.connectToDevice())

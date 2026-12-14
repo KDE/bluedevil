@@ -10,7 +10,10 @@
       <label>If true, the CompactRepresentation icon will display a badge with the number of connected devices.</label>
       <default>false</default>
     </entry>
+    <entry name="showBlockedDevicesInTray" type="bool">
+        <label>If true, blocked devices will be listed in the system tray applet so they can be unblocked directly.</label>
+      <default>false</default>
+    </entry>
   </group>
 
 </kcfg>
-

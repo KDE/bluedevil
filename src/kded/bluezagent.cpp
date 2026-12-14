@@ -54,6 +54,13 @@ void BluezAgent::authorizeService(BluezQt::DevicePtr device, const QString &uuid
     // TODO: Show user the Service UUID
     qCDebug(BLUEDEVIL_KDED_LOG) << "AGENT-AuthorizeService" << device->name() << "Service:" << uuid;
 
+    // "Connect automatically" is off for paired devices that are not trusted
+    if (device->isPaired() && !device->isTrusted()) {
+        qCDebug(BLUEDEVIL_KDED_LOG) << "Auto-connect disabled for" << device->name() << "- silently rejecting" << uuid;
+        request.reject();
+        return;
+    }
+
     RequestAuthorization *helper = new RequestAuthorization(device, this);
     connect(helper, &RequestAuthorization::done, this, [device, request](RequestAuthorization::Result result) {
         processAuthorizationRequest(device, request, result);

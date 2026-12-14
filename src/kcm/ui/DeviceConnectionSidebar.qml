@@ -117,7 +117,7 @@ Bigscreen.SidebarOverlay {
         Bigscreen.SwitchDelegate {
             id: trustedToggle
             visible: device && device.paired
-            text: i18n("Trusted")
+            text: i18nc("@option:check", "Connect automatically")
             description: i18n("Auto-accept incoming connections")
             checked: device && device.trusted
 

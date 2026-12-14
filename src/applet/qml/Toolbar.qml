@@ -25,6 +25,7 @@ PlasmaExtras.PlasmoidHeading {
     required property PlasmaCore.Action addDeviceAction
     required property PlasmaCore.Action toggleBluetoothAction
     required property PlasmaCore.Action toggleBadgeAction
+    required property PlasmaCore.Action toggleBlockedAction
     required property PlasmaCore.Action configureAction
 
     readonly property alias onSwitch: onSwitch
@@ -85,6 +86,9 @@ PlasmaExtras.PlasmoidHeading {
 
                 PlasmaExtras.MenuItem {
                     action: toggleBadgeAction
+                }
+                PlasmaExtras.MenuItem {
+                    action: toggleBlockedAction
                 }
             }
 

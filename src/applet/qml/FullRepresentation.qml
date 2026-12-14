@@ -28,6 +28,7 @@ PlasmaExtras.Representation {
     required property PlasmaCore.Action addDeviceAction
     required property PlasmaCore.Action toggleBluetoothAction
     required property PlasmaCore.Action toggleBadgeAction
+    required property PlasmaCore.Action toggleBlockedAction
     required property PlasmaCore.Action configureAction
 
     readonly property bool emptyList: BluezQt.Manager.devices.length === 0
@@ -48,7 +49,7 @@ PlasmaExtras.Representation {
 
     PlasmaBt.DevicesProxyModel {
         id: devicesModel
-        hideBlockedDevices: true
+        hideBlockedDevices: !Plasmoid.configuration.showBlockedDevicesInTray
         sourceModel: PlasmaBt.SharedDevicesStateProxyModel
     }
 
@@ -90,6 +91,7 @@ PlasmaExtras.Representation {
         addDeviceAction: root.addDeviceAction
         toggleBluetoothAction: root.toggleBluetoothAction
         toggleBadgeAction: root.toggleBadgeAction
+        toggleBlockedAction: root.toggleBlockedAction
         configureAction: root.configureAction
 
         visible: BluezQt.Manager.adapters.length > 0

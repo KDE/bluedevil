@@ -24,6 +24,7 @@ PlasmoidItem {
     readonly property alias addDeviceAction: addDeviceAction
     readonly property alias toggleBluetoothAction: toggleBluetoothAction
     readonly property alias toggleBadgeAction: toggleBadgeAction
+    readonly property alias toggleBlockedAction: toggleBlockedAction
     readonly property alias configureAction: configureAction
 
     switchWidth: Kirigami.Units.gridUnit * 15
@@ -34,6 +35,7 @@ PlasmoidItem {
         addDeviceAction: root.addDeviceAction
         toggleBluetoothAction: root.toggleBluetoothAction
         toggleBadgeAction: root.toggleBadgeAction
+        toggleBlockedAction: root.toggleBlockedAction
         configureAction: root.configureAction
     }
 
@@ -134,6 +136,15 @@ PlasmoidItem {
             onTriggered: checked => {
                 Plasmoid.configuration.showNumberOfConnectedDevices = checked;
             }
+        },
+        PlasmaCore.Action {
+            id: toggleBlockedAction
+            text: i18nc("@item:inmenu", "Show blocked devices")
+            icon.name: "view-visible-symbolic"
+            alwaysShowAsMenu: true
+            checkable: true
+            checked: Plasmoid.configuration.showBlockedDevicesInTray
+            onTriggered: checked => Plasmoid.configuration.showBlockedDevicesInTray = checked
         }
     ]
 
