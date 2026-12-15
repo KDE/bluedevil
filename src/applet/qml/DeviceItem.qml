@@ -327,7 +327,7 @@ PlasmaExtras.ExpandableListItem {
             labels.push(i18n("Mouse"));
             break;
         case BluezQt.Device.Joypad:
-            labels.push(i18n("Joypad"));
+            labels.push(i18n("Game controller"));
             break;
         case BluezQt.Device.Tablet:
             labels.push(i18n("Drawing tablet"));
