@@ -3,13 +3,13 @@
 # This file is distributed under the same license as the bluedevil package.
 # Automatically generated, 2015.
 #
-# SPDX-FileCopyrightText: 2015, 2017, 2020, 2021, 2022, 2024, 2025, 2026 Eloy Cuadra <ecuadra@eloihr.net>
+# SPDX-FileCopyrightText: 2015, 2017, 2020-2022, 2024-2026 Eloy Cuadra <ecuadra@eloihr.net>
 msgid ""
 msgstr ""
 "Project-Id-Version: plasma_applet_org.kde.plasma.bluetooth\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-14 00:28+0000\n"
-"PO-Revision-Date: 2026-01-16 11:09+0100\n"
+"PO-Revision-Date: 2026-12-15 00:48+0100\n"
 "Last-Translator: Eloy Cuadra <ecuadra@eloihr.net>\n"
 "Language-Team: Spanish <kde-l10n-es@kde.org>\n"
 "Language: es\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Lokalize 25.12.1\n"
+"X-Generator: Lokalize 26.08.3\n"
 
 #: devicesproxymodel.cpp:64
 #, kde-format
@@ -65,18 +65,16 @@ msgstr "El dispositivo no está preparado"
 #, kde-format
 msgctxt "@action:button Unblock a Bluetooth device"
 msgid "Unblock"
-msgstr ""
+msgstr "Desbloquear"
 
 #: qml/DeviceItem.qml:55
-#, fuzzy, kde-format
-#| msgid "Disconnect"
+#, kde-format
 msgctxt "@action:button"
 msgid "Disconnect"
 msgstr "Desconectar"
 
 #: qml/DeviceItem.qml:57
-#, fuzzy, kde-format
-#| msgid "Connect"
+#, kde-format
 msgctxt "@action:button"
 msgid "Connect"
 msgstr "Conectar"
@@ -98,12 +96,10 @@ msgid "Forget"
 msgstr "Olvidar"
 
 #: qml/DeviceItem.qml:104
-#, fuzzy, kde-format
-#| msgctxt "@title:column Blocked Bluetooth devices"
-#| msgid "Blocked"
+#, kde-format
 msgctxt "@action:button Block a Bluetooth device"
 msgid "Block"
-msgstr "Bloqueado"
+msgstr "Bloquear"
 
 #: qml/DeviceItem.qml:152
 #, kde-format
@@ -142,16 +138,13 @@ msgid "Paired"
 msgstr "Vinculado"
 
 #: qml/DeviceItem.qml:279
-#, fuzzy, kde-format
-#| msgid "Connection failed"
+#, kde-format
 msgctxt "@label"
 msgid "Connection policy"
-msgstr "La conexión ha fallado"
+msgstr "Política de conexiones"
 
 #: qml/DeviceItem.qml:281
-#, fuzzy, kde-format
-#| msgctxt "@title:column Blocked Bluetooth devices"
-#| msgid "Blocked"
+#, kde-format
 msgctxt "@option:radio"
 msgid "Blocked"
 msgstr "Bloqueado"
@@ -160,13 +153,13 @@ msgstr "Bloqueado"
 #, kde-format
 msgctxt "@option:radio"
 msgid "Can connect automatically"
-msgstr ""
+msgstr "Se puede conectar automáticamente"
 
 #: qml/DeviceItem.qml:285
 #, kde-format
 msgctxt "@option:radio"
 msgid "Must connect manually"
-msgstr ""
+msgstr "Se debe conectar manualmente"
 
 #: qml/DeviceItem.qml:288
 #, kde-format
@@ -345,11 +338,10 @@ msgid "Show badge with number of connected devices"
 msgstr "Mostrar placa con el número de dispositivos conectados"
 
 #: qml/main.qml:142
-#, fuzzy, kde-format
-#| msgid "No connected devices"
+#, kde-format
 msgctxt "@item:inmenu"
 msgid "Show blocked devices"
-msgstr "Ningún dispositivo conectado"
+msgstr "Mostrar dispositivos bloqueados"
 
 #: qml/main.qml:153
 #, kde-format
@@ -362,9 +354,3 @@ msgstr "Configurar &Bluetooth…"
 msgctxt "@action:button opens hamburger menu"
 msgid "More actions"
 msgstr "Más acciones"
-
-#~ msgid "Trusted"
-#~ msgstr "De confianza"
-
-#~ msgid "%1% Battery"
-#~ msgstr "%1 % de batería"

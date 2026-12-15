@@ -62,18 +62,16 @@ msgstr "Qurilma tayyor emas"
 #, kde-format
 msgctxt "@action:button Unblock a Bluetooth device"
 msgid "Unblock"
-msgstr ""
+msgstr "Blokdan çiqariş"
 
 #: qml/DeviceItem.qml:55
-#, fuzzy, kde-format
-#| msgid "Disconnect"
+#, kde-format
 msgctxt "@action:button"
 msgid "Disconnect"
 msgstr "Uziş"
 
 #: qml/DeviceItem.qml:57
-#, fuzzy, kde-format
-#| msgid "Connect"
+#, kde-format
 msgctxt "@action:button"
 msgid "Connect"
 msgstr "Ulaniş"
@@ -95,12 +93,10 @@ msgid "Forget"
 msgstr "Unutiş"
 
 #: qml/DeviceItem.qml:104
-#, fuzzy, kde-format
-#| msgctxt "@title:column Blocked Bluetooth devices"
-#| msgid "Blocked"
+#, kde-format
 msgctxt "@action:button Block a Bluetooth device"
 msgid "Block"
-msgstr "Bloklangan"
+msgstr "Bloklaş"
 
 #: qml/DeviceItem.qml:152
 #, kde-format
@@ -139,16 +135,13 @@ msgid "Paired"
 msgstr "Juftlangan"
 
 #: qml/DeviceItem.qml:279
-#, fuzzy, kde-format
-#| msgid "Connection failed"
+#, kde-format
 msgctxt "@label"
 msgid "Connection policy"
-msgstr "Ulaniş muvaffaqiyatsiz böldi"
+msgstr "Ulaniş siyosati"
 
 #: qml/DeviceItem.qml:281
-#, fuzzy, kde-format
-#| msgctxt "@title:column Blocked Bluetooth devices"
-#| msgid "Blocked"
+#, kde-format
 msgctxt "@option:radio"
 msgid "Blocked"
 msgstr "Bloklangan"
@@ -157,13 +150,13 @@ msgstr "Bloklangan"
 #, kde-format
 msgctxt "@option:radio"
 msgid "Can connect automatically"
-msgstr ""
+msgstr "Avtomatik ulanişi mumkin"
 
 #: qml/DeviceItem.qml:285
 #, kde-format
 msgctxt "@option:radio"
 msgid "Must connect manually"
-msgstr ""
+msgstr "Qölda ulanişi kerak"
 
 #: qml/DeviceItem.qml:288
 #, kde-format
@@ -342,11 +335,10 @@ msgid "Show badge with number of connected devices"
 msgstr "Ulangan qurilmalar soni bilan nişonçani körsatiş"
 
 #: qml/main.qml:142
-#, fuzzy, kde-format
-#| msgid "No connected devices"
+#, kde-format
 msgctxt "@item:inmenu"
 msgid "Show blocked devices"
-msgstr "Ulangan qurilmalar yöq"
+msgstr "Bloklangan qurilmalarni körsatiş"
 
 #: qml/main.qml:153
 #, kde-format

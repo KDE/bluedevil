@@ -1,21 +1,21 @@
 # Copyright (C) YEAR This_file_is_part_of_KDE
 # This file is distributed under the same license as the PACKAGE package.
 #
-# SPDX-FileCopyrightText: 2015, 2017, 2020, 2021, 2022, 2024, 2025, 2026 Freek de Kruijf <freekdekruijf@kde.nl>
+# SPDX-FileCopyrightText: 2015, 2017, 2020-2022, 2024-2026 Freek de Kruijf <freekdekruijf@kde.nl>
 msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-14 00:28+0000\n"
-"PO-Revision-Date: 2026-01-16 10:02+0100\n"
-"Last-Translator: Freek de Kruijf <freekdekruijf@kde.nl>\n"
+"PO-Revision-Date: 2026-12-14 14:25+0100\n"
+"Last-Translator: Freek de Kruijf <f.de.kruijf@gmail.com>\n"
 "Language-Team: \n"
 "Language: nl\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Lokalize 25.12.1\n"
+"X-Generator: Lokalize 26.08.3\n"
 
 #: devicesproxymodel.cpp:64
 #, kde-format
@@ -63,18 +63,16 @@ msgstr "Het apparaat is gereed"
 #, kde-format
 msgctxt "@action:button Unblock a Bluetooth device"
 msgid "Unblock"
-msgstr ""
+msgstr "Deblokkeren"
 
 #: qml/DeviceItem.qml:55
-#, fuzzy, kde-format
-#| msgid "Disconnect"
+#, kde-format
 msgctxt "@action:button"
 msgid "Disconnect"
 msgstr "Verbinding verbreken"
 
 #: qml/DeviceItem.qml:57
-#, fuzzy, kde-format
-#| msgid "Connect"
+#, kde-format
 msgctxt "@action:button"
 msgid "Connect"
 msgstr "Verbinden"
@@ -96,12 +94,10 @@ msgid "Forget"
 msgstr "Vergeten"
 
 #: qml/DeviceItem.qml:104
-#, fuzzy, kde-format
-#| msgctxt "@title:column Blocked Bluetooth devices"
-#| msgid "Blocked"
+#, kde-format
 msgctxt "@action:button Block a Bluetooth device"
 msgid "Block"
-msgstr "Geblokkeerd"
+msgstr "Blokkeren"
 
 #: qml/DeviceItem.qml:152
 #, kde-format
@@ -140,16 +136,13 @@ msgid "Paired"
 msgstr "Gepaard"
 
 #: qml/DeviceItem.qml:279
-#, fuzzy, kde-format
-#| msgid "Connection failed"
+#, kde-format
 msgctxt "@label"
 msgid "Connection policy"
-msgstr "Verbinding is mislukt"
+msgstr "Verbindingsbeleid"
 
 #: qml/DeviceItem.qml:281
-#, fuzzy, kde-format
-#| msgctxt "@title:column Blocked Bluetooth devices"
-#| msgid "Blocked"
+#, kde-format
 msgctxt "@option:radio"
 msgid "Blocked"
 msgstr "Geblokkeerd"
@@ -158,13 +151,13 @@ msgstr "Geblokkeerd"
 #, kde-format
 msgctxt "@option:radio"
 msgid "Can connect automatically"
-msgstr ""
+msgstr "Kan automatisch verbinden"
 
 #: qml/DeviceItem.qml:285
 #, kde-format
 msgctxt "@option:radio"
 msgid "Must connect manually"
-msgstr ""
+msgstr "Moet handmatig verbinden"
 
 #: qml/DeviceItem.qml:288
 #, kde-format
@@ -343,11 +336,10 @@ msgid "Show badge with number of connected devices"
 msgstr "Badge tonen met aantal verbonden apparaten"
 
 #: qml/main.qml:142
-#, fuzzy, kde-format
-#| msgid "No connected devices"
+#, kde-format
 msgctxt "@item:inmenu"
 msgid "Show blocked devices"
-msgstr "Geen verbonden apparaten"
+msgstr "Geblokkeerde apparaten tonen"
 
 #: qml/main.qml:153
 #, kde-format

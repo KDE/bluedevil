@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: kcm_bluetooth\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-14 01:09+0000\n"
-"PO-Revision-Date: 2026-12-09 08:32+0200\n"
+"PO-Revision-Date: 2026-12-14 09:30+0200\n"
 "Last-Translator: Yuri Chornoivan <yurchor@ukr.net>\n"
 "Language-Team: Ukrainian <trans-uk@lists.fedoraproject.org>\n"
 "Language: uk\n"
@@ -96,21 +96,19 @@ msgstr "Назва:"
 #, kde-format
 msgctxt "@option:check"
 msgid "Allow device to connect automatically"
-msgstr ""
+msgstr "Дозволити пристрою встановлювати з'єднання автоматично"
 
 #: ui/Device.qml:210
 #, kde-format
 msgctxt "@option:check"
 msgid "Require manual connection"
-msgstr ""
+msgstr "Потребує з'єднання вручну"
 
 #: ui/Device.qml:223
-#, fuzzy, kde-format
-#| msgctxt "@option:check switch, is device blocked"
-#| msgid "Block all incoming connections"
+#, kde-format
 msgctxt "@option:check"
 msgid "Block all connections"
-msgstr "Блокувати усі вхідні з'єднання"
+msgstr "Блокувати усі з'єднання"
 
 #: ui/Device.qml:242
 #, kde-format
@@ -180,7 +178,7 @@ msgstr "Ви справді хочете, щоб система забула п�
 #, kde-format
 msgctxt "@option:check"
 msgid "Connect automatically"
-msgstr ""
+msgstr "З’єднуватися автоматично"
 
 #: ui/DeviceConnectionSidebar.qml:121
 #, kde-format
@@ -399,7 +397,7 @@ msgstr ""
 #, kde-format
 msgctxt "@action:button"
 msgid "Unblock"
-msgstr ""
+msgstr "Розблокувати"
 
 #: ui/main.qml:208
 #, kde-format

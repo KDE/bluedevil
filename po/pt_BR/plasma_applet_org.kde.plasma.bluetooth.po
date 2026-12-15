@@ -12,7 +12,7 @@ msgstr ""
 "Project-Id-Version: bluedevil\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-14 00:28+0000\n"
-"PO-Revision-Date: 2026-09-11 06:56-0300\n"
+"PO-Revision-Date: 2026-12-14 14:26-0300\n"
 "Last-Translator: Marcus Gama <marcus.gama@kde.org>\n"
 "Language-Team: Brazilian Portuguese <kde-i18n-pt_BR@kde.org>\n"
 "Language: pt_BR\n"
@@ -20,7 +20,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Lokalize 26.08.0\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #: devicesproxymodel.cpp:64
 #, kde-format
@@ -68,18 +68,16 @@ msgstr "O dispositivo não está pronto"
 #, kde-format
 msgctxt "@action:button Unblock a Bluetooth device"
 msgid "Unblock"
-msgstr ""
+msgstr "Desbloquear"
 
 #: qml/DeviceItem.qml:55
-#, fuzzy, kde-format
-#| msgid "Disconnect"
+#, kde-format
 msgctxt "@action:button"
 msgid "Disconnect"
 msgstr "Desconectar"
 
 #: qml/DeviceItem.qml:57
-#, fuzzy, kde-format
-#| msgid "Connect"
+#, kde-format
 msgctxt "@action:button"
 msgid "Connect"
 msgstr "Conectar"
@@ -101,12 +99,10 @@ msgid "Forget"
 msgstr "Esquecer"
 
 #: qml/DeviceItem.qml:104
-#, fuzzy, kde-format
-#| msgctxt "@title:column Blocked Bluetooth devices"
-#| msgid "Blocked"
+#, kde-format
 msgctxt "@action:button Block a Bluetooth device"
 msgid "Block"
-msgstr "Bloqueado"
+msgstr "Bloquear"
 
 #: qml/DeviceItem.qml:152
 #, kde-format
@@ -145,16 +141,13 @@ msgid "Paired"
 msgstr "Emparelhado"
 
 #: qml/DeviceItem.qml:279
-#, fuzzy, kde-format
-#| msgid "Connection failed"
+#, kde-format
 msgctxt "@label"
 msgid "Connection policy"
-msgstr "Falha na conexão "
+msgstr "Política de conexão"
 
 #: qml/DeviceItem.qml:281
-#, fuzzy, kde-format
-#| msgctxt "@title:column Blocked Bluetooth devices"
-#| msgid "Blocked"
+#, kde-format
 msgctxt "@option:radio"
 msgid "Blocked"
 msgstr "Bloqueado"
@@ -163,13 +156,13 @@ msgstr "Bloqueado"
 #, kde-format
 msgctxt "@option:radio"
 msgid "Can connect automatically"
-msgstr ""
+msgstr "Pode conectar automaticamente"
 
 #: qml/DeviceItem.qml:285
 #, kde-format
 msgctxt "@option:radio"
 msgid "Must connect manually"
-msgstr ""
+msgstr "Deve conectar manualmente"
 
 #: qml/DeviceItem.qml:288
 #, kde-format
@@ -348,11 +341,10 @@ msgid "Show badge with number of connected devices"
 msgstr "Mostrar emblema com o número de dispositivos conectados"
 
 #: qml/main.qml:142
-#, fuzzy, kde-format
-#| msgid "No connected devices"
+#, kde-format
 msgctxt "@item:inmenu"
 msgid "Show blocked devices"
-msgstr "Nenhum dispositivo conectado"
+msgstr "Mostrar dispositivos bloqueados"
 
 #: qml/main.qml:153
 #, kde-format

@@ -10,7 +10,7 @@ msgstr ""
 "Project-Id-Version: bluedevil\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-14 01:09+0000\n"
-"PO-Revision-Date: 2026-12-09 11:03+0100\n"
+"PO-Revision-Date: 2026-12-14 11:47+0100\n"
 "Last-Translator: Josep M. Ferrer <txemaq@gmail.com>\n"
 "Language-Team: Catalan <kde-i18n-ca@kde.org>\n"
 "Language: ca\n"
@@ -95,21 +95,19 @@ msgstr "Nom:"
 #, kde-format
 msgctxt "@option:check"
 msgid "Allow device to connect automatically"
-msgstr ""
+msgstr "Permet que el dispositiu es connecti automàticament"
 
 #: ui/Device.qml:210
 #, kde-format
 msgctxt "@option:check"
 msgid "Require manual connection"
-msgstr ""
+msgstr "Requereix una connexió manual"
 
 #: ui/Device.qml:223
-#, fuzzy, kde-format
-#| msgctxt "@option:check switch, is device blocked"
-#| msgid "Block all incoming connections"
+#, kde-format
 msgctxt "@option:check"
 msgid "Block all connections"
-msgstr "Bloqueja totes les connexions entrants"
+msgstr "Bloqueja totes les connexions"
 
 #: ui/Device.qml:242
 #, kde-format
@@ -179,7 +177,7 @@ msgstr "Segur que voleu oblidar el dispositiu %1?"
 #, kde-format
 msgctxt "@option:check"
 msgid "Connect automatically"
-msgstr ""
+msgstr "Connecta automàticament"
 
 #: ui/DeviceConnectionSidebar.qml:121
 #, kde-format
@@ -398,7 +396,7 @@ msgstr ""
 #, kde-format
 msgctxt "@action:button"
 msgid "Unblock"
-msgstr ""
+msgstr "Desbloqueja"
 
 #: ui/main.qml:208
 #, kde-format

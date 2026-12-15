@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-14 00:28+0000\n"
-"PO-Revision-Date: 2026-01-16 06:27+0100\n"
+"PO-Revision-Date: 2026-12-14 07:19+0100\n"
 "Last-Translator: Matjaž Jeran <matjaz.jeran@amis.net>\n"
 "Language-Team: Slovenian <lugos-slo@lugos.si>\n"
 "Language: sl\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=4; plural=(n%100==1 ? 1 : n%100==2 ? 2 : n%100==3 || n"
 "%100==4 ? 3 : 0);\n"
-"X-Generator: Poedit 3.8\n"
+"X-Generator: Poedit 3.10\n"
 
 #: devicesproxymodel.cpp:64
 #, kde-format
@@ -65,21 +65,19 @@ msgstr "Naprava ni pripravljena"
 #, kde-format
 msgctxt "@action:button Unblock a Bluetooth device"
 msgid "Unblock"
-msgstr ""
+msgstr "Deblokiraj"
 
 #: qml/DeviceItem.qml:55
-#, fuzzy, kde-format
-#| msgid "Disconnect"
+#, kde-format
 msgctxt "@action:button"
 msgid "Disconnect"
-msgstr "Prekini"
+msgstr "Odklopi"
 
 #: qml/DeviceItem.qml:57
-#, fuzzy, kde-format
-#| msgid "Connect"
+#, kde-format
 msgctxt "@action:button"
 msgid "Connect"
-msgstr "Poveži se"
+msgstr "Poveži"
 
 #: qml/DeviceItem.qml:75
 #, kde-format
@@ -98,12 +96,10 @@ msgid "Forget"
 msgstr "Pozabi"
 
 #: qml/DeviceItem.qml:104
-#, fuzzy, kde-format
-#| msgctxt "@title:column Blocked Bluetooth devices"
-#| msgid "Blocked"
+#, kde-format
 msgctxt "@action:button Block a Bluetooth device"
 msgid "Block"
-msgstr "Blokirano"
+msgstr "Blokiraj"
 
 #: qml/DeviceItem.qml:152
 #, kde-format
@@ -142,16 +138,13 @@ msgid "Paired"
 msgstr "Seznanjena"
 
 #: qml/DeviceItem.qml:279
-#, fuzzy, kde-format
-#| msgid "Connection failed"
+#, kde-format
 msgctxt "@label"
 msgid "Connection policy"
-msgstr "Povezava ni uspela"
+msgstr "Politika povezovanja"
 
 #: qml/DeviceItem.qml:281
-#, fuzzy, kde-format
-#| msgctxt "@title:column Blocked Bluetooth devices"
-#| msgid "Blocked"
+#, kde-format
 msgctxt "@option:radio"
 msgid "Blocked"
 msgstr "Blokirano"
@@ -160,13 +153,13 @@ msgstr "Blokirano"
 #, kde-format
 msgctxt "@option:radio"
 msgid "Can connect automatically"
-msgstr ""
+msgstr "Lahko se samodejno poveže"
 
 #: qml/DeviceItem.qml:285
 #, kde-format
 msgctxt "@option:radio"
 msgid "Must connect manually"
-msgstr ""
+msgstr "Se mora povezati ročno"
 
 #: qml/DeviceItem.qml:288
 #, kde-format
@@ -347,11 +340,10 @@ msgid "Show badge with number of connected devices"
 msgstr "Prikaži značko s številom povezanih naprav"
 
 #: qml/main.qml:142
-#, fuzzy, kde-format
-#| msgid "No connected devices"
+#, kde-format
 msgctxt "@item:inmenu"
 msgid "Show blocked devices"
-msgstr "Ni povezanih naprav"
+msgstr "Prikaži blokirane naprave"
 
 #: qml/main.qml:153
 #, kde-format

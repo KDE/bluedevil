@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: bluedevil\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-14 00:28+0000\n"
-"PO-Revision-Date: 2026-01-17 03:37+0100\n"
+"PO-Revision-Date: 2026-12-14 07:06+0100\n"
 "Last-Translator: Temuri Doghonadze <temuri.doghonadze@gmail.com>\n"
 "Language-Team: Georgian <kde-i18n-doc@kde.org>\n"
 "Language: ka\n"
@@ -16,7 +16,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Poedit 3.8\n"
+"X-Generator: Poedit 3.10\n"
 
 #: devicesproxymodel.cpp:64
 #, kde-format
@@ -64,18 +64,16 @@ msgstr "მოწყობილობა მზად არაა"
 #, kde-format
 msgctxt "@action:button Unblock a Bluetooth device"
 msgid "Unblock"
-msgstr ""
+msgstr "განბლოკვა"
 
 #: qml/DeviceItem.qml:55
-#, fuzzy, kde-format
-#| msgid "Disconnect"
+#, kde-format
 msgctxt "@action:button"
 msgid "Disconnect"
 msgstr "გათიშვა"
 
 #: qml/DeviceItem.qml:57
-#, fuzzy, kde-format
-#| msgid "Connect"
+#, kde-format
 msgctxt "@action:button"
 msgid "Connect"
 msgstr "დაკავშირება"
@@ -97,12 +95,10 @@ msgid "Forget"
 msgstr "დავიწყება"
 
 #: qml/DeviceItem.qml:104
-#, fuzzy, kde-format
-#| msgctxt "@title:column Blocked Bluetooth devices"
-#| msgid "Blocked"
+#, kde-format
 msgctxt "@action:button Block a Bluetooth device"
 msgid "Block"
-msgstr "დაბლოკილია"
+msgstr "დაბლოკვა"
 
 #: qml/DeviceItem.qml:152
 #, kde-format
@@ -141,16 +137,13 @@ msgid "Paired"
 msgstr "შეწყვილებულია"
 
 #: qml/DeviceItem.qml:279
-#, fuzzy, kde-format
-#| msgid "Connection failed"
+#, kde-format
 msgctxt "@label"
 msgid "Connection policy"
-msgstr "მიერთება ჩავარდა"
+msgstr "დაკავშირების პოლიტიკა"
 
 #: qml/DeviceItem.qml:281
-#, fuzzy, kde-format
-#| msgctxt "@title:column Blocked Bluetooth devices"
-#| msgid "Blocked"
+#, kde-format
 msgctxt "@option:radio"
 msgid "Blocked"
 msgstr "დაბლოკილია"
@@ -159,13 +152,13 @@ msgstr "დაბლოკილია"
 #, kde-format
 msgctxt "@option:radio"
 msgid "Can connect automatically"
-msgstr ""
+msgstr "შეუძლია ავტომატური დაკავშირება"
 
 #: qml/DeviceItem.qml:285
 #, kde-format
 msgctxt "@option:radio"
 msgid "Must connect manually"
-msgstr ""
+msgstr "უნდა ხელით უნდა დაუკავშირდეს"
 
 #: qml/DeviceItem.qml:288
 #, kde-format
@@ -344,11 +337,10 @@ msgid "Show badge with number of connected devices"
 msgstr "სამკერდე ნიშნის ჩვენება მიერთებული მოწყობილობების რაოდენობით"
 
 #: qml/main.qml:142
-#, fuzzy, kde-format
-#| msgid "No connected devices"
+#, kde-format
 msgctxt "@item:inmenu"
 msgid "Show blocked devices"
-msgstr "დაკავშირებული მოწყობილობების გარეშე"
+msgstr "დაბლოკილი მოწყობილობების ჩვენება"
 
 #: qml/main.qml:153
 #, kde-format

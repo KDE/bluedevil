@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: bluedevil\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-14 01:09+0000\n"
-"PO-Revision-Date: 2026-12-09 07:43+0100\n"
+"PO-Revision-Date: 2026-12-14 07:16+0100\n"
 "Last-Translator: Matjaž Jeran <matjaz.jeran@amis.net>\n"
 "Language-Team: Slovenian <lugos-slo@lugos.si>\n"
 "Language: sl\n"
@@ -92,21 +92,19 @@ msgstr "Ime:"
 #, kde-format
 msgctxt "@option:check"
 msgid "Allow device to connect automatically"
-msgstr ""
+msgstr "Dovoli napravi samodejno povezovanje"
 
 #: ui/Device.qml:210
 #, kde-format
 msgctxt "@option:check"
 msgid "Require manual connection"
-msgstr ""
+msgstr "Zahteva ročno povezavo"
 
 #: ui/Device.qml:223
-#, fuzzy, kde-format
-#| msgctxt "@option:check switch, is device blocked"
-#| msgid "Block all incoming connections"
+#, kde-format
 msgctxt "@option:check"
 msgid "Block all connections"
-msgstr "Blokiraj vse dohodne povezave"
+msgstr "Blokiraj vse povezave"
 
 #: ui/Device.qml:242
 #, kde-format
@@ -176,7 +174,7 @@ msgstr "Ali ste prepričani, da želite pozabiti napravo '%1'?"
 #, kde-format
 msgctxt "@option:check"
 msgid "Connect automatically"
-msgstr ""
+msgstr "Samodejno vzpostavi povezavo"
 
 #: ui/DeviceConnectionSidebar.qml:121
 #, kde-format
@@ -393,7 +391,7 @@ msgstr "Kliknite <interface>Upari napravo…</interface>, da jih uparite nekaj"
 #, kde-format
 msgctxt "@action:button"
 msgid "Unblock"
-msgstr ""
+msgstr "Deblokiraj"
 
 #: ui/main.qml:208
 #, kde-format

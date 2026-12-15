@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: kcm_bluetooth\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-14 01:09+0000\n"
-"PO-Revision-Date: 2026-12-10 01:07+0100\n"
+"PO-Revision-Date: 2026-12-15 00:46+0100\n"
 "Last-Translator: Eloy Cuadra <ecuadra@eloihr.net>\n"
 "Language-Team: Spanish <kde-l10n-es@kde.org>\n"
 "Language: es\n"
@@ -93,21 +93,19 @@ msgstr "Nombre:"
 #, kde-format
 msgctxt "@option:check"
 msgid "Allow device to connect automatically"
-msgstr ""
+msgstr "Permitir que el dispositivo se conecte automáticamente"
 
 #: ui/Device.qml:210
 #, kde-format
 msgctxt "@option:check"
 msgid "Require manual connection"
-msgstr ""
+msgstr "Solicitar conexión manual"
 
 #: ui/Device.qml:223
-#, fuzzy, kde-format
-#| msgctxt "@option:check switch, is device blocked"
-#| msgid "Block all incoming connections"
+#, kde-format
 msgctxt "@option:check"
 msgid "Block all connections"
-msgstr "Bloquear todas las conexiones entrantes"
+msgstr "Bloquear todas las conexiones"
 
 #: ui/Device.qml:242
 #, kde-format
@@ -177,7 +175,7 @@ msgstr "¿Seguro que quiere olvidar el dispositivo %1?"
 #, kde-format
 msgctxt "@option:check"
 msgid "Connect automatically"
-msgstr ""
+msgstr "Conectar automáticamente"
 
 #: ui/DeviceConnectionSidebar.qml:121
 #, kde-format
@@ -394,7 +392,7 @@ msgstr "Pulse <interface>Vincular dispositivo…</interface> para vincular uno"
 #, kde-format
 msgctxt "@action:button"
 msgid "Unblock"
-msgstr ""
+msgstr "Desbloquear"
 
 #: ui/main.qml:208
 #, kde-format
@@ -572,10 +570,3 @@ msgstr "Otros"
 msgctxt "List separator"
 msgid ", "
 msgstr ", "
-
-#~ msgctxt "@option:check switch, is device trusted"
-#~ msgid "Trust this device"
-#~ msgstr "Confiar en este dispositivo"
-
-#~ msgid "Trusted"
-#~ msgstr "De confianza"
