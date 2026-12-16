@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-14 00:28+0000\n"
+"POT-Creation-Date: 2026-12-15 20:09+0000\n"
 "PO-Revision-Date: 2026-02-26 10:07+0200\n"
 "Last-Translator: Tommi Nieminen <translator@legisign.org>\n"
 "Language-Team: Finnish <kde-i18n-doc@kde.org>\n"
@@ -209,8 +209,8 @@ msgstr "Hiiri"
 
 #: qml/DeviceItem.qml:330
 #, kde-format
-msgid "Joypad"
-msgstr "Peliohjain"
+msgid "Game controller"
+msgstr ""
 
 #: qml/DeviceItem.qml:333
 #, kde-format
@@ -361,6 +361,9 @@ msgstr "&Bluetooth-asetukset…"
 msgctxt "@action:button opens hamburger menu"
 msgid "More actions"
 msgstr "Lisää toimintoja"
+
+#~ msgid "Joypad"
+#~ msgstr "Peliohjain"
 
 #~ msgid "Trusted"
 #~ msgstr "Luotettu"

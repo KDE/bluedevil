@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: bluedevil\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-14 00:28+0000\n"
+"POT-Creation-Date: 2026-12-15 20:09+0000\n"
 "PO-Revision-Date: 2026-01-25 12:59+0100\n"
 "Last-Translator: Iñigo Salvador Azurmendi <xalba@ni.eus>\n"
 "Language-Team: Basque <kde-i18n-eu@kde.org>\n"
@@ -211,8 +211,8 @@ msgstr "Sagua"
 
 #: qml/DeviceItem.qml:330
 #, kde-format
-msgid "Joypad"
-msgstr "Jolas-agintea"
+msgid "Game controller"
+msgstr ""
 
 #: qml/DeviceItem.qml:333
 #, kde-format
@@ -363,6 +363,9 @@ msgstr "Konfiguratu &Bluetooth…"
 msgctxt "@action:button opens hamburger menu"
 msgid "More actions"
 msgstr "Ekintza gehiago"
+
+#~ msgid "Joypad"
+#~ msgstr "Jolas-agintea"
 
 #~ msgid "Trusted"
 #~ msgstr "Fidagarria"

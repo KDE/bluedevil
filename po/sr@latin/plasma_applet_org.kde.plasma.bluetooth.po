@@ -5,7 +5,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma_applet_org.kde.plasma.bluetooth\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-14 00:28+0000\n"
+"POT-Creation-Date: 2026-12-15 20:09+0000\n"
 "PO-Revision-Date: 2026-09-30 23:00+0200\n"
 "Last-Translator: Nemanja Hiršl <nemhirsl@gmail.com>\n"
 "Language-Team: Serbian <kde-i18n-sr@kde.org>\n"
@@ -211,8 +211,8 @@ msgstr "Miš"
 
 #: qml/DeviceItem.qml:330
 #, kde-format
-msgid "Joypad"
-msgstr "Džojped"
+msgid "Game controller"
+msgstr ""
 
 #: qml/DeviceItem.qml:333
 #, kde-format
@@ -365,6 +365,9 @@ msgstr "Podesi &Bluetooth…"
 msgctxt "@action:button opens hamburger menu"
 msgid "More actions"
 msgstr "Više radnji"
+
+#~ msgid "Joypad"
+#~ msgstr "Džojped"
 
 #~ msgid "Trusted"
 #~ msgstr "Pouzdan"

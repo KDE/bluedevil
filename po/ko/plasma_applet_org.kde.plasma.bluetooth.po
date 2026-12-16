@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-14 00:28+0000\n"
+"POT-Creation-Date: 2026-12-15 20:09+0000\n"
 "PO-Revision-Date: 2026-04-26 22:58+0200\n"
 "Last-Translator: Shinjo Park <kde@peremen.name>\n"
 "Language-Team: Korean <kde-kr@kde.org>\n"
@@ -208,8 +208,8 @@ msgstr "마우스"
 
 #: qml/DeviceItem.qml:330
 #, kde-format
-msgid "Joypad"
-msgstr "조이스틱"
+msgid "Game controller"
+msgstr ""
 
 #: qml/DeviceItem.qml:333
 #, kde-format
@@ -359,6 +359,9 @@ msgstr "블루투스 설정(&B)…"
 msgctxt "@action:button opens hamburger menu"
 msgid "More actions"
 msgstr "더 많은 동작"
+
+#~ msgid "Joypad"
+#~ msgstr "조이스틱"
 
 #~ msgid "Trusted"
 #~ msgstr "신뢰함"

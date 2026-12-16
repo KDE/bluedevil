@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-14 00:28+0000\n"
+"POT-Creation-Date: 2026-12-15 20:09+0000\n"
 "PO-Revision-Date: 2025-06-19 09:49+0200\n"
 "Last-Translator: Adrián Chaves (Gallaecio) <adrian@chaves.gal>\n"
 "Language-Team: Proxecto Trasno (proxecto@trasno.gal)\n"
@@ -207,8 +207,8 @@ msgstr "Rato"
 
 #: qml/DeviceItem.qml:330
 #, kde-format
-msgid "Joypad"
-msgstr "Mando"
+msgid "Game controller"
+msgstr ""
 
 #: qml/DeviceItem.qml:333
 #, kde-format
@@ -362,6 +362,9 @@ msgstr "Configurar o &Bluetooth…"
 msgctxt "@action:button opens hamburger menu"
 msgid "More actions"
 msgstr "Máis accións"
+
+#~ msgid "Joypad"
+#~ msgstr "Mando"
 
 #~ msgid "Trusted"
 #~ msgstr "Validado"

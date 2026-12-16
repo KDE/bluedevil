@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-14 00:28+0000\n"
+"POT-Creation-Date: 2026-12-15 20:09+0000\n"
 "PO-Revision-Date: 2026-01-18 18:59+0400\n"
 "Last-Translator: Zayed Al-Saidi <zayed.alsaidi@gmail.com>\n"
 "Language-Team: ar\n"
@@ -210,8 +210,8 @@ msgstr "فأرة"
 
 #: qml/DeviceItem.qml:330
 #, kde-format
-msgid "Joypad"
-msgstr "عصا الألعاب"
+msgid "Game controller"
+msgstr ""
 
 #: qml/DeviceItem.qml:333
 #, kde-format
@@ -366,6 +366,9 @@ msgstr "اضبط بلوتو&ث…"
 msgctxt "@action:button opens hamburger menu"
 msgid "More actions"
 msgstr "إجراءات أكثر"
+
+#~ msgid "Joypad"
+#~ msgstr "عصا الألعاب"
 
 #~ msgid "Trusted"
 #~ msgstr "موثوق"

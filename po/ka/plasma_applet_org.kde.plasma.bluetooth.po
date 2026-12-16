@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: bluedevil\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-14 00:28+0000\n"
+"POT-Creation-Date: 2026-12-15 20:09+0000\n"
 "PO-Revision-Date: 2026-12-14 07:06+0100\n"
 "Last-Translator: Temuri Doghonadze <temuri.doghonadze@gmail.com>\n"
 "Language-Team: Georgian <kde-i18n-doc@kde.org>\n"
@@ -202,8 +202,8 @@ msgstr "თაგუნა"
 
 #: qml/DeviceItem.qml:330
 #, kde-format
-msgid "Joypad"
-msgstr "ჯოისტიკი"
+msgid "Game controller"
+msgstr ""
 
 #: qml/DeviceItem.qml:333
 #, kde-format
@@ -353,6 +353,9 @@ msgstr "&ბლუთუზის მორგება…"
 msgctxt "@action:button opens hamburger menu"
 msgid "More actions"
 msgstr "მეტი ქმედება"
+
+#~ msgid "Joypad"
+#~ msgstr "ჯოისტიკი"
 
 #~ msgid "Trusted"
 #~ msgstr "სანდო"

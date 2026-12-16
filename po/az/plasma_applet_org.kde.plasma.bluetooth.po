@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: bluedevil\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-14 00:28+0000\n"
+"POT-Creation-Date: 2026-12-15 20:09+0000\n"
 "PO-Revision-Date: 2024-06-04 19:07+0400\n"
 "Last-Translator: Xəyyam Qocayev <xxmn77@gmail.com>\n"
 "Language-Team: Azerbaijani <kde-i18n-doc@kde.org>\n"
@@ -207,7 +207,7 @@ msgstr ""
 
 #: qml/DeviceItem.qml:330
 #, kde-format
-msgid "Joypad"
+msgid "Game controller"
 msgstr ""
 
 #: qml/DeviceItem.qml:333

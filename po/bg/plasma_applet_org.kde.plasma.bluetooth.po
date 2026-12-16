@@ -1,13 +1,13 @@
 # Copyright (C) 2024 This file is copyright:
 # This file is distributed under the same license as the bluedevil package.
 #
-# SPDX-FileCopyrightText: 2022, 2024, 2025, 2026 Mincho Kondarev <mkondarev@yahoo.de>
+# SPDX-FileCopyrightText: 2022, 2024-2026 Mincho Kondarev <mkondarev@yahoo.de>
 msgid ""
 msgstr ""
 "Project-Id-Version: bluedevil\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-14 00:28+0000\n"
-"PO-Revision-Date: 2026-01-19 20:05+0100\n"
+"POT-Creation-Date: 2026-12-15 20:09+0000\n"
+"PO-Revision-Date: 2026-12-15 17:02+0100\n"
 "Last-Translator: Mincho Kondarev <mkondarev@yahoo.de>\n"
 "Language-Team: Bulgarian <kde-i18n-doc@kde.org>\n"
 "Language: bg\n"
@@ -15,7 +15,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Lokalize 26.03.70\n"
+"X-Generator: Lokalize 26.08.3\n"
 
 #: devicesproxymodel.cpp:64
 #, kde-format
@@ -63,18 +63,16 @@ msgstr "Устройството не е готово"
 #, kde-format
 msgctxt "@action:button Unblock a Bluetooth device"
 msgid "Unblock"
-msgstr ""
+msgstr "Отблокиране"
 
 #: qml/DeviceItem.qml:55
-#, fuzzy, kde-format
-#| msgid "Disconnect"
+#, kde-format
 msgctxt "@action:button"
 msgid "Disconnect"
 msgstr "Прекъсване на връзката"
 
 #: qml/DeviceItem.qml:57
-#, fuzzy, kde-format
-#| msgid "Connect"
+#, kde-format
 msgctxt "@action:button"
 msgid "Connect"
 msgstr "Свързване"
@@ -96,12 +94,10 @@ msgid "Forget"
 msgstr "Забравяне"
 
 #: qml/DeviceItem.qml:104
-#, fuzzy, kde-format
-#| msgctxt "@title:column Blocked Bluetooth devices"
-#| msgid "Blocked"
+#, kde-format
 msgctxt "@action:button Block a Bluetooth device"
 msgid "Block"
-msgstr "Блокирани"
+msgstr "Блокиране"
 
 #: qml/DeviceItem.qml:152
 #, kde-format
@@ -140,31 +136,28 @@ msgid "Paired"
 msgstr "Сдвоено"
 
 #: qml/DeviceItem.qml:279
-#, fuzzy, kde-format
-#| msgid "Connection failed"
+#, kde-format
 msgctxt "@label"
 msgid "Connection policy"
-msgstr "Връзката е неуспешна"
+msgstr "Политика за свързване"
 
 #: qml/DeviceItem.qml:281
-#, fuzzy, kde-format
-#| msgctxt "@title:column Blocked Bluetooth devices"
-#| msgid "Blocked"
+#, kde-format
 msgctxt "@option:radio"
 msgid "Blocked"
-msgstr "Блокирани"
+msgstr "Блокиран"
 
 #: qml/DeviceItem.qml:283
 #, kde-format
 msgctxt "@option:radio"
 msgid "Can connect automatically"
-msgstr ""
+msgstr "Може да се свързва автоматично"
 
 #: qml/DeviceItem.qml:285
 #, kde-format
 msgctxt "@option:radio"
 msgid "Must connect manually"
-msgstr ""
+msgstr "Необходимо е ръчно свързване"
 
 #: qml/DeviceItem.qml:288
 #, kde-format
@@ -208,8 +201,8 @@ msgstr "Мишка"
 
 #: qml/DeviceItem.qml:330
 #, kde-format
-msgid "Joypad"
-msgstr "Контролер за игри"
+msgid "Game controller"
+msgstr ""
 
 #: qml/DeviceItem.qml:333
 #, kde-format
@@ -345,11 +338,10 @@ msgid "Show badge with number of connected devices"
 msgstr "Малка икона с броя на свързаните устройства"
 
 #: qml/main.qml:142
-#, fuzzy, kde-format
-#| msgid "No connected devices"
+#, kde-format
 msgctxt "@item:inmenu"
 msgid "Show blocked devices"
-msgstr "Няма свързани устройства"
+msgstr "Показване на блокирани устройства"
 
 #: qml/main.qml:153
 #, kde-format
@@ -363,5 +355,5 @@ msgctxt "@action:button opens hamburger menu"
 msgid "More actions"
 msgstr "Допълнителни действия"
 
-#~ msgid "Trusted"
-#~ msgstr "Доверен"
+#~ msgid "Joypad"
+#~ msgstr "Контролер за игри"

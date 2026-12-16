@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: bluedevil\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-04 01:03+0000\n"
+"POT-Creation-Date: 2026-12-16 01:05+0000\n"
 "PO-Revision-Date: 2024-08-02 15:16+0700\n"
 "Last-Translator: OIS <mistresssilvara@hotmail.com>\n"
 "Language-Team: Interlingue <>\n"
@@ -348,12 +348,12 @@ msgstr "Memorie del telefon"
 msgid "External memory"
 msgstr "Memorie extern"
 
-#: sendfile/discoverwidget.cpp:134 wizard/pages/discover.cpp:378
+#: sendfile/discoverwidget.cpp:134 wizard/pages/discover.cpp:379
 #, kde-format
 msgid "Bluetooth is disabled."
 msgstr "Bluetooth es ínactiv."
 
-#: sendfile/discoverwidget.cpp:135 wizard/pages/discover.cpp:379
+#: sendfile/discoverwidget.cpp:135 wizard/pages/discover.cpp:380
 #, kde-format
 msgctxt "Action to enable Bluetooth adapter"
 msgid "Enable"
@@ -492,23 +492,23 @@ msgstr "Finir"
 msgid "Add Bluetooth Device"
 msgstr "Adjunter un aparate Bluetooth"
 
-#: wizard/pages/discover.cpp:170
+#: wizard/pages/discover.cpp:171
 #, kde-format
 msgid "Select a device"
 msgstr "Selecter un aparate"
 
-#: wizard/pages/discover.cpp:371
+#: wizard/pages/discover.cpp:372
 #, kde-format
 msgctxt "Action to fix a problem"
 msgid "Fix it"
 msgstr "Reparar"
 
-#: wizard/pages/discover.cpp:381
+#: wizard/pages/discover.cpp:382
 #, fuzzy, kde-format
 msgid "Your Bluetooth adapter is not pairable."
 msgstr "OIS"
 
-#: wizard/pages/discover.cpp:382
+#: wizard/pages/discover.cpp:383
 #, fuzzy, kde-format
 msgctxt "Action to make Bluetooth adapter pairable"
 msgid "Make Pairable"

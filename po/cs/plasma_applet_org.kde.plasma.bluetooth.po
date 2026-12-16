@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-14 00:28+0000\n"
+"POT-Creation-Date: 2026-12-15 20:09+0000\n"
 "PO-Revision-Date: 2026-12-14 13:11+0100\n"
 "Last-Translator: Libor Filípek <libor.filipek@gmail.com>\n"
 "Language-Team: Czech <kde-i18n-doc@kde.org>\n"
@@ -203,8 +203,8 @@ msgstr "Myš"
 
 #: qml/DeviceItem.qml:330
 #, kde-format
-msgid "Joypad"
-msgstr "Joypad"
+msgid "Game controller"
+msgstr ""
 
 #: qml/DeviceItem.qml:333
 #, kde-format
@@ -355,6 +355,9 @@ msgstr "Nastavit &Bluetooth..."
 msgctxt "@action:button opens hamburger menu"
 msgid "More actions"
 msgstr "Další činnosti"
+
+#~ msgid "Joypad"
+#~ msgstr "Joypad"
 
 #~ msgid "Trusted"
 #~ msgstr "Důvěryhodný"

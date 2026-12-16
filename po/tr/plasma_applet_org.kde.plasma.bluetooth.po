@@ -2,13 +2,13 @@
 # This file is distributed under the same license as the PACKAGE package.
 #
 # Volkan Gezer <volkangezer@gmail.com>, 2017, 2021.
-# SPDX-FileCopyrightText: 2022, 2023, 2024, 2025, 2026 Emir SARI <emir_sari@icloud.com>
+# SPDX-FileCopyrightText: 2022-2026 Emir SARI <emir_sari@icloud.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-14 00:28+0000\n"
-"PO-Revision-Date: 2026-03-09 21:58+0300\n"
+"POT-Creation-Date: 2026-12-15 20:09+0000\n"
+"PO-Revision-Date: 2026-12-15 20:26+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -16,7 +16,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Lokalize 25.12.2\n"
+"X-Generator: Lokalize 26.08.2\n"
 
 #: devicesproxymodel.cpp:64
 #, kde-format
@@ -64,18 +64,16 @@ msgstr "Aygıt hazır değil"
 #, kde-format
 msgctxt "@action:button Unblock a Bluetooth device"
 msgid "Unblock"
-msgstr ""
+msgstr "Engeli Kaldır"
 
 #: qml/DeviceItem.qml:55
-#, fuzzy, kde-format
-#| msgid "Disconnect"
+#, kde-format
 msgctxt "@action:button"
 msgid "Disconnect"
 msgstr "Bağlantıyı Kes"
 
 #: qml/DeviceItem.qml:57
-#, fuzzy, kde-format
-#| msgid "Connect"
+#, kde-format
 msgctxt "@action:button"
 msgid "Connect"
 msgstr "Bağlan"
@@ -97,12 +95,10 @@ msgid "Forget"
 msgstr "Unut"
 
 #: qml/DeviceItem.qml:104
-#, fuzzy, kde-format
-#| msgctxt "@title:column Blocked Bluetooth devices"
-#| msgid "Blocked"
+#, kde-format
 msgctxt "@action:button Block a Bluetooth device"
 msgid "Block"
-msgstr "Engelli"
+msgstr "Engelle"
 
 #: qml/DeviceItem.qml:152
 #, kde-format
@@ -141,16 +137,13 @@ msgid "Paired"
 msgstr "Eşleştirilmiş"
 
 #: qml/DeviceItem.qml:279
-#, fuzzy, kde-format
-#| msgid "Connection failed"
+#, kde-format
 msgctxt "@label"
 msgid "Connection policy"
-msgstr "Bağlantı kurulamadı"
+msgstr "Bağlantı politikası"
 
 #: qml/DeviceItem.qml:281
-#, fuzzy, kde-format
-#| msgctxt "@title:column Blocked Bluetooth devices"
-#| msgid "Blocked"
+#, kde-format
 msgctxt "@option:radio"
 msgid "Blocked"
 msgstr "Engelli"
@@ -159,13 +152,13 @@ msgstr "Engelli"
 #, kde-format
 msgctxt "@option:radio"
 msgid "Can connect automatically"
-msgstr ""
+msgstr "Kendiliğinden bağlanabilir"
 
 #: qml/DeviceItem.qml:285
 #, kde-format
 msgctxt "@option:radio"
 msgid "Must connect manually"
-msgstr ""
+msgstr "Elle bağlanması gerekli"
 
 #: qml/DeviceItem.qml:288
 #, kde-format
@@ -209,8 +202,8 @@ msgstr "Fare"
 
 #: qml/DeviceItem.qml:330
 #, kde-format
-msgid "Joypad"
-msgstr "Oyun Kolu"
+msgid "Game controller"
+msgstr ""
 
 #: qml/DeviceItem.qml:333
 #, kde-format
@@ -344,11 +337,10 @@ msgid "Show badge with number of connected devices"
 msgstr "Bağlı Aygıt Sayısını Rozette Göster"
 
 #: qml/main.qml:142
-#, fuzzy, kde-format
-#| msgid "No connected devices"
+#, kde-format
 msgctxt "@item:inmenu"
 msgid "Show blocked devices"
-msgstr "Bağlı aygıt yok"
+msgstr "Engelli Aygıtları Göster"
 
 #: qml/main.qml:153
 #, kde-format
@@ -361,6 +353,9 @@ msgstr "&Bluetooth’u Yapılandır…"
 msgctxt "@action:button opens hamburger menu"
 msgid "More actions"
 msgstr "Daha fazla eylem"
+
+#~ msgid "Joypad"
+#~ msgstr "Oyun Kolu"
 
 #~ msgid "Trusted"
 #~ msgstr "Güvenilir"

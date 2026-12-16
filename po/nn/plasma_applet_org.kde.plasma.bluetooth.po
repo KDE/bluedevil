@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-14 00:28+0000\n"
+"POT-Creation-Date: 2026-12-15 20:09+0000\n"
 "PO-Revision-Date: 2026-05-15 22:52+0200\n"
 "Last-Translator: Karl Ove Hufthammer <karl@huftis.org>\n"
 "Language-Team: Norwegian Nynorsk <l10n-no@nuug.no>\n"
@@ -211,8 +211,8 @@ msgstr "Mus"
 
 #: qml/DeviceItem.qml:330
 #, kde-format
-msgid "Joypad"
-msgstr "Spelkontrollar"
+msgid "Game controller"
+msgstr ""
 
 #: qml/DeviceItem.qml:333
 #, kde-format
@@ -363,6 +363,9 @@ msgstr "Set opp &Bluetooth …"
 msgctxt "@action:button opens hamburger menu"
 msgid "More actions"
 msgstr "Fleire handlingar"
+
+#~ msgid "Joypad"
+#~ msgstr "Spelkontrollar"
 
 #~ msgid "Trusted"
 #~ msgstr "Tiltrudd"

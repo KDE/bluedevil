@@ -12,7 +12,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: bluedevil\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-04 01:03+0000\n"
+"POT-Creation-Date: 2026-12-16 01:05+0000\n"
 "PO-Revision-Date: 2026-08-26 12:13+0300\n"
 "Last-Translator: Tommi Nieminen <translator@legisign.org>\n"
 "Language-Team: Finnish <kde-i18n-doc@kde.org>\n"
@@ -353,12 +353,12 @@ msgstr "Puhelimen muisti"
 msgid "External memory"
 msgstr "Ulkoinen muisti"
 
-#: sendfile/discoverwidget.cpp:134 wizard/pages/discover.cpp:378
+#: sendfile/discoverwidget.cpp:134 wizard/pages/discover.cpp:379
 #, kde-format
 msgid "Bluetooth is disabled."
 msgstr "Bluetooth ei ole käytössä."
 
-#: sendfile/discoverwidget.cpp:135 wizard/pages/discover.cpp:379
+#: sendfile/discoverwidget.cpp:135 wizard/pages/discover.cpp:380
 #, kde-format
 msgctxt "Action to enable Bluetooth adapter"
 msgid "Enable"
@@ -498,23 +498,23 @@ msgstr "Valmis"
 msgid "Add Bluetooth Device"
 msgstr "Lisää Bluetooth-laite"
 
-#: wizard/pages/discover.cpp:170
+#: wizard/pages/discover.cpp:171
 #, kde-format
 msgid "Select a device"
 msgstr "Valitse laite"
 
-#: wizard/pages/discover.cpp:371
+#: wizard/pages/discover.cpp:372
 #, kde-format
 msgctxt "Action to fix a problem"
 msgid "Fix it"
 msgstr "Korjaa"
 
-#: wizard/pages/discover.cpp:381
+#: wizard/pages/discover.cpp:382
 #, kde-format
 msgid "Your Bluetooth adapter is not pairable."
 msgstr "Bluetooth-sovitintasi ei voi kytkeä pariksi."
 
-#: wizard/pages/discover.cpp:382
+#: wizard/pages/discover.cpp:383
 #, kde-format
 msgctxt "Action to make Bluetooth adapter pairable"
 msgid "Make Pairable"

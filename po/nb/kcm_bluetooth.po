@@ -615,13 +615,3 @@ msgstr "Annet"
 msgctxt "List separator"
 msgid ", "
 msgstr ", "
-
-#, fuzzy
-#~| msgctxt "@action:button Forget the Bluetooth device"
-#~| msgid "Forget"
-#~ msgctxt "@option:check switch, is device trusted"
-#~ msgid "Trust this device"
-#~ msgstr "Glem"
-
-#~ msgid "Trusted"
-#~ msgstr "Tiltrodd:"

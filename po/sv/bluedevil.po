@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-04 01:03+0000\n"
+"POT-Creation-Date: 2026-12-16 01:05+0000\n"
 "PO-Revision-Date: 2026-08-05 15:49+0200\n"
 "Last-Translator: Stefan Asserhäll <stefan.asserhall@gmail.com>\n"
 "Language-Team: Swedish <kde-i18n-doc@kde.org>\n"
@@ -348,12 +348,12 @@ msgstr "Telefonens minne"
 msgid "External memory"
 msgstr "Externt minne"
 
-#: sendfile/discoverwidget.cpp:134 wizard/pages/discover.cpp:378
+#: sendfile/discoverwidget.cpp:134 wizard/pages/discover.cpp:379
 #, kde-format
 msgid "Bluetooth is disabled."
 msgstr "Blåtand är inte aktiverat."
 
-#: sendfile/discoverwidget.cpp:135 wizard/pages/discover.cpp:379
+#: sendfile/discoverwidget.cpp:135 wizard/pages/discover.cpp:380
 #, kde-format
 msgctxt "Action to enable Bluetooth adapter"
 msgid "Enable"
@@ -492,23 +492,23 @@ msgstr "Slutför"
 msgid "Add Bluetooth Device"
 msgstr "Lägg till Blåtandsenheter"
 
-#: wizard/pages/discover.cpp:170
+#: wizard/pages/discover.cpp:171
 #, kde-format
 msgid "Select a device"
 msgstr "Välj en enhet"
 
-#: wizard/pages/discover.cpp:371
+#: wizard/pages/discover.cpp:372
 #, kde-format
 msgctxt "Action to fix a problem"
 msgid "Fix it"
 msgstr "Rätta det"
 
-#: wizard/pages/discover.cpp:381
+#: wizard/pages/discover.cpp:382
 #, kde-format
 msgid "Your Bluetooth adapter is not pairable."
 msgstr "Blåtandsanslutningen går inte att parkoppla."
 
-#: wizard/pages/discover.cpp:382
+#: wizard/pages/discover.cpp:383
 #, kde-format
 msgctxt "Action to make Bluetooth adapter pairable"
 msgid "Make Pairable"

@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: bluedevil\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-14 00:28+0000\n"
+"POT-Creation-Date: 2026-12-15 20:09+0000\n"
 "PO-Revision-Date: 2026-01-30 21:06+0100\n"
 "Last-Translator: Kristof Kiszel <ulysses@fsf.hu>\n"
 "Language-Team: Hungarian <kde-l10n-hu@kde.org>\n"
@@ -209,8 +209,8 @@ msgstr "Egér"
 
 #: qml/DeviceItem.qml:330
 #, kde-format
-msgid "Joypad"
-msgstr "Játékvezérlő"
+msgid "Game controller"
+msgstr ""
 
 #: qml/DeviceItem.qml:333
 #, kde-format
@@ -362,6 +362,9 @@ msgstr "A &Bluetooth beállítása…"
 msgctxt "@action:button opens hamburger menu"
 msgid "More actions"
 msgstr "További műveletek"
+
+#~ msgid "Joypad"
+#~ msgstr "Játékvezérlő"
 
 #~ msgid "Trusted"
 #~ msgstr "Megbízható"

@@ -5,7 +5,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: bluedevil\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-14 00:28+0000\n"
+"POT-Creation-Date: 2026-12-15 20:09+0000\n"
 "PO-Revision-Date: 2025-03-29 11:00+0100\n"
 "Last-Translator: Martin Hansen <mh306602@gmail.com>\n"
 "Language-Team: Norwegian Bokmål <l10n-no@nuug.no>\n"
@@ -207,7 +207,7 @@ msgstr ""
 
 #: qml/DeviceItem.qml:330
 #, kde-format
-msgid "Joypad"
+msgid "Game controller"
 msgstr ""
 
 #: qml/DeviceItem.qml:333
@@ -363,6 +363,3 @@ msgstr "Sett opp &Bluetooth …"
 msgctxt "@action:button opens hamburger menu"
 msgid "More actions"
 msgstr ""
-
-#~ msgid "Trusted"
-#~ msgstr "Tiltrodd"

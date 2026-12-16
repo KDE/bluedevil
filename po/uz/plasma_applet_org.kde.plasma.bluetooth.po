@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma_applet_org.kde.plasma.bluetooth\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-14 00:28+0000\n"
+"POT-Creation-Date: 2026-12-15 20:09+0000\n"
 "PO-Revision-Date: 2026-11-20 15:46+0500\n"
 "Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
 "Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
@@ -200,8 +200,8 @@ msgstr "Siçqonça"
 
 #: qml/DeviceItem.qml:330
 #, kde-format
-msgid "Joypad"
-msgstr "Djoypad"
+msgid "Game controller"
+msgstr ""
 
 #: qml/DeviceItem.qml:333
 #, kde-format
@@ -351,6 +351,9 @@ msgstr "&Bluetooth-ni sozlaş…"
 msgctxt "@action:button opens hamburger menu"
 msgid "More actions"
 msgstr "Boşqa amallar"
+
+#~ msgid "Joypad"
+#~ msgstr "Djoypad"
 
 #~ msgid "Trusted"
 #~ msgstr "Işonçli"
