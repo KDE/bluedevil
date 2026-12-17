@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-15 20:09+0000\n"
-"PO-Revision-Date: 2026-12-14 07:19+0100\n"
+"PO-Revision-Date: 2026-12-16 08:59+0100\n"
 "Last-Translator: Matjaž Jeran <matjaz.jeran@amis.net>\n"
 "Language-Team: Slovenian <lugos-slo@lugos.si>\n"
 "Language: sl\n"
@@ -204,7 +204,7 @@ msgstr "Miška"
 #: qml/DeviceItem.qml:330
 #, kde-format
 msgid "Game controller"
-msgstr ""
+msgstr "Krmilnik iger"
 
 #: qml/DeviceItem.qml:333
 #, kde-format

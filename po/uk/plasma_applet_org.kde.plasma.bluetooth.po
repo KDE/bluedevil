@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: plasma_applet_org.kde.plasma.bluetooth\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-15 20:09+0000\n"
-"PO-Revision-Date: 2026-12-14 09:32+0200\n"
+"PO-Revision-Date: 2026-12-16 12:34+0200\n"
 "Last-Translator: Yuri Chornoivan <yurchor@ukr.net>\n"
 "Language-Team: Ukrainian <trans-uk@lists.fedoraproject.org>\n"
 "Language: uk\n"
@@ -205,7 +205,7 @@ msgstr "Миша"
 #: qml/DeviceItem.qml:330
 #, kde-format
 msgid "Game controller"
-msgstr ""
+msgstr "Ігровий контролер"
 
 #: qml/DeviceItem.qml:333
 #, kde-format

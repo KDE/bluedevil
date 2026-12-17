@@ -12,7 +12,7 @@ msgstr ""
 "Project-Id-Version: bluedevil\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-15 20:09+0000\n"
-"PO-Revision-Date: 2026-12-14 14:26-0300\n"
+"PO-Revision-Date: 2026-12-16 07:42-0300\n"
 "Last-Translator: Marcus Gama <marcus.gama@kde.org>\n"
 "Language-Team: Brazilian Portuguese <kde-i18n-pt_BR@kde.org>\n"
 "Language: pt_BR\n"
@@ -207,7 +207,7 @@ msgstr "Mouse"
 #: qml/DeviceItem.qml:330
 #, kde-format
 msgid "Game controller"
-msgstr ""
+msgstr "Controle de jogo"
 
 #: qml/DeviceItem.qml:333
 #, kde-format

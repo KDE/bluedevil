@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: trunk-kf 5\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-15 20:09+0000\n"
-"PO-Revision-Date: 2026-01-17 23:58+0200\n"
+"PO-Revision-Date: 2026-12-17 00:01+0200\n"
 "Last-Translator: Moo <<>>\n"
 "Language-Team: Lithuanian <kde-i18n-lt@kde.org>\n"
 "Language: lt\n"
@@ -18,7 +18,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=4; plural=(n==1 ? 0 : n%10>=2 && (n%100<10 || n"
 "%100>=20) ? 1 : n%10==0 || (n%100>10 && n%100<20) ? 2 : 3);\n"
-"X-Generator: Poedit 3.8\n"
+"X-Generator: Poedit 3.10\n"
 
 #: devicesproxymodel.cpp:64
 #, kde-format
@@ -66,18 +66,16 @@ msgstr "Įrenginys nėra pasiruošęs"
 #, kde-format
 msgctxt "@action:button Unblock a Bluetooth device"
 msgid "Unblock"
-msgstr ""
+msgstr "Atblokuoti"
 
 #: qml/DeviceItem.qml:55
-#, fuzzy, kde-format
-#| msgid "Disconnect"
+#, kde-format
 msgctxt "@action:button"
 msgid "Disconnect"
 msgstr "Atsijungti"
 
 #: qml/DeviceItem.qml:57
-#, fuzzy, kde-format
-#| msgid "Connect"
+#, kde-format
 msgctxt "@action:button"
 msgid "Connect"
 msgstr "Prisijungti"
@@ -99,12 +97,10 @@ msgid "Forget"
 msgstr "Pamiršti"
 
 #: qml/DeviceItem.qml:104
-#, fuzzy, kde-format
-#| msgctxt "@title:column Blocked Bluetooth devices"
-#| msgid "Blocked"
+#, kde-format
 msgctxt "@action:button Block a Bluetooth device"
 msgid "Block"
-msgstr "Užblokuotas"
+msgstr "Blokuoti"
 
 #: qml/DeviceItem.qml:152
 #, kde-format
@@ -143,16 +139,13 @@ msgid "Paired"
 msgstr "Suporuotas"
 
 #: qml/DeviceItem.qml:279
-#, fuzzy, kde-format
-#| msgid "Connection failed"
+#, kde-format
 msgctxt "@label"
 msgid "Connection policy"
-msgstr "Ryšys patyrė nesėkmę"
+msgstr "Ryšio taisyklė"
 
 #: qml/DeviceItem.qml:281
-#, fuzzy, kde-format
-#| msgctxt "@title:column Blocked Bluetooth devices"
-#| msgid "Blocked"
+#, kde-format
 msgctxt "@option:radio"
 msgid "Blocked"
 msgstr "Užblokuotas"
@@ -161,13 +154,13 @@ msgstr "Užblokuotas"
 #, kde-format
 msgctxt "@option:radio"
 msgid "Can connect automatically"
-msgstr ""
+msgstr "Gali prisijungti automatiškai"
 
 #: qml/DeviceItem.qml:285
 #, kde-format
 msgctxt "@option:radio"
 msgid "Must connect manually"
-msgstr ""
+msgstr "Privalo prisijungti rankiniu būdu"
 
 #: qml/DeviceItem.qml:288
 #, kde-format
@@ -212,7 +205,7 @@ msgstr "Pelė"
 #: qml/DeviceItem.qml:330
 #, kde-format
 msgid "Game controller"
-msgstr ""
+msgstr "Žaidimų valdiklis"
 
 #: qml/DeviceItem.qml:333
 #, kde-format
@@ -350,11 +343,10 @@ msgid "Show badge with number of connected devices"
 msgstr "Rodyti ženkliuką su prijungtų įrenginių skaičiumi"
 
 #: qml/main.qml:142
-#, fuzzy, kde-format
-#| msgid "No connected devices"
+#, kde-format
 msgctxt "@item:inmenu"
 msgid "Show blocked devices"
-msgstr "Nėra prijungtų įrenginių"
+msgstr "Rodyti užblokuotus įrenginius"
 
 #: qml/main.qml:153
 #, kde-format

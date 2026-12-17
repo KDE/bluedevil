@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: bluedevil\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-14 01:09+0000\n"
-"PO-Revision-Date: 2026-12-11 01:33+0200\n"
+"PO-Revision-Date: 2026-12-17 01:38+0200\n"
 "Last-Translator: Moo <<>>\n"
 "Language-Team: none\n"
 "Language: lt\n"
@@ -93,21 +93,19 @@ msgstr "Pavadinimas:"
 #, kde-format
 msgctxt "@option:check"
 msgid "Allow device to connect automatically"
-msgstr ""
+msgstr "Leisti įrenginiui prisijungti automatiškai"
 
 #: ui/Device.qml:210
 #, kde-format
 msgctxt "@option:check"
 msgid "Require manual connection"
-msgstr ""
+msgstr "Reikalauti ryšio rankiniu būdu"
 
 #: ui/Device.qml:223
-#, fuzzy, kde-format
-#| msgctxt "@option:check switch, is device blocked"
-#| msgid "Block all incoming connections"
+#, kde-format
 msgctxt "@option:check"
 msgid "Block all connections"
-msgstr "Blokuoti visus gaunamuosius ryšius"
+msgstr "Blokuoti visus ryšius"
 
 #: ui/Device.qml:242
 #, kde-format
@@ -177,7 +175,7 @@ msgstr "Ar tikrai norite pamiršti įrenginį „%1“?"
 #, kde-format
 msgctxt "@option:check"
 msgid "Connect automatically"
-msgstr ""
+msgstr "Prisijungti automatiškai"
 
 #: ui/DeviceConnectionSidebar.qml:121
 #, kde-format
@@ -396,7 +394,7 @@ msgstr ""
 #, kde-format
 msgctxt "@action:button"
 msgid "Unblock"
-msgstr ""
+msgstr "Atblokuoti"
 
 #: ui/main.qml:208
 #, kde-format
