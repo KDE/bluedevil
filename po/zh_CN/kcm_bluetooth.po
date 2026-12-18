@@ -92,21 +92,19 @@ msgstr "名称："
 #, kde-format
 msgctxt "@option:check"
 msgid "Allow device to connect automatically"
-msgstr ""
+msgstr "允许设备自动连接"
 
 #: ui/Device.qml:210
 #, kde-format
 msgctxt "@option:check"
 msgid "Require manual connection"
-msgstr ""
+msgstr "需要手动连接"
 
 #: ui/Device.qml:223
-#, fuzzy, kde-format
-#| msgctxt "@option:check switch, is device blocked"
-#| msgid "Block all incoming connections"
+#, kde-format
 msgctxt "@option:check"
 msgid "Block all connections"
-msgstr "阻止所有传入的连接"
+msgstr "屏蔽所有连接"
 
 #: ui/Device.qml:242
 #, kde-format
@@ -176,7 +174,7 @@ msgstr "您确定要忘记设备 %1 吗？"
 #, kde-format
 msgctxt "@option:check"
 msgid "Connect automatically"
-msgstr ""
+msgstr "自动连接"
 
 #: ui/DeviceConnectionSidebar.qml:121
 #, kde-format
@@ -393,7 +391,7 @@ msgstr "点击 <interface>配对设备…</interface> 进行配对"
 #, kde-format
 msgctxt "@action:button"
 msgid "Unblock"
-msgstr ""
+msgstr "取消屏蔽"
 
 #: ui/main.qml:208
 #, kde-format
@@ -571,10 +569,3 @@ msgstr "其他"
 msgctxt "List separator"
 msgid ", "
 msgstr "，"
-
-#~ msgctxt "@option:check switch, is device trusted"
-#~ msgid "Trust this device"
-#~ msgstr "信任此设备"
-
-#~ msgid "Trusted"
-#~ msgstr "已信任"

@@ -64,18 +64,16 @@ msgstr "设备未就绪"
 #, kde-format
 msgctxt "@action:button Unblock a Bluetooth device"
 msgid "Unblock"
-msgstr ""
+msgstr "取消屏蔽"
 
 #: qml/DeviceItem.qml:55
-#, fuzzy, kde-format
-#| msgid "Disconnect"
+#, kde-format
 msgctxt "@action:button"
 msgid "Disconnect"
 msgstr "断开"
 
 #: qml/DeviceItem.qml:57
-#, fuzzy, kde-format
-#| msgid "Connect"
+#, kde-format
 msgctxt "@action:button"
 msgid "Connect"
 msgstr "连接"
@@ -97,12 +95,10 @@ msgid "Forget"
 msgstr "忘记"
 
 #: qml/DeviceItem.qml:104
-#, fuzzy, kde-format
-#| msgctxt "@title:column Blocked Bluetooth devices"
-#| msgid "Blocked"
+#, kde-format
 msgctxt "@action:button Block a Bluetooth device"
 msgid "Block"
-msgstr "已屏蔽"
+msgstr "屏蔽"
 
 #: qml/DeviceItem.qml:152
 #, kde-format
@@ -141,16 +137,13 @@ msgid "Paired"
 msgstr "已配对"
 
 #: qml/DeviceItem.qml:279
-#, fuzzy, kde-format
-#| msgid "Connection failed"
+#, kde-format
 msgctxt "@label"
 msgid "Connection policy"
-msgstr "连接失败"
+msgstr "连接策略"
 
 #: qml/DeviceItem.qml:281
-#, fuzzy, kde-format
-#| msgctxt "@title:column Blocked Bluetooth devices"
-#| msgid "Blocked"
+#, kde-format
 msgctxt "@option:radio"
 msgid "Blocked"
 msgstr "已屏蔽"
@@ -159,13 +152,13 @@ msgstr "已屏蔽"
 #, kde-format
 msgctxt "@option:radio"
 msgid "Can connect automatically"
-msgstr ""
+msgstr "可自动连接"
 
 #: qml/DeviceItem.qml:285
 #, kde-format
 msgctxt "@option:radio"
 msgid "Must connect manually"
-msgstr ""
+msgstr "必须手动连接"
 
 #: qml/DeviceItem.qml:288
 #, kde-format
@@ -210,7 +203,7 @@ msgstr "鼠标"
 #: qml/DeviceItem.qml:330
 #, kde-format
 msgid "Game controller"
-msgstr ""
+msgstr "游戏控制器"
 
 #: qml/DeviceItem.qml:333
 #, kde-format
@@ -343,11 +336,10 @@ msgid "Show badge with number of connected devices"
 msgstr "显示已连接设备数的角标"
 
 #: qml/main.qml:142
-#, fuzzy, kde-format
-#| msgid "No connected devices"
+#, kde-format
 msgctxt "@item:inmenu"
 msgid "Show blocked devices"
-msgstr "尚未连接任何设备"
+msgstr "显示已屏蔽的设备"
 
 #: qml/main.qml:153
 #, kde-format
@@ -360,9 +352,3 @@ msgstr "配置蓝牙(&B)…"
 msgctxt "@action:button opens hamburger menu"
 msgid "More actions"
 msgstr "更多操作"
-
-#~ msgid "Joypad"
-#~ msgstr "游戏控制器"
-
-#~ msgid "Trusted"
-#~ msgstr "已信任"
