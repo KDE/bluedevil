@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-15 20:09+0000\n"
-"PO-Revision-Date: 2026-12-14 13:11+0100\n"
+"PO-Revision-Date: 2026-12-17 23:10+0100\n"
 "Last-Translator: Libor Filípek <libor.filipek@gmail.com>\n"
 "Language-Team: Czech <kde-i18n-doc@kde.org>\n"
 "Language: cs\n"
@@ -204,7 +204,7 @@ msgstr "Myš"
 #: qml/DeviceItem.qml:330
 #, kde-format
 msgid "Game controller"
-msgstr ""
+msgstr "Herní ovladač"
 
 #: qml/DeviceItem.qml:333
 #, kde-format
