@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: bluedevil\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-20 01:04+0000\n"
-"PO-Revision-Date: 2026-12-14 07:05+0100\n"
+"PO-Revision-Date: 2026-12-20 06:39+0100\n"
 "Last-Translator: Temuri Doghonadze <temuri.doghonadze@gmail.com>\n"
 "Language-Team: Georgian <kde-i18n-doc@kde.org>\n"
 "Language: ka\n"
@@ -341,66 +341,55 @@ msgid "Select folder"
 msgstr "საქაღალდის არჩევა"
 
 #: ui/main.qml:34
-#, fuzzy, kde-format
-#| msgid "Pair Device…"
+#, kde-format
 msgctxt "@action:button"
 msgid "Pair Device…"
 msgstr "მოწყობილობის დაწყვილება…"
 
 #: ui/main.qml:41
-#, fuzzy, kde-format
-#| msgid "Configure…"
+#, kde-format
 msgctxt "@action:button"
 msgid "Configure…"
 msgstr "მორგება…"
 
 #: ui/main.qml:48
-#, fuzzy, kde-format
-#| msgctxt "@action: button as in, 'enable Bluetooth'"
-#| msgid "Enabled"
+#, kde-format
 msgctxt "@option:check switch, as in, 'enable Bluetooth'"
 msgid "Enabled"
 msgstr "ჩართულია"
 
 #: ui/main.qml:124
-#, fuzzy, kde-format
-#| msgid "No Bluetooth adapters found"
+#, kde-format
 msgctxt "@info:status"
 msgid "No Bluetooth adapters found"
 msgstr "ბლუთუზის ბარათი ნაპოვნი არაა"
 
 #: ui/main.qml:125
-#, fuzzy, kde-format
-#| msgid "Connect an external Bluetooth adapter"
+#, kde-format
 msgctxt "@info:usagetip"
 msgid "Connect an external Bluetooth adapter"
 msgstr "მიუერთეთ გარე ბლუთუზის ადაპტერი"
 
 #: ui/main.qml:134
-#, fuzzy, kde-format
-#| msgid "Bluetooth is disabled"
+#, kde-format
 msgctxt "@info:status"
 msgid "Bluetooth is disabled"
 msgstr "ბლუთუზი გამორთულია"
 
 #: ui/main.qml:140
-#, fuzzy, kde-format
-#| msgid "Enable"
+#, kde-format
 msgctxt "@action:button helpfulAction enable bluetooth"
 msgid "Enable"
 msgstr "ჩართვა"
 
 #: ui/main.qml:150
-#, fuzzy, kde-format
-#| msgid "No devices paired"
+#, kde-format
 msgctxt "@info:status"
 msgid "No devices paired"
 msgstr "შეწყვილებული მოწყობილობების გარეშე"
 
 #: ui/main.qml:151
-#, fuzzy, kde-kuit-format
-#| msgctxt "@info"
-#| msgid "Click <interface>Pair Device…</interface> to pair some"
+#, kde-kuit-format
 msgctxt "@info:usagetip"
 msgid "Click <interface>Pair Device…</interface> to pair some"
 msgstr ""

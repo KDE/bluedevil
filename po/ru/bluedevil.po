@@ -11,7 +11,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-20 01:04+0000\n"
-"PO-Revision-Date: 2026-11-27 07:58+0200\n"
+"PO-Revision-Date: 2026-12-20 07:48+0200\n"
 "Last-Translator: Alexander Yavorsky <kekcuha@gmail.com>\n"
 "Language-Team: Russian <kde-russian@lists.kde.ru>\n"
 "Language: ru\n"
@@ -54,11 +54,10 @@ msgid "Case"
 msgstr "Футляр"
 
 #: components/BatteryUtils.qml:96
-#, fuzzy, kde-format
-#| msgid "%1% Battery"
+#, kde-format
 msgctxt "@info battery level %1 is value in percent"
 msgid "%1% Battery"
-msgstr "Батарея: %1%"
+msgstr "Батарея: %1 %"
 
 #: components/BatteryUtils.qml:97
 #, kde-format
@@ -72,7 +71,7 @@ msgctxt ""
 "@info Bluetooth component battery level; %1 is the component name and %2 is "
 "the percentage"
 msgid "%1: %2%"
-msgstr "%1: %2%"
+msgstr "%1: %2 %"
 
 #: components/BatteryUtils.qml:103
 #, kde-format
@@ -81,18 +80,16 @@ msgid "%1: Unknown"
 msgstr "%1: неизвестно"
 
 #: components/ForgetDeviceDialog.qml:39
-#, fuzzy, kde-format
-#| msgid "Forget this Device?"
+#, kde-format
 msgctxt "@title:window dialog title"
 msgid "Forget this Device?"
-msgstr "Удалить данные подключения этого устройства?"
+msgstr "Удаление данных подключения устройства"
 
 #: components/ForgetDeviceDialog.qml:40
-#, fuzzy, kde-format
-#| msgid "Are you sure you want to forget \"%1\"?"
+#, kde-format
 msgctxt "@info %1 is device name"
 msgid "Are you sure you want to forget \"%1\"?"
-msgstr "Удалить данные для подключения «%1»?"
+msgstr "Удалить данные для подключения к устройству «%1»?"
 
 #: components/ForgetDeviceDialog.qml:52
 #, kde-format
