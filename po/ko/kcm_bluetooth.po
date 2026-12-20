@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-14 01:09+0000\n"
+"POT-Creation-Date: 2026-12-20 01:04+0000\n"
 "PO-Revision-Date: 2026-11-21 23:33+0100\n"
 "Last-Translator: Shinjo Park <kde@peremen.name>\n"
 "Language-Team: Korean <kde-kr@kde.org>\n"
@@ -368,65 +368,83 @@ msgid "Select folder"
 msgstr "폴더 선택"
 
 #: ui/main.qml:34
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Pair Device…"
+msgctxt "@action:button"
 msgid "Pair Device…"
 msgstr "장치 페어링…"
 
 #: ui/main.qml:41
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Configure…"
+msgctxt "@action:button"
 msgid "Configure…"
 msgstr "설정…"
 
 #: ui/main.qml:48
-#, kde-format
-msgctxt "@action: button as in, 'enable Bluetooth'"
+#, fuzzy, kde-format
+#| msgctxt "@action: button as in, 'enable Bluetooth'"
+#| msgid "Enabled"
+msgctxt "@option:check switch, as in, 'enable Bluetooth'"
 msgid "Enabled"
 msgstr "활성화"
 
-#: ui/main.qml:126 ui/main_mediacenter.qml:61
-#, kde-format
+#: ui/main.qml:124
+#, fuzzy, kde-format
+#| msgid "No Bluetooth adapters found"
+msgctxt "@info:status"
 msgid "No Bluetooth adapters found"
 msgstr "블루투스 어댑터를 찾을 수 없음"
 
-#: ui/main.qml:127 ui/main_mediacenter.qml:62
-#, kde-format
+#: ui/main.qml:125
+#, fuzzy, kde-format
+#| msgid "Connect an external Bluetooth adapter"
+msgctxt "@info:usagetip"
 msgid "Connect an external Bluetooth adapter"
 msgstr "외부 블루투스 어댑터를 연결하십시오"
 
-#: ui/main.qml:136
-#, kde-format
+#: ui/main.qml:134
+#, fuzzy, kde-format
+#| msgid "Bluetooth is disabled"
+msgctxt "@info:status"
 msgid "Bluetooth is disabled"
 msgstr "블루투스가 비활성화되어 있음"
 
-#: ui/main.qml:142
-#, kde-format
+#: ui/main.qml:140
+#, fuzzy, kde-format
+#| msgid "Enable"
+msgctxt "@action:button helpfulAction enable bluetooth"
 msgid "Enable"
 msgstr "활성화"
 
-#: ui/main.qml:152
-#, kde-format
+#: ui/main.qml:150
+#, fuzzy, kde-format
+#| msgid "No devices paired"
+msgctxt "@info:status"
 msgid "No devices paired"
 msgstr "페어링된 장치 없음"
 
-#: ui/main.qml:153
-#, kde-kuit-format
-msgctxt "@info"
+#: ui/main.qml:151
+#, fuzzy, kde-kuit-format
+#| msgctxt "@info"
+#| msgid "Click <interface>Pair Device…</interface> to pair some"
+msgctxt "@info:usagetip"
 msgid "Click <interface>Pair Device…</interface> to pair some"
 msgstr "<interface>장치 페어링…</interface>을 클릭해서 페어링하십시오"
 
-#: ui/main.qml:206
+#: ui/main.qml:204
 #, kde-format
 msgctxt "@action:button"
 msgid "Unblock"
 msgstr ""
 
-#: ui/main.qml:208
+#: ui/main.qml:206
 #, kde-format
 msgctxt "@action:button"
 msgid "Disconnect"
 msgstr "연결 끊기"
 
-#: ui/main.qml:210
+#: ui/main.qml:208
 #, kde-format
 msgctxt "@action:button"
 msgid "Connect"
@@ -436,6 +454,16 @@ msgstr "연결"
 #, kde-format
 msgid "Bluetooth"
 msgstr "블루투스"
+
+#: ui/main_mediacenter.qml:61
+#, kde-format
+msgid "No Bluetooth adapters found"
+msgstr "블루투스 어댑터를 찾을 수 없음"
+
+#: ui/main_mediacenter.qml:62
+#, kde-format
+msgid "Connect an external Bluetooth adapter"
+msgstr "외부 블루투스 어댑터를 연결하십시오"
 
 #: ui/main_mediacenter.qml:74
 #, kde-format

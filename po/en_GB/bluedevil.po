@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-16 01:05+0000\n"
+"POT-Creation-Date: 2026-12-20 01:04+0000\n"
 "PO-Revision-Date: 2024-08-03 13:05+0100\n"
 "Last-Translator: Steve Allewell <steve.allewell@gmail.com>\n"
 "Language-Team: British English\n"
@@ -48,6 +48,7 @@ msgstr ""
 
 #: components/BatteryUtils.qml:96
 #, kde-format
+msgctxt "@info battery level %1 is value in percent"
 msgid "%1% Battery"
 msgstr ""
 
@@ -74,12 +75,15 @@ msgid "%1: Unknown"
 msgstr "Unknown"
 
 #: components/ForgetDeviceDialog.qml:39
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Known Devices"
+msgctxt "@title:window dialog title"
 msgid "Forget this Device?"
-msgstr ""
+msgstr "Known Devices"
 
 #: components/ForgetDeviceDialog.qml:40
 #, kde-format
+msgctxt "@info %1 is device name"
 msgid "Are you sure you want to forget \"%1\"?"
 msgstr ""
 

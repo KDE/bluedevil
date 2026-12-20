@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-15 20:09+0000\n"
+"POT-Creation-Date: 2026-12-19 10:35+0000\n"
 "PO-Revision-Date: 2026-01-18 16:03+0100\n"
 "Last-Translator: Łukasz Wojniłowicz <lukasz.wojnilowicz@gmail.com>\n"
 "Language-Team: pl\n"
@@ -81,22 +81,26 @@ msgid "Connect"
 msgstr "Połącz"
 
 #: qml/DeviceItem.qml:75
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Browse Files"
+msgctxt "@action:button browse files on device"
 msgid "Browse Files"
 msgstr "Przeglądaj pliki"
 
-#: qml/DeviceItem.qml:86
-#, kde-format
+#: qml/DeviceItem.qml:85
+#, fuzzy, kde-format
+#| msgid "Send File"
+msgctxt "@action:button send file to device"
 msgid "Send File"
 msgstr "Wyślij plik"
 
-#: qml/DeviceItem.qml:95
+#: qml/DeviceItem.qml:91
 #, kde-format
 msgctxt "@action:button Forget a Bluetooth device"
 msgid "Forget"
 msgstr "Zapomnij"
 
-#: qml/DeviceItem.qml:104
+#: qml/DeviceItem.qml:100
 #, fuzzy, kde-format
 #| msgctxt "@title:column Blocked Bluetooth devices"
 #| msgid "Blocked"
@@ -104,50 +108,62 @@ msgctxt "@action:button Block a Bluetooth device"
 msgid "Block"
 msgstr "Zablokowane"
 
-#: qml/DeviceItem.qml:152
-#, kde-format
+#: qml/DeviceItem.qml:148
+#, fuzzy, kde-format
+#| msgid "Copy"
+msgctxt "@action:inmenu copy text to clipboard"
 msgid "Copy"
 msgstr "Skopiuj"
 
-#: qml/DeviceItem.qml:255
-#, kde-format
+#: qml/DeviceItem.qml:253
+#, fuzzy, kde-format
+#| msgid "Yes"
+msgctxt "@label property is true, e.g. Trusted"
 msgid "Yes"
 msgstr "Tak"
 
-#: qml/DeviceItem.qml:255
-#, kde-format
+#: qml/DeviceItem.qml:253
+#, fuzzy, kde-format
+#| msgid "No"
+msgctxt "@label property is false, e.g. Trusted"
 msgid "No"
 msgstr "Nie"
 
-#: qml/DeviceItem.qml:261
+#: qml/DeviceItem.qml:259
 #, kde-format
 msgctxt "@label %1 is human-readable adapter name, %2 is HCI"
 msgid "%1 (%2)"
 msgstr "%1 (%2)"
 
-#: qml/DeviceItem.qml:269
-#, kde-format
+#: qml/DeviceItem.qml:267
+#, fuzzy, kde-format
+#| msgid "Remote Name"
+msgctxt "@label remote name of device"
 msgid "Remote Name"
 msgstr "Zdalna nazwa"
 
-#: qml/DeviceItem.qml:273
-#, kde-format
+#: qml/DeviceItem.qml:271
+#, fuzzy, kde-format
+#| msgid "Address"
+msgctxt "@label technical bluetooth address"
 msgid "Address"
 msgstr "Adres"
 
-#: qml/DeviceItem.qml:276
-#, kde-format
+#: qml/DeviceItem.qml:274
+#, fuzzy, kde-format
+#| msgid "Paired"
+msgctxt "@label paired state"
 msgid "Paired"
 msgstr "Sparowane"
 
-#: qml/DeviceItem.qml:279
+#: qml/DeviceItem.qml:277
 #, fuzzy, kde-format
 #| msgid "Connection failed"
 msgctxt "@label"
 msgid "Connection policy"
 msgstr "Nie udało się połączyć"
 
-#: qml/DeviceItem.qml:281
+#: qml/DeviceItem.qml:279
 #, fuzzy, kde-format
 #| msgctxt "@title:column Blocked Bluetooth devices"
 #| msgid "Blocked"
@@ -155,169 +171,234 @@ msgctxt "@option:radio"
 msgid "Blocked"
 msgstr "Zablokowane"
 
-#: qml/DeviceItem.qml:283
+#: qml/DeviceItem.qml:281
 #, kde-format
 msgctxt "@option:radio"
 msgid "Can connect automatically"
 msgstr ""
 
-#: qml/DeviceItem.qml:285
+#: qml/DeviceItem.qml:283
 #, kde-format
 msgctxt "@option:radio"
 msgid "Must connect manually"
 msgstr ""
 
-#: qml/DeviceItem.qml:288
-#, kde-format
+#: qml/DeviceItem.qml:286
+#, fuzzy, kde-format
+#| msgid "Adapter"
+msgctxt "@label adapter connected to device"
 msgid "Adapter"
 msgstr "Adapter"
 
-#: qml/DeviceItem.qml:296
-#, kde-format
+#: qml/DeviceItem.qml:294
+#, fuzzy, kde-format
+#| msgid "Connecting"
+msgctxt "@info:status connecting to device"
 msgid "Connecting"
 msgstr "Łączenie"
 
-#: qml/DeviceItem.qml:298
-#, kde-format
+#: qml/DeviceItem.qml:296
+#, fuzzy, kde-format
+#| msgid "Disconnecting"
+msgctxt "@info:status disconnecting from device"
 msgid "Disconnecting"
 msgstr "Rozłączanie"
 
-#: qml/DeviceItem.qml:304
-#, kde-format
+#: qml/DeviceItem.qml:302
+#, fuzzy, kde-format
+#| msgid "Connection failed"
+msgctxt "@info:status connection attempt failed"
 msgid "Connection failed"
 msgstr "Nie udało się połączyć"
 
-#: qml/DeviceItem.qml:314
-#, kde-format
+#: qml/DeviceItem.qml:312
+#, fuzzy, kde-format
+#| msgid "Headset"
+msgctxt "@label bluetooth device type"
 msgid "Headset"
 msgstr "Zestaw słuchawkowy"
 
-#: qml/DeviceItem.qml:320
+#: qml/DeviceItem.qml:315
 #, kde-format
+msgctxt "@label bluetooth device type"
+msgid "Headphones"
+msgstr ""
+
+#: qml/DeviceItem.qml:318
+#, fuzzy, kde-format
+#| msgid "Audio device"
+msgctxt "@label bluetooth device type"
 msgid "Audio device"
 msgstr "Urządzenie dźwiękowe"
 
-#: qml/DeviceItem.qml:324
-#, kde-format
+#: qml/DeviceItem.qml:322
+#, fuzzy, kde-format
+#| msgid "Keyboard"
+msgctxt "@label bluetooth device type"
 msgid "Keyboard"
 msgstr "Klawiatura"
 
-#: qml/DeviceItem.qml:327
-#, kde-format
+#: qml/DeviceItem.qml:325
+#, fuzzy, kde-format
+#| msgid "Mouse"
+msgctxt "@label bluetooth device type"
 msgid "Mouse"
 msgstr "Mysz"
 
-#: qml/DeviceItem.qml:330
+#: qml/DeviceItem.qml:328
 #, kde-format
+msgctxt "@label bluetooth device type"
 msgid "Game controller"
 msgstr ""
 
-#: qml/DeviceItem.qml:333
-#, kde-format
+#: qml/DeviceItem.qml:331
+#, fuzzy, kde-format
+#| msgid "Drawing tablet"
+msgctxt "@label bluetooth device type"
 msgid "Drawing tablet"
 msgstr "Tablet rysunkowy"
 
-#: qml/DeviceItem.qml:337
-#, kde-format
+#: qml/DeviceItem.qml:335
+#, fuzzy, kde-format
+#| msgid "Phone"
+msgctxt "@label bluetooth device type"
 msgid "Phone"
 msgstr "Telefon"
 
-#: qml/DeviceItem.qml:340
-#, kde-format
+#: qml/DeviceItem.qml:338
+#, fuzzy, kde-format
+#| msgid "Camera"
+msgctxt "@label bluetooth device type"
 msgid "Camera"
 msgstr "Aparat"
 
-#: qml/DeviceItem.qml:343
-#, kde-format
+#: qml/DeviceItem.qml:341
+#, fuzzy, kde-format
+#| msgid "Printer"
+msgctxt "@label bluetooth device type"
 msgid "Printer"
 msgstr "Drukarka"
 
-#: qml/DeviceItem.qml:350
-#, kde-format
+#: qml/DeviceItem.qml:348
+#, fuzzy, kde-format
+#| msgid "File transfer"
+msgctxt "@label bluetooth device type/capability"
 msgid "File transfer"
 msgstr "Przeglądanie plików"
 
-#: qml/DeviceItem.qml:353
-#, kde-format
+#: qml/DeviceItem.qml:351
+#, fuzzy, kde-format
+#| msgid "Send file"
+msgctxt "@label bluetooth device type/capability"
 msgid "Send file"
 msgstr "Wysyłanie plików"
 
-#: qml/DeviceItem.qml:356
-#, kde-format
+#: qml/DeviceItem.qml:354
+#, fuzzy, kde-format
+#| msgid "Input"
+msgctxt "@label bluetooth device type/capability"
 msgid "Input"
 msgstr "Sterowanie"
 
-#: qml/DeviceItem.qml:359
-#, kde-format
+#: qml/DeviceItem.qml:357
+#, fuzzy, kde-format
+#| msgid "Audio"
+msgctxt "@label bluetooth device type/capability"
 msgid "Audio"
 msgstr "Dźwięk"
 
-#: qml/DeviceItem.qml:362
-#, kde-format
+#: qml/DeviceItem.qml:360
+#, fuzzy, kde-format
+#| msgid "Network"
+msgctxt "@label bluetooth device type/capability"
 msgid "Network"
 msgstr "Sieć"
 
-#: qml/DeviceItem.qml:367
-#, kde-format
+#: qml/DeviceItem.qml:365
+#, fuzzy, kde-format
+#| msgid "Other device"
+msgctxt "@label bluetooth unknown device type"
 msgid "Other device"
 msgstr "Inne urządzenie"
 
-#: qml/FullRepresentation.qml:81
-#, kde-format
+#: qml/FullRepresentation.qml:82
+#, fuzzy, kde-format
+#| msgid "Enable"
+msgctxt "@action:button enable bluetooth"
 msgid "Enable"
 msgstr "Włącz"
 
-#: qml/FullRepresentation.qml:158
-#, kde-format
+#: qml/FullRepresentation.qml:159
+#, fuzzy, kde-format
+#| msgid "No Bluetooth adapters available"
+msgctxt "@info:status"
 msgid "No Bluetooth adapters available"
 msgstr "Nie wykryto żadnych adapterów Bluetooth"
 
-#: qml/FullRepresentation.qml:160
-#, kde-format
+#: qml/FullRepresentation.qml:161
+#, fuzzy, kde-format
+#| msgid "Bluetooth is disabled"
+msgctxt "@info:status"
 msgid "Bluetooth is disabled"
 msgstr "Bluetooth jest wyłączony"
 
-#: qml/FullRepresentation.qml:162
-#, kde-format
+#: qml/FullRepresentation.qml:163
+#, fuzzy, kde-format
+#| msgid "No devices paired"
+msgctxt "@info:status"
 msgid "No devices paired"
 msgstr "Nie sparowano żadnego urządzenia"
 
-#: qml/main.qml:54
-#, kde-format
+#: qml/main.qml:55
+#, fuzzy, kde-format
+#| msgid "Bluetooth"
+msgctxt "@info:tooltip widget tooltip main"
 msgid "Bluetooth"
 msgstr "Bluetooth"
 
-#: qml/main.qml:58
-#, kde-format
+#: qml/main.qml:59
+#, fuzzy, kde-format
+#| msgid "Bluetooth is disabled; middle-click to enable"
+msgctxt "@info:tooltip widget tooltip sub"
 msgid "Bluetooth is disabled; middle-click to enable"
 msgstr "Bluetooth jest wyłączony; naciśnij środkowym, aby go włączyć"
 
-#: qml/main.qml:62
-#, kde-format
+#: qml/main.qml:63
+#, fuzzy, kde-format
+#| msgid "No adapters available"
+msgctxt "@info:tooltip widget tooltip sub"
 msgid "No adapters available"
 msgstr "Brak adapterów"
 
-#: qml/main.qml:64
-#, kde-format
+#: qml/main.qml:65
+#, fuzzy, kde-format
+#| msgid "Bluetooth is offline"
+msgctxt "@info:tooltip widget tooltip sub"
 msgid "Bluetooth is offline"
 msgstr "Bluetooth jest niedostępny"
 
-#: qml/main.qml:67
-#, kde-format
+#: qml/main.qml:68
+#, fuzzy, kde-format
+#| msgid "Middle-click to disable Bluetooth"
+msgctxt "@info:tooltip widget tooltip sub"
 msgid "Middle-click to disable Bluetooth"
 msgstr "Kliknij środkowym, aby wyłączyć Bluetooth"
 
-#: qml/main.qml:70
-#, kde-format
+#: qml/main.qml:71
+#, fuzzy, kde-format
+#| msgid "No connected devices"
+msgctxt "@info:tooltip widget tooltip sub"
 msgid "No connected devices"
 msgstr "Brak podłączonych urządzeń"
 
-#: qml/main.qml:74
-#, kde-format
+#: qml/main.qml:75
+#, fuzzy, kde-format
+#| msgid "%1 connected"
+msgctxt "@info:tooltip widget tooltip sub %1 is device name"
 msgid "%1 connected"
 msgstr "Podłączony %1"
 
-#: qml/main.qml:80
+#: qml/main.qml:81
 #, kde-format
 msgctxt "Number of connected devices"
 msgid "%1 connected device"
@@ -326,38 +407,38 @@ msgstr[0] "%1 podłączone urządzenie"
 msgstr[1] "%1 podłączone urządzenia"
 msgstr[2] "%1 podłączonych urządzeń"
 
-#: qml/main.qml:111
+#: qml/main.qml:112
 #, kde-format
 msgctxt "@option:check"
 msgid "Enable Bluetooth"
 msgstr "Włącz Bluetooth"
 
-#: qml/main.qml:123
+#: qml/main.qml:122
 #, kde-format
 msgctxt "@action:button"
 msgid "Pair Device…"
 msgstr "Sparuj urządzenie…"
 
-#: qml/main.qml:131
+#: qml/main.qml:130
 #, kde-format
 msgctxt "@item:inmenu"
 msgid "Show badge with number of connected devices"
 msgstr "Pokaż odznakę z liczbą podłączonych urządzeń"
 
-#: qml/main.qml:142
+#: qml/main.qml:139
 #, fuzzy, kde-format
 #| msgid "No connected devices"
 msgctxt "@item:inmenu"
 msgid "Show blocked devices"
 msgstr "Brak podłączonych urządzeń"
 
-#: qml/main.qml:153
+#: qml/main.qml:150
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Configure &Bluetooth…"
 msgstr "Ustawienia &Bluetooth…"
 
-#: qml/Toolbar.qml:74
+#: qml/Toolbar.qml:73
 #, kde-format
 msgctxt "@action:button opens hamburger menu"
 msgid "More actions"

@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-16 01:05+0000\n"
+"POT-Creation-Date: 2026-12-20 01:04+0000\n"
 "PO-Revision-Date: 2026-10-31 22:42+0100\n"
 "Last-Translator: Kristof Kiszel <ulysses@fsf.hu>\n"
 "Language-Team: Hungarian <kde-l10n-hu@kde.org>\n"
@@ -49,6 +49,7 @@ msgstr ""
 
 #: components/BatteryUtils.qml:96
 #, kde-format
+msgctxt "@info battery level %1 is value in percent"
 msgid "%1% Battery"
 msgstr ""
 
@@ -75,12 +76,16 @@ msgid "%1: Unknown"
 msgstr "Ismeretlen"
 
 #: components/ForgetDeviceDialog.qml:39
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Forget this Device?"
+msgctxt "@title:window dialog title"
 msgid "Forget this Device?"
 msgstr "Eszköz elfelejtése?"
 
 #: components/ForgetDeviceDialog.qml:40
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Are you sure you want to forget \"%1\"?"
+msgctxt "@info %1 is device name"
 msgid "Are you sure you want to forget \"%1\"?"
 msgstr "Biztosan el szeretni felejteni ezt: „%1”?"
 

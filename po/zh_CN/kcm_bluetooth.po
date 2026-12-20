@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdeorg\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-14 01:09+0000\n"
+"POT-Creation-Date: 2026-12-20 01:04+0000\n"
 "PO-Revision-Date: 2024-04-22 15:58\n"
 "Last-Translator: \n"
 "Language-Team: Chinese Simplified\n"
@@ -341,65 +341,83 @@ msgid "Select folder"
 msgstr "选择目录"
 
 #: ui/main.qml:34
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Pair Device…"
+msgctxt "@action:button"
 msgid "Pair Device…"
 msgstr "配对设备…"
 
 #: ui/main.qml:41
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Configure…"
+msgctxt "@action:button"
 msgid "Configure…"
 msgstr "配置…"
 
 #: ui/main.qml:48
-#, kde-format
-msgctxt "@action: button as in, 'enable Bluetooth'"
+#, fuzzy, kde-format
+#| msgctxt "@action: button as in, 'enable Bluetooth'"
+#| msgid "Enabled"
+msgctxt "@option:check switch, as in, 'enable Bluetooth'"
 msgid "Enabled"
 msgstr "已启用"
 
-#: ui/main.qml:126 ui/main_mediacenter.qml:61
-#, kde-format
+#: ui/main.qml:124
+#, fuzzy, kde-format
+#| msgid "No Bluetooth adapters found"
+msgctxt "@info:status"
 msgid "No Bluetooth adapters found"
 msgstr "没有找到蓝牙适配器"
 
-#: ui/main.qml:127 ui/main_mediacenter.qml:62
-#, kde-format
+#: ui/main.qml:125
+#, fuzzy, kde-format
+#| msgid "Connect an external Bluetooth adapter"
+msgctxt "@info:usagetip"
 msgid "Connect an external Bluetooth adapter"
 msgstr "连接外置蓝牙适配器"
 
-#: ui/main.qml:136
-#, kde-format
+#: ui/main.qml:134
+#, fuzzy, kde-format
+#| msgid "Bluetooth is disabled"
+msgctxt "@info:status"
 msgid "Bluetooth is disabled"
 msgstr "蓝牙已禁用"
 
-#: ui/main.qml:142
-#, kde-format
+#: ui/main.qml:140
+#, fuzzy, kde-format
+#| msgid "Enable"
+msgctxt "@action:button helpfulAction enable bluetooth"
 msgid "Enable"
 msgstr "启用"
 
-#: ui/main.qml:152
-#, kde-format
+#: ui/main.qml:150
+#, fuzzy, kde-format
+#| msgid "No devices paired"
+msgctxt "@info:status"
 msgid "No devices paired"
 msgstr "没有已配对的设备"
 
-#: ui/main.qml:153
-#, kde-kuit-format
-msgctxt "@info"
+#: ui/main.qml:151
+#, fuzzy, kde-kuit-format
+#| msgctxt "@info"
+#| msgid "Click <interface>Pair Device…</interface> to pair some"
+msgctxt "@info:usagetip"
 msgid "Click <interface>Pair Device…</interface> to pair some"
 msgstr "点击 <interface>配对设备…</interface> 进行配对"
 
-#: ui/main.qml:206
+#: ui/main.qml:204
 #, kde-format
 msgctxt "@action:button"
 msgid "Unblock"
 msgstr "取消屏蔽"
 
-#: ui/main.qml:208
+#: ui/main.qml:206
 #, kde-format
 msgctxt "@action:button"
 msgid "Disconnect"
 msgstr "断开连接"
 
-#: ui/main.qml:210
+#: ui/main.qml:208
 #, kde-format
 msgctxt "@action:button"
 msgid "Connect"
@@ -409,6 +427,16 @@ msgstr "连接"
 #, kde-format
 msgid "Bluetooth"
 msgstr "蓝牙"
+
+#: ui/main_mediacenter.qml:61
+#, kde-format
+msgid "No Bluetooth adapters found"
+msgstr "没有找到蓝牙适配器"
+
+#: ui/main_mediacenter.qml:62
+#, kde-format
+msgid "Connect an external Bluetooth adapter"
+msgstr "连接外置蓝牙适配器"
 
 #: ui/main_mediacenter.qml:74
 #, kde-format

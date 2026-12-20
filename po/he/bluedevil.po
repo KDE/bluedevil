@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: bluedevil\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-16 01:05+0000\n"
+"POT-Creation-Date: 2026-12-20 01:04+0000\n"
 "PO-Revision-Date: 2026-11-26 08:29+0200\n"
 "Last-Translator: Yaron Shahrabani <sh.yaron@gmail.com>\n"
 "Language-Team: Hebrew <kde-l10n-he@kde.org>\n"
@@ -49,7 +49,9 @@ msgid "Case"
 msgstr "נרתיק"
 
 #: components/BatteryUtils.qml:96
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "%1% Battery"
+msgctxt "@info battery level %1 is value in percent"
 msgid "%1% Battery"
 msgstr "%1% סוללה"
 
@@ -74,12 +76,16 @@ msgid "%1: Unknown"
 msgstr "%1: לא ידוע"
 
 #: components/ForgetDeviceDialog.qml:39
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Forget this Device?"
+msgctxt "@title:window dialog title"
 msgid "Forget this Device?"
 msgstr "לשכוח את ההתקן הזה?"
 
 #: components/ForgetDeviceDialog.qml:40
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Are you sure you want to forget \"%1\"?"
+msgctxt "@info %1 is device name"
 msgid "Are you sure you want to forget \"%1\"?"
 msgstr "לשכוח את „%1”?"
 

@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-16 01:05+0000\n"
+"POT-Creation-Date: 2026-12-20 01:04+0000\n"
 "PO-Revision-Date: 2026-12-02 17:43+0900\n"
 "Last-Translator: Kisaragi Hiu <mail@kisaragi-hiu.com>\n"
 "Language-Team: Traditional Chinese <zh-l10n@lists.slat.org>\n"
@@ -50,7 +50,9 @@ msgid "Case"
 msgstr "充電盒"
 
 #: components/BatteryUtils.qml:96
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "%1% Battery"
+msgctxt "@info battery level %1 is value in percent"
 msgid "%1% Battery"
 msgstr "電量 %1%"
 
@@ -75,12 +77,16 @@ msgid "%1: Unknown"
 msgstr "%1：未知"
 
 #: components/ForgetDeviceDialog.qml:39
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Forget this Device?"
+msgctxt "@title:window dialog title"
 msgid "Forget this Device?"
 msgstr "要忘掉這台裝置嗎？"
 
 #: components/ForgetDeviceDialog.qml:40
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Are you sure you want to forget \"%1\"?"
+msgctxt "@info %1 is device name"
 msgid "Are you sure you want to forget \"%1\"?"
 msgstr "您確定要忘掉裝置「%1」嗎？"
 

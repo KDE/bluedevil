@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: bluedevil\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-16 01:05+0000\n"
+"POT-Creation-Date: 2026-12-20 01:04+0000\n"
 "PO-Revision-Date: 2019-12-12 22:59+0000\n"
 "Last-Translator: Vivek KJ Pazhedath <vivekkj2004@gmail.com>\n"
 "Language-Team: Swathanthra|സ്വതന്ത്ര Malayalam|മലയാളം Computing|കമ്പ്യൂട്ടിങ്ങ് <smc."
@@ -48,6 +48,7 @@ msgstr ""
 
 #: components/BatteryUtils.qml:96
 #, kde-format
+msgctxt "@info battery level %1 is value in percent"
 msgid "%1% Battery"
 msgstr ""
 
@@ -74,12 +75,15 @@ msgid "%1: Unknown"
 msgstr "അജ്ഞാതം"
 
 #: components/ForgetDeviceDialog.qml:39
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Remove device"
+msgctxt "@title:window dialog title"
 msgid "Forget this Device?"
-msgstr ""
+msgstr "ഉപകരണം നീക്കംചെയ്യുക"
 
 #: components/ForgetDeviceDialog.qml:40
 #, kde-format
+msgctxt "@info %1 is device name"
 msgid "Are you sure you want to forget \"%1\"?"
 msgstr ""
 

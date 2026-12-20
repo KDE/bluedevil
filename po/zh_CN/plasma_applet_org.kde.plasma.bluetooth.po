@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdeorg\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-15 20:09+0000\n"
+"POT-Creation-Date: 2026-12-19 10:35+0000\n"
 "PO-Revision-Date: 2024-04-22 15:58\n"
 "Last-Translator: \n"
 "Language-Team: Chinese Simplified\n"
@@ -79,275 +79,357 @@ msgid "Connect"
 msgstr "连接"
 
 #: qml/DeviceItem.qml:75
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Browse Files"
+msgctxt "@action:button browse files on device"
 msgid "Browse Files"
 msgstr "浏览文件"
 
-#: qml/DeviceItem.qml:86
-#, kde-format
+#: qml/DeviceItem.qml:85
+#, fuzzy, kde-format
+#| msgid "Send File"
+msgctxt "@action:button send file to device"
 msgid "Send File"
 msgstr "发送文件"
 
-#: qml/DeviceItem.qml:95
+#: qml/DeviceItem.qml:91
 #, kde-format
 msgctxt "@action:button Forget a Bluetooth device"
 msgid "Forget"
 msgstr "忘记"
 
-#: qml/DeviceItem.qml:104
+#: qml/DeviceItem.qml:100
 #, kde-format
 msgctxt "@action:button Block a Bluetooth device"
 msgid "Block"
 msgstr "屏蔽"
 
-#: qml/DeviceItem.qml:152
-#, kde-format
+#: qml/DeviceItem.qml:148
+#, fuzzy, kde-format
+#| msgid "Copy"
+msgctxt "@action:inmenu copy text to clipboard"
 msgid "Copy"
 msgstr "复制"
 
-#: qml/DeviceItem.qml:255
-#, kde-format
+#: qml/DeviceItem.qml:253
+#, fuzzy, kde-format
+#| msgid "Yes"
+msgctxt "@label property is true, e.g. Trusted"
 msgid "Yes"
 msgstr "是"
 
-#: qml/DeviceItem.qml:255
-#, kde-format
+#: qml/DeviceItem.qml:253
+#, fuzzy, kde-format
+#| msgid "No"
+msgctxt "@label property is false, e.g. Trusted"
 msgid "No"
 msgstr "否"
 
-#: qml/DeviceItem.qml:261
+#: qml/DeviceItem.qml:259
 #, kde-format
 msgctxt "@label %1 is human-readable adapter name, %2 is HCI"
 msgid "%1 (%2)"
 msgstr "%1 (%2)"
 
-#: qml/DeviceItem.qml:269
-#, kde-format
+#: qml/DeviceItem.qml:267
+#, fuzzy, kde-format
+#| msgid "Remote Name"
+msgctxt "@label remote name of device"
 msgid "Remote Name"
 msgstr "远程名称"
 
-#: qml/DeviceItem.qml:273
-#, kde-format
+#: qml/DeviceItem.qml:271
+#, fuzzy, kde-format
+#| msgid "Address"
+msgctxt "@label technical bluetooth address"
 msgid "Address"
 msgstr "地址"
 
-#: qml/DeviceItem.qml:276
-#, kde-format
+#: qml/DeviceItem.qml:274
+#, fuzzy, kde-format
+#| msgid "Paired"
+msgctxt "@label paired state"
 msgid "Paired"
 msgstr "已配对"
 
-#: qml/DeviceItem.qml:279
+#: qml/DeviceItem.qml:277
 #, kde-format
 msgctxt "@label"
 msgid "Connection policy"
 msgstr "连接策略"
 
-#: qml/DeviceItem.qml:281
+#: qml/DeviceItem.qml:279
 #, kde-format
 msgctxt "@option:radio"
 msgid "Blocked"
 msgstr "已屏蔽"
 
-#: qml/DeviceItem.qml:283
+#: qml/DeviceItem.qml:281
 #, kde-format
 msgctxt "@option:radio"
 msgid "Can connect automatically"
 msgstr "可自动连接"
 
-#: qml/DeviceItem.qml:285
+#: qml/DeviceItem.qml:283
 #, kde-format
 msgctxt "@option:radio"
 msgid "Must connect manually"
 msgstr "必须手动连接"
 
-#: qml/DeviceItem.qml:288
-#, kde-format
+#: qml/DeviceItem.qml:286
+#, fuzzy, kde-format
+#| msgid "Adapter"
+msgctxt "@label adapter connected to device"
 msgid "Adapter"
 msgstr "适配器"
 
-#: qml/DeviceItem.qml:296
-#, kde-format
+#: qml/DeviceItem.qml:294
+#, fuzzy, kde-format
+#| msgid "Connecting"
+msgctxt "@info:status connecting to device"
 msgid "Connecting"
 msgstr "正在连接"
 
-#: qml/DeviceItem.qml:298
-#, kde-format
+#: qml/DeviceItem.qml:296
+#, fuzzy, kde-format
+#| msgid "Disconnecting"
+msgctxt "@info:status disconnecting from device"
 msgid "Disconnecting"
 msgstr "正在断开连接"
 
-#: qml/DeviceItem.qml:304
-#, kde-format
+#: qml/DeviceItem.qml:302
+#, fuzzy, kde-format
+#| msgid "Connection failed"
+msgctxt "@info:status connection attempt failed"
 msgid "Connection failed"
 msgstr "连接失败"
 
-#: qml/DeviceItem.qml:314
-#, kde-format
+#: qml/DeviceItem.qml:312
+#, fuzzy, kde-format
+#| msgid "Headset"
+msgctxt "@label bluetooth device type"
 msgid "Headset"
 msgstr "耳麦"
 
-#: qml/DeviceItem.qml:320
+#: qml/DeviceItem.qml:315
 #, kde-format
+msgctxt "@label bluetooth device type"
+msgid "Headphones"
+msgstr ""
+
+#: qml/DeviceItem.qml:318
+#, fuzzy, kde-format
+#| msgid "Audio device"
+msgctxt "@label bluetooth device type"
 msgid "Audio device"
 msgstr "音频设备"
 
-#: qml/DeviceItem.qml:324
-#, kde-format
+#: qml/DeviceItem.qml:322
+#, fuzzy, kde-format
+#| msgid "Keyboard"
+msgctxt "@label bluetooth device type"
 msgid "Keyboard"
 msgstr "键盘"
 
-#: qml/DeviceItem.qml:327
-#, kde-format
+#: qml/DeviceItem.qml:325
+#, fuzzy, kde-format
+#| msgid "Mouse"
+msgctxt "@label bluetooth device type"
 msgid "Mouse"
 msgstr "鼠标"
 
-#: qml/DeviceItem.qml:330
-#, kde-format
+#: qml/DeviceItem.qml:328
+#, fuzzy, kde-format
+#| msgid "Game controller"
+msgctxt "@label bluetooth device type"
 msgid "Game controller"
 msgstr "游戏控制器"
 
-#: qml/DeviceItem.qml:333
-#, kde-format
+#: qml/DeviceItem.qml:331
+#, fuzzy, kde-format
+#| msgid "Drawing tablet"
+msgctxt "@label bluetooth device type"
 msgid "Drawing tablet"
 msgstr "数位板"
 
-#: qml/DeviceItem.qml:337
-#, kde-format
+#: qml/DeviceItem.qml:335
+#, fuzzy, kde-format
+#| msgid "Phone"
+msgctxt "@label bluetooth device type"
 msgid "Phone"
 msgstr "电话"
 
-#: qml/DeviceItem.qml:340
-#, kde-format
+#: qml/DeviceItem.qml:338
+#, fuzzy, kde-format
+#| msgid "Camera"
+msgctxt "@label bluetooth device type"
 msgid "Camera"
 msgstr "摄像头"
 
-#: qml/DeviceItem.qml:343
-#, kde-format
+#: qml/DeviceItem.qml:341
+#, fuzzy, kde-format
+#| msgid "Printer"
+msgctxt "@label bluetooth device type"
 msgid "Printer"
 msgstr "打印机"
 
-#: qml/DeviceItem.qml:350
-#, kde-format
+#: qml/DeviceItem.qml:348
+#, fuzzy, kde-format
+#| msgid "File transfer"
+msgctxt "@label bluetooth device type/capability"
 msgid "File transfer"
 msgstr "文件传输"
 
-#: qml/DeviceItem.qml:353
-#, kde-format
+#: qml/DeviceItem.qml:351
+#, fuzzy, kde-format
+#| msgid "Send file"
+msgctxt "@label bluetooth device type/capability"
 msgid "Send file"
 msgstr "发送文件"
 
-#: qml/DeviceItem.qml:356
-#, kde-format
+#: qml/DeviceItem.qml:354
+#, fuzzy, kde-format
+#| msgid "Input"
+msgctxt "@label bluetooth device type/capability"
 msgid "Input"
 msgstr "输入"
 
-#: qml/DeviceItem.qml:359
-#, kde-format
+#: qml/DeviceItem.qml:357
+#, fuzzy, kde-format
+#| msgid "Audio"
+msgctxt "@label bluetooth device type/capability"
 msgid "Audio"
 msgstr "音频"
 
-#: qml/DeviceItem.qml:362
-#, kde-format
+#: qml/DeviceItem.qml:360
+#, fuzzy, kde-format
+#| msgid "Network"
+msgctxt "@label bluetooth device type/capability"
 msgid "Network"
 msgstr "网络"
 
-#: qml/DeviceItem.qml:367
-#, kde-format
+#: qml/DeviceItem.qml:365
+#, fuzzy, kde-format
+#| msgid "Other device"
+msgctxt "@label bluetooth unknown device type"
 msgid "Other device"
 msgstr "其他设备"
 
-#: qml/FullRepresentation.qml:81
-#, kde-format
+#: qml/FullRepresentation.qml:82
+#, fuzzy, kde-format
+#| msgid "Enable"
+msgctxt "@action:button enable bluetooth"
 msgid "Enable"
 msgstr "启用"
 
-#: qml/FullRepresentation.qml:158
-#, kde-format
+#: qml/FullRepresentation.qml:159
+#, fuzzy, kde-format
+#| msgid "No Bluetooth adapters available"
+msgctxt "@info:status"
 msgid "No Bluetooth adapters available"
 msgstr "没有可用的蓝牙适配器"
 
-#: qml/FullRepresentation.qml:160
-#, kde-format
+#: qml/FullRepresentation.qml:161
+#, fuzzy, kde-format
+#| msgid "Bluetooth is disabled"
+msgctxt "@info:status"
 msgid "Bluetooth is disabled"
 msgstr "蓝牙已禁用"
 
-#: qml/FullRepresentation.qml:162
-#, kde-format
+#: qml/FullRepresentation.qml:163
+#, fuzzy, kde-format
+#| msgid "No devices paired"
+msgctxt "@info:status"
 msgid "No devices paired"
 msgstr "没有已配对的设备"
 
-#: qml/main.qml:54
-#, kde-format
+#: qml/main.qml:55
+#, fuzzy, kde-format
+#| msgid "Bluetooth"
+msgctxt "@info:tooltip widget tooltip main"
 msgid "Bluetooth"
 msgstr "蓝牙"
 
-#: qml/main.qml:58
-#, kde-format
+#: qml/main.qml:59
+#, fuzzy, kde-format
+#| msgid "Bluetooth is disabled; middle-click to enable"
+msgctxt "@info:tooltip widget tooltip sub"
 msgid "Bluetooth is disabled; middle-click to enable"
 msgstr "蓝牙已禁用；中键点击以启用"
 
-#: qml/main.qml:62
-#, kde-format
+#: qml/main.qml:63
+#, fuzzy, kde-format
+#| msgid "No adapters available"
+msgctxt "@info:tooltip widget tooltip sub"
 msgid "No adapters available"
 msgstr "没有可用的适配器"
 
-#: qml/main.qml:64
-#, kde-format
+#: qml/main.qml:65
+#, fuzzy, kde-format
+#| msgid "Bluetooth is offline"
+msgctxt "@info:tooltip widget tooltip sub"
 msgid "Bluetooth is offline"
 msgstr "蓝牙离线"
 
-#: qml/main.qml:67
-#, kde-format
+#: qml/main.qml:68
+#, fuzzy, kde-format
+#| msgid "Middle-click to disable Bluetooth"
+msgctxt "@info:tooltip widget tooltip sub"
 msgid "Middle-click to disable Bluetooth"
 msgstr "中键点击禁用蓝牙"
 
-#: qml/main.qml:70
-#, kde-format
+#: qml/main.qml:71
+#, fuzzy, kde-format
+#| msgid "No connected devices"
+msgctxt "@info:tooltip widget tooltip sub"
 msgid "No connected devices"
 msgstr "尚未连接任何设备"
 
-#: qml/main.qml:74
-#, kde-format
+#: qml/main.qml:75
+#, fuzzy, kde-format
+#| msgid "%1 connected"
+msgctxt "@info:tooltip widget tooltip sub %1 is device name"
 msgid "%1 connected"
 msgstr "%1 已连接"
 
-#: qml/main.qml:80
+#: qml/main.qml:81
 #, kde-format
 msgctxt "Number of connected devices"
 msgid "%1 connected device"
 msgid_plural "%1 connected devices"
 msgstr[0] "%1 个已连接设备"
 
-#: qml/main.qml:111
+#: qml/main.qml:112
 #, kde-format
 msgctxt "@option:check"
 msgid "Enable Bluetooth"
 msgstr "启用蓝牙"
 
-#: qml/main.qml:123
+#: qml/main.qml:122
 #, kde-format
 msgctxt "@action:button"
 msgid "Pair Device…"
 msgstr "配对设备…"
 
-#: qml/main.qml:131
+#: qml/main.qml:130
 #, kde-format
 msgctxt "@item:inmenu"
 msgid "Show badge with number of connected devices"
 msgstr "显示已连接设备数的角标"
 
-#: qml/main.qml:142
+#: qml/main.qml:139
 #, kde-format
 msgctxt "@item:inmenu"
 msgid "Show blocked devices"
 msgstr "显示已屏蔽的设备"
 
-#: qml/main.qml:153
+#: qml/main.qml:150
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Configure &Bluetooth…"
 msgstr "配置蓝牙(&B)…"
 
-#: qml/Toolbar.qml:74
+#: qml/Toolbar.qml:73
 #, kde-format
 msgctxt "@action:button opens hamburger menu"
 msgid "More actions"

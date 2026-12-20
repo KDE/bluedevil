@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: bluedevil\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-14 01:09+0000\n"
+"POT-Creation-Date: 2026-12-20 01:04+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: Irish Gaelic <kde-i18n-doc@kde.org>\n"
@@ -342,64 +342,71 @@ msgstr ""
 
 #: ui/main.qml:34
 #, kde-format
+msgctxt "@action:button"
 msgid "Pair Device…"
 msgstr ""
 
 #: ui/main.qml:41
 #, kde-format
+msgctxt "@action:button"
 msgid "Configure…"
 msgstr ""
 
 #: ui/main.qml:48
 #, kde-format
-msgctxt "@action: button as in, 'enable Bluetooth'"
+msgctxt "@option:check switch, as in, 'enable Bluetooth'"
 msgid "Enabled"
 msgstr ""
 
-#: ui/main.qml:126 ui/main_mediacenter.qml:61
+#: ui/main.qml:124
 #, kde-format
+msgctxt "@info:status"
 msgid "No Bluetooth adapters found"
 msgstr ""
 
-#: ui/main.qml:127 ui/main_mediacenter.qml:62
+#: ui/main.qml:125
 #, kde-format
+msgctxt "@info:usagetip"
 msgid "Connect an external Bluetooth adapter"
 msgstr ""
 
-#: ui/main.qml:136
+#: ui/main.qml:134
 #, kde-format
+msgctxt "@info:status"
 msgid "Bluetooth is disabled"
 msgstr ""
 
-#: ui/main.qml:142
+#: ui/main.qml:140
 #, kde-format
+msgctxt "@action:button helpfulAction enable bluetooth"
 msgid "Enable"
 msgstr ""
 
-#: ui/main.qml:152
+#: ui/main.qml:150
 #, kde-format
+msgctxt "@info:status"
 msgid "No devices paired"
 msgstr ""
 
-#: ui/main.qml:153
+#: ui/main.qml:151
 #, kde-kuit-format
-msgctxt "@info"
+msgctxt "@info:usagetip"
 msgid "Click <interface>Pair Device…</interface> to pair some"
 msgstr ""
 
-#: ui/main.qml:206
+#: ui/main.qml:204
 #, kde-format
 msgctxt "@action:button"
 msgid "Unblock"
 msgstr ""
 
-#: ui/main.qml:208
+#: ui/main.qml:206
 #, kde-format
 msgctxt "@action:button"
 msgid "Disconnect"
 msgstr ""
 
-#: ui/main.qml:210
+#: ui/main.qml:208
 #, kde-format
 msgctxt "@action:button"
 msgid "Connect"
@@ -408,6 +415,16 @@ msgstr ""
 #: ui/main_mediacenter.qml:20
 #, kde-format
 msgid "Bluetooth"
+msgstr ""
+
+#: ui/main_mediacenter.qml:61
+#, kde-format
+msgid "No Bluetooth adapters found"
+msgstr ""
+
+#: ui/main_mediacenter.qml:62
+#, kde-format
+msgid "Connect an external Bluetooth adapter"
 msgstr ""
 
 #: ui/main_mediacenter.qml:74

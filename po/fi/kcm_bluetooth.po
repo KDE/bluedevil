@@ -12,7 +12,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: bluedevil\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-14 01:09+0000\n"
+"POT-Creation-Date: 2026-12-20 01:04+0000\n"
 "PO-Revision-Date: 2026-11-05 10:27+0200\n"
 "Last-Translator: Tommi Nieminen <translator@legisign.org>\n"
 "Language-Team: Finnish <kde-i18n-doc@kde.org>\n"
@@ -374,68 +374,86 @@ msgid "Select folder"
 msgstr "Valitse kansio"
 
 #: ui/main.qml:34
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Pair Device…"
+msgctxt "@action:button"
 msgid "Pair Device…"
 msgstr "Kytke laite pariksi…"
 
 #: ui/main.qml:41
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Configure…"
+msgctxt "@action:button"
 msgid "Configure…"
 msgstr "Asetukset…"
 
 #: ui/main.qml:48
-#, kde-format
-msgctxt "@action: button as in, 'enable Bluetooth'"
+#, fuzzy, kde-format
+#| msgctxt "@action: button as in, 'enable Bluetooth'"
+#| msgid "Enabled"
+msgctxt "@option:check switch, as in, 'enable Bluetooth'"
 msgid "Enabled"
 msgstr "Käytössä"
 
-#: ui/main.qml:126 ui/main_mediacenter.qml:61
-#, kde-format
+#: ui/main.qml:124
+#, fuzzy, kde-format
+#| msgid "No Bluetooth adapters found"
+msgctxt "@info:status"
 msgid "No Bluetooth adapters found"
 msgstr "Bluetooth-sovittimia ei löytynyt"
 
-#: ui/main.qml:127 ui/main_mediacenter.qml:62
-#, kde-format
+#: ui/main.qml:125
+#, fuzzy, kde-format
+#| msgid "Connect an external Bluetooth adapter"
+msgctxt "@info:usagetip"
 msgid "Connect an external Bluetooth adapter"
 msgstr "Yhdistä ulkoiseen Bluetooth-sovittimeen"
 
-#: ui/main.qml:136
-#, kde-format
+#: ui/main.qml:134
+#, fuzzy, kde-format
+#| msgid "Bluetooth is disabled"
+msgctxt "@info:status"
 msgid "Bluetooth is disabled"
 msgstr "Bluetooth ei ole käytössä"
 
-#: ui/main.qml:142
-#, kde-format
+#: ui/main.qml:140
+#, fuzzy, kde-format
+#| msgid "Enable"
+msgctxt "@action:button helpfulAction enable bluetooth"
 msgid "Enable"
 msgstr "Käytä"
 
-#: ui/main.qml:152
-#, kde-format
+#: ui/main.qml:150
+#, fuzzy, kde-format
+#| msgid "No devices paired"
+msgctxt "@info:status"
 msgid "No devices paired"
 msgstr "Ei paritettuja laitteita"
 
-#: ui/main.qml:153
-#, kde-kuit-format
-msgctxt "@info"
+#: ui/main.qml:151
+#, fuzzy, kde-kuit-format
+#| msgctxt "@info"
+#| msgid "Click <interface>Pair Device…</interface> to pair some"
+msgctxt "@info:usagetip"
 msgid "Click <interface>Pair Device…</interface> to pair some"
 msgstr ""
 "Aloita laitteiden paritus napsauttamalla <interface>Kytke laite pariksi…</"
 "interface>"
 
-#: ui/main.qml:206
+#: ui/main.qml:204
 #, kde-format
 msgctxt "@action:button"
 msgid "Unblock"
 msgstr ""
 
-#: ui/main.qml:208
+#: ui/main.qml:206
 #, fuzzy, kde-format
 #| msgid "Disconnect"
 msgctxt "@action:button"
 msgid "Disconnect"
 msgstr "Katkaise yhteys"
 
-#: ui/main.qml:210
+#: ui/main.qml:208
 #, fuzzy, kde-format
 #| msgid "Connect"
 msgctxt "@action:button"
@@ -446,6 +464,16 @@ msgstr "Yhdistä"
 #, kde-format
 msgid "Bluetooth"
 msgstr "Bluetooth"
+
+#: ui/main_mediacenter.qml:61
+#, kde-format
+msgid "No Bluetooth adapters found"
+msgstr "Bluetooth-sovittimia ei löytynyt"
+
+#: ui/main_mediacenter.qml:62
+#, kde-format
+msgid "Connect an external Bluetooth adapter"
+msgstr "Yhdistä ulkoiseen Bluetooth-sovittimeen"
 
 #: ui/main_mediacenter.qml:74
 #, kde-format
