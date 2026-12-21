@@ -68,6 +68,7 @@ Notes:
     <comment xml:lang="tr">Aygıt</comment>
     <comment xml:lang="ug">ئۈسكۈنە</comment>
     <comment xml:lang="uk">Пристрій</comment>
+    <comment xml:lang="uz">Qurilma</comment>
     <comment xml:lang="zh_CN">设备</comment>
     <comment xml:lang="zh_TW">裝置</comment>
   </mime-type>
@@ -126,6 +127,7 @@ Notes:
     <comment xml:lang="tr">Hizmet</comment>
     <comment xml:lang="ug">مۇلازىمەت</comment>
     <comment xml:lang="uk">Служба</comment>
+    <comment xml:lang="uz">Xizmat</comment>
     <comment xml:lang="zh_CN">服务</comment>
     <comment xml:lang="zh_TW">服務</comment>
   </mime-type>
@@ -182,6 +184,7 @@ Notes:
     <comment xml:lang="tr">Hizmet</comment>
     <comment xml:lang="ug">مۇلازىمەت</comment>
     <comment xml:lang="uk">Служба</comment>
+    <comment xml:lang="uz">Xizmat</comment>
     <comment xml:lang="zh_CN">服务</comment>
     <comment xml:lang="zh_TW">服務</comment>
   </mime-type>
