@@ -47,8 +47,7 @@ msgid "Case"
 msgstr "Ğilof"
 
 #: components/BatteryUtils.qml:96
-#, fuzzy, kde-format
-#| msgid "%1% Battery"
+#, kde-format
 msgctxt "@info battery level %1 is value in percent"
 msgid "%1% Battery"
 msgstr "%1% batareya"
@@ -74,15 +73,13 @@ msgid "%1: Unknown"
 msgstr "%1: Nomaʼlum"
 
 #: components/ForgetDeviceDialog.qml:39
-#, fuzzy, kde-format
-#| msgid "Forget this Device?"
+#, kde-format
 msgctxt "@title:window dialog title"
 msgid "Forget this Device?"
 msgstr "Uşbu qurilma unutilsinmi?"
 
 #: components/ForgetDeviceDialog.qml:40
-#, fuzzy, kde-format
-#| msgid "Are you sure you want to forget \"%1\"?"
+#, kde-format
 msgctxt "@info %1 is device name"
 msgid "Are you sure you want to forget \"%1\"?"
 msgstr "Haqiqatan ham “%1” ni unutmoqçimisiz?"

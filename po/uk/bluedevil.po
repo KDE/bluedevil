@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: bluedevil\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-20 01:04+0000\n"
-"PO-Revision-Date: 2026-11-25 13:49+0200\n"
+"PO-Revision-Date: 2026-12-20 11:16+0200\n"
 "Last-Translator: Yuri Chornoivan <yurchor@ukr.net>\n"
 "Language-Team: Ukrainian <trans-uk@lists.fedoraproject.org>\n"
 "Language: uk\n"
@@ -50,8 +50,7 @@ msgid "Case"
 msgstr "Футляр"
 
 #: components/BatteryUtils.qml:96
-#, fuzzy, kde-format
-#| msgid "%1% Battery"
+#, kde-format
 msgctxt "@info battery level %1 is value in percent"
 msgid "%1% Battery"
 msgstr "%1% акумулятора"
@@ -77,15 +76,13 @@ msgid "%1: Unknown"
 msgstr "%1: невідомий"
 
 #: components/ForgetDeviceDialog.qml:39
-#, fuzzy, kde-format
-#| msgid "Forget this Device?"
+#, kde-format
 msgctxt "@title:window dialog title"
 msgid "Forget this Device?"
 msgstr "Забути про цей пристрій?"
 
 #: components/ForgetDeviceDialog.qml:40
-#, fuzzy, kde-format
-#| msgid "Are you sure you want to forget \"%1\"?"
+#, kde-format
 msgctxt "@info %1 is device name"
 msgid "Are you sure you want to forget \"%1\"?"
 msgstr "Ви справді хочете, щоб система забула про «%1»?"

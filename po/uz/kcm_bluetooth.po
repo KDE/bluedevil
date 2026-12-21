@@ -341,66 +341,55 @@ msgid "Select folder"
 msgstr "Jildni tanlaş"
 
 #: ui/main.qml:34
-#, fuzzy, kde-format
-#| msgid "Pair Device…"
+#, kde-format
 msgctxt "@action:button"
 msgid "Pair Device…"
 msgstr "Qurilmani juftlaş…"
 
 #: ui/main.qml:41
-#, fuzzy, kde-format
-#| msgid "Configure…"
+#, kde-format
 msgctxt "@action:button"
 msgid "Configure…"
 msgstr "Sozlaş…"
 
 #: ui/main.qml:48
-#, fuzzy, kde-format
-#| msgctxt "@action: button as in, 'enable Bluetooth'"
-#| msgid "Enabled"
+#, kde-format
 msgctxt "@option:check switch, as in, 'enable Bluetooth'"
 msgid "Enabled"
 msgstr "Yoqilgan"
 
 #: ui/main.qml:124
-#, fuzzy, kde-format
-#| msgid "No Bluetooth adapters found"
+#, kde-format
 msgctxt "@info:status"
 msgid "No Bluetooth adapters found"
 msgstr "Bluetooth adapterlari topilmadi"
 
 #: ui/main.qml:125
-#, fuzzy, kde-format
-#| msgid "Connect an external Bluetooth adapter"
+#, kde-format
 msgctxt "@info:usagetip"
 msgid "Connect an external Bluetooth adapter"
 msgstr "Taşqi Bluetooth adapterni ulang"
 
 #: ui/main.qml:134
-#, fuzzy, kde-format
-#| msgid "Bluetooth is disabled"
+#, kde-format
 msgctxt "@info:status"
 msgid "Bluetooth is disabled"
 msgstr "Bluetooth öçirilgan"
 
 #: ui/main.qml:140
-#, fuzzy, kde-format
-#| msgid "Enable"
+#, kde-format
 msgctxt "@action:button helpfulAction enable bluetooth"
 msgid "Enable"
 msgstr "Yoqiş"
 
 #: ui/main.qml:150
-#, fuzzy, kde-format
-#| msgid "No devices paired"
+#, kde-format
 msgctxt "@info:status"
 msgid "No devices paired"
 msgstr "Juftlangan qurilmalar yöq"
 
 #: ui/main.qml:151
-#, fuzzy, kde-kuit-format
-#| msgctxt "@info"
-#| msgid "Click <interface>Pair Device…</interface> to pair some"
+#, kde-kuit-format
 msgctxt "@info:usagetip"
 msgid "Click <interface>Pair Device…</interface> to pair some"
 msgstr ""

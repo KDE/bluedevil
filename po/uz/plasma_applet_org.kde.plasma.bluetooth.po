@@ -77,15 +77,13 @@ msgid "Connect"
 msgstr "Ulaniş"
 
 #: qml/DeviceItem.qml:75
-#, fuzzy, kde-format
-#| msgid "Browse Files"
+#, kde-format
 msgctxt "@action:button browse files on device"
 msgid "Browse Files"
 msgstr "Fayllarni köriş"
 
 #: qml/DeviceItem.qml:85
-#, fuzzy, kde-format
-#| msgid "Send File"
+#, kde-format
 msgctxt "@action:button send file to device"
 msgid "Send File"
 msgstr "Fayl yuboriş"
@@ -103,22 +101,19 @@ msgid "Block"
 msgstr "Bloklaş"
 
 #: qml/DeviceItem.qml:148
-#, fuzzy, kde-format
-#| msgid "Copy"
+#, kde-format
 msgctxt "@action:inmenu copy text to clipboard"
 msgid "Copy"
 msgstr "Nusxalaş"
 
 #: qml/DeviceItem.qml:253
-#, fuzzy, kde-format
-#| msgid "Yes"
+#, kde-format
 msgctxt "@label property is true, e.g. Trusted"
 msgid "Yes"
 msgstr "Ha"
 
 #: qml/DeviceItem.qml:253
-#, fuzzy, kde-format
-#| msgid "No"
+#, kde-format
 msgctxt "@label property is false, e.g. Trusted"
 msgid "No"
 msgstr "Yöq"
@@ -130,22 +125,19 @@ msgid "%1 (%2)"
 msgstr "%1 (%2)"
 
 #: qml/DeviceItem.qml:267
-#, fuzzy, kde-format
-#| msgid "Remote Name"
+#, kde-format
 msgctxt "@label remote name of device"
 msgid "Remote Name"
 msgstr "Masofaviy nom"
 
 #: qml/DeviceItem.qml:271
-#, fuzzy, kde-format
-#| msgid "Address"
+#, kde-format
 msgctxt "@label technical bluetooth address"
 msgid "Address"
 msgstr "Manzil"
 
 #: qml/DeviceItem.qml:274
-#, fuzzy, kde-format
-#| msgid "Paired"
+#, kde-format
 msgctxt "@label paired state"
 msgid "Paired"
 msgstr "Juftlangan"
@@ -175,36 +167,31 @@ msgid "Must connect manually"
 msgstr "Qölda ulanişi kerak"
 
 #: qml/DeviceItem.qml:286
-#, fuzzy, kde-format
-#| msgid "Adapter"
+#, kde-format
 msgctxt "@label adapter connected to device"
 msgid "Adapter"
 msgstr "Adapter"
 
 #: qml/DeviceItem.qml:294
-#, fuzzy, kde-format
-#| msgid "Connecting"
+#, kde-format
 msgctxt "@info:status connecting to device"
 msgid "Connecting"
 msgstr "Ulanmoqda"
 
 #: qml/DeviceItem.qml:296
-#, fuzzy, kde-format
-#| msgid "Disconnecting"
+#, kde-format
 msgctxt "@info:status disconnecting from device"
 msgid "Disconnecting"
 msgstr "Uzilmoqda"
 
 #: qml/DeviceItem.qml:302
-#, fuzzy, kde-format
-#| msgid "Connection failed"
+#, kde-format
 msgctxt "@info:status connection attempt failed"
 msgid "Connection failed"
 msgstr "Ulaniş muvaffaqiyatsiz böldi"
 
 #: qml/DeviceItem.qml:312
-#, fuzzy, kde-format
-#| msgid "Headset"
+#, kde-format
 msgctxt "@label bluetooth device type"
 msgid "Headset"
 msgstr "Garnitura"
@@ -213,25 +200,22 @@ msgstr "Garnitura"
 #, kde-format
 msgctxt "@label bluetooth device type"
 msgid "Headphones"
-msgstr ""
+msgstr "Quloqçinlar"
 
 #: qml/DeviceItem.qml:318
-#, fuzzy, kde-format
-#| msgid "Audio device"
+#, kde-format
 msgctxt "@label bluetooth device type"
 msgid "Audio device"
 msgstr "Audio qurilma"
 
 #: qml/DeviceItem.qml:322
-#, fuzzy, kde-format
-#| msgid "Keyboard"
+#, kde-format
 msgctxt "@label bluetooth device type"
 msgid "Keyboard"
 msgstr "Tugmatag"
 
 #: qml/DeviceItem.qml:325
-#, fuzzy, kde-format
-#| msgid "Mouse"
+#, kde-format
 msgctxt "@label bluetooth device type"
 msgid "Mouse"
 msgstr "Siçqonça"
@@ -240,151 +224,130 @@ msgstr "Siçqonça"
 #, kde-format
 msgctxt "@label bluetooth device type"
 msgid "Game controller"
-msgstr ""
+msgstr "Öyin kontrolleri"
 
 #: qml/DeviceItem.qml:331
-#, fuzzy, kde-format
-#| msgid "Drawing tablet"
+#, kde-format
 msgctxt "@label bluetooth device type"
 msgid "Drawing tablet"
 msgstr "Çiziş planşeti"
 
 #: qml/DeviceItem.qml:335
-#, fuzzy, kde-format
-#| msgid "Phone"
+#, kde-format
 msgctxt "@label bluetooth device type"
 msgid "Phone"
 msgstr "Telefon"
 
 #: qml/DeviceItem.qml:338
-#, fuzzy, kde-format
-#| msgid "Camera"
+#, kde-format
 msgctxt "@label bluetooth device type"
 msgid "Camera"
 msgstr "Kamera"
 
 #: qml/DeviceItem.qml:341
-#, fuzzy, kde-format
-#| msgid "Printer"
+#, kde-format
 msgctxt "@label bluetooth device type"
 msgid "Printer"
 msgstr "Printer"
 
 #: qml/DeviceItem.qml:348
-#, fuzzy, kde-format
-#| msgid "File transfer"
+#, kde-format
 msgctxt "@label bluetooth device type/capability"
 msgid "File transfer"
 msgstr "Fayl uzatiş"
 
 #: qml/DeviceItem.qml:351
-#, fuzzy, kde-format
-#| msgid "Send file"
+#, kde-format
 msgctxt "@label bluetooth device type/capability"
 msgid "Send file"
 msgstr "Fayl yuboriş"
 
 #: qml/DeviceItem.qml:354
-#, fuzzy, kde-format
-#| msgid "Input"
+#, kde-format
 msgctxt "@label bluetooth device type/capability"
 msgid "Input"
 msgstr "Kiritiş"
 
 #: qml/DeviceItem.qml:357
-#, fuzzy, kde-format
-#| msgid "Audio"
+#, kde-format
 msgctxt "@label bluetooth device type/capability"
 msgid "Audio"
 msgstr "Audio"
 
 #: qml/DeviceItem.qml:360
-#, fuzzy, kde-format
-#| msgid "Network"
+#, kde-format
 msgctxt "@label bluetooth device type/capability"
 msgid "Network"
 msgstr "Tarmoq"
 
 #: qml/DeviceItem.qml:365
-#, fuzzy, kde-format
-#| msgid "Other device"
+#, kde-format
 msgctxt "@label bluetooth unknown device type"
 msgid "Other device"
 msgstr "Boşqa qurilma"
 
 #: qml/FullRepresentation.qml:82
-#, fuzzy, kde-format
-#| msgid "Enable"
+#, kde-format
 msgctxt "@action:button enable bluetooth"
 msgid "Enable"
 msgstr "Yoqiş"
 
 #: qml/FullRepresentation.qml:159
-#, fuzzy, kde-format
-#| msgid "No Bluetooth adapters available"
+#, kde-format
 msgctxt "@info:status"
 msgid "No Bluetooth adapters available"
 msgstr "Mavjud Bluetooth adapterlari yöq"
 
 #: qml/FullRepresentation.qml:161
-#, fuzzy, kde-format
-#| msgid "Bluetooth is disabled"
+#, kde-format
 msgctxt "@info:status"
 msgid "Bluetooth is disabled"
 msgstr "Bluetooth öçirilgan"
 
 #: qml/FullRepresentation.qml:163
-#, fuzzy, kde-format
-#| msgid "No devices paired"
+#, kde-format
 msgctxt "@info:status"
 msgid "No devices paired"
 msgstr "Juftlangan qurilmalar yöq"
 
 #: qml/main.qml:55
-#, fuzzy, kde-format
-#| msgid "Bluetooth"
+#, kde-format
 msgctxt "@info:tooltip widget tooltip main"
 msgid "Bluetooth"
 msgstr "Bluetooth"
 
 #: qml/main.qml:59
-#, fuzzy, kde-format
-#| msgid "Bluetooth is disabled; middle-click to enable"
+#, kde-format
 msgctxt "@info:tooltip widget tooltip sub"
 msgid "Bluetooth is disabled; middle-click to enable"
 msgstr "Bluetooth öçirilgan; yoqiş uçun siçqonçaning örta tugmasini bosing"
 
 #: qml/main.qml:63
-#, fuzzy, kde-format
-#| msgid "No adapters available"
+#, kde-format
 msgctxt "@info:tooltip widget tooltip sub"
 msgid "No adapters available"
 msgstr "Mavjud adapterlar yöq"
 
 #: qml/main.qml:65
-#, fuzzy, kde-format
-#| msgid "Bluetooth is offline"
+#, kde-format
 msgctxt "@info:tooltip widget tooltip sub"
 msgid "Bluetooth is offline"
 msgstr "Bluetooth oflayn"
 
 #: qml/main.qml:68
-#, fuzzy, kde-format
-#| msgid "Middle-click to disable Bluetooth"
+#, kde-format
 msgctxt "@info:tooltip widget tooltip sub"
 msgid "Middle-click to disable Bluetooth"
 msgstr "Bluetooth-ni öçiriş uçun siçqonçaning örta tugmasini bosing"
 
 #: qml/main.qml:71
-#, fuzzy, kde-format
-#| msgid "No connected devices"
+#, kde-format
 msgctxt "@info:tooltip widget tooltip sub"
 msgid "No connected devices"
 msgstr "Ulangan qurilmalar yöq"
 
 #: qml/main.qml:75
-#, fuzzy, kde-format
-#| msgid "%1 connected"
+#, kde-format
 msgctxt "@info:tooltip widget tooltip sub %1 is device name"
 msgid "%1 connected"
 msgstr "%1 ulangan"
