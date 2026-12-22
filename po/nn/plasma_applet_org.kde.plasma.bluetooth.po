@@ -444,9 +444,3 @@ msgstr "Set opp &Bluetooth …"
 msgctxt "@action:button opens hamburger menu"
 msgid "More actions"
 msgstr "Fleire handlingar"
-
-#~ msgid "Joypad"
-#~ msgstr "Spelkontrollar"
-
-#~ msgid "Trusted"
-#~ msgstr "Tiltrudd"

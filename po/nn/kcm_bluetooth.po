@@ -627,12 +627,3 @@ msgstr "Anna"
 msgctxt "List separator"
 msgid ", "
 msgstr ", "
-
-#, fuzzy
-#~| msgid "Forget device"
-#~ msgctxt "@option:check switch, is device trusted"
-#~ msgid "Trust this device"
-#~ msgstr "Gløym eininga"
-
-#~ msgid "Trusted"
-#~ msgstr "Tiltrudd"
