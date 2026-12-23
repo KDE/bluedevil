@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-20 01:04+0000\n"
-"PO-Revision-Date: 2026-12-05 14:19+0200\n"
+"PO-Revision-Date: 2026-12-22 01:25+0200\n"
 "Last-Translator: Moo <<>>\n"
 "Language-Team: lt <kde-i18n-lt@kde.org>\n"
 "Language: lt\n"
@@ -48,8 +48,7 @@ msgid "Case"
 msgstr "Dėklas"
 
 #: components/BatteryUtils.qml:96
-#, fuzzy, kde-format
-#| msgid "%1% Battery"
+#, kde-format
 msgctxt "@info battery level %1 is value in percent"
 msgid "%1% Battery"
 msgstr "%1% akumuliatorius"
@@ -75,15 +74,13 @@ msgid "%1: Unknown"
 msgstr "%1: Nežinomas"
 
 #: components/ForgetDeviceDialog.qml:39
-#, fuzzy, kde-format
-#| msgid "Forget this Device?"
+#, kde-format
 msgctxt "@title:window dialog title"
 msgid "Forget this Device?"
 msgstr "Pamiršti šį įrenginį?"
 
 #: components/ForgetDeviceDialog.qml:40
-#, fuzzy, kde-format
-#| msgid "Are you sure you want to forget \"%1\"?"
+#, kde-format
 msgctxt "@info %1 is device name"
 msgid "Are you sure you want to forget \"%1\"?"
 msgstr "Ar tikrai norite pamiršti „%1“?"

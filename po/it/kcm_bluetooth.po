@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: bluedevil\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-20 01:04+0000\n"
-"PO-Revision-Date: 2026-12-09 17:04+0100\n"
+"PO-Revision-Date: 2026-12-21 10:41+0100\n"
 "Last-Translator: Vincenzo Reale <smart2128vr@gmail.com>\n"
 "Language-Team: Italian <kde-i18n-it@kde.org>\n"
 "Language: it\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Lokalize 26.08.3\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -93,21 +93,19 @@ msgstr "Nome:"
 #, kde-format
 msgctxt "@option:check"
 msgid "Allow device to connect automatically"
-msgstr ""
+msgstr "Consenti al dispositivo di connettersi automaticamente"
 
 #: ui/Device.qml:210
 #, kde-format
 msgctxt "@option:check"
 msgid "Require manual connection"
-msgstr ""
+msgstr "Richiede una connessione manuale"
 
 #: ui/Device.qml:223
-#, fuzzy, kde-format
-#| msgctxt "@option:check switch, is device blocked"
-#| msgid "Block all incoming connections"
+#, kde-format
 msgctxt "@option:check"
 msgid "Block all connections"
-msgstr "Accetta tutte le connessioni in entrata"
+msgstr "Blocca tutte le connessioni"
 
 #: ui/Device.qml:242
 #, kde-format
@@ -125,7 +123,7 @@ msgstr "Imposta rete NAP…"
 #, kde-format
 msgctxt "@action:button"
 msgid "Setup DUN Network…"
-msgstr "Imposta rete DUN..."
+msgstr "Imposta rete DUN…"
 
 #: ui/Device.qml:273
 #, kde-format
@@ -177,7 +175,7 @@ msgstr "Sei sicuro di voler dimenticare il dispositivo %1?"
 #, kde-format
 msgctxt "@option:check"
 msgid "Connect automatically"
-msgstr ""
+msgstr "Connetti automaticamente"
 
 #: ui/DeviceConnectionSidebar.qml:121
 #, kde-format
@@ -344,66 +342,55 @@ msgid "Select folder"
 msgstr "Seleziona la cartella"
 
 #: ui/main.qml:34
-#, fuzzy, kde-format
-#| msgid "Pair Device…"
+#, kde-format
 msgctxt "@action:button"
 msgid "Pair Device…"
-msgstr "Associa dispositivo…"
+msgstr "Associa un dispositivo…"
 
 #: ui/main.qml:41
-#, fuzzy, kde-format
-#| msgid "Configure…"
+#, kde-format
 msgctxt "@action:button"
 msgid "Configure…"
-msgstr "Configura..."
+msgstr "Configura…"
 
 #: ui/main.qml:48
-#, fuzzy, kde-format
-#| msgctxt "@action: button as in, 'enable Bluetooth'"
-#| msgid "Enabled"
+#, kde-format
 msgctxt "@option:check switch, as in, 'enable Bluetooth'"
 msgid "Enabled"
 msgstr "Abilitato"
 
 #: ui/main.qml:124
-#, fuzzy, kde-format
-#| msgid "No Bluetooth adapters found"
+#, kde-format
 msgctxt "@info:status"
 msgid "No Bluetooth adapters found"
 msgstr "Nessun adattatore Bluetooth trovato"
 
 #: ui/main.qml:125
-#, fuzzy, kde-format
-#| msgid "Connect an external Bluetooth adapter"
+#, kde-format
 msgctxt "@info:usagetip"
 msgid "Connect an external Bluetooth adapter"
 msgstr "Collega un adattatore Bluetooth esterno"
 
 #: ui/main.qml:134
-#, fuzzy, kde-format
-#| msgid "Bluetooth is disabled"
+#, kde-format
 msgctxt "@info:status"
 msgid "Bluetooth is disabled"
 msgstr "Il Bluetooth è disabilitato"
 
 #: ui/main.qml:140
-#, fuzzy, kde-format
-#| msgid "Enable"
+#, kde-format
 msgctxt "@action:button helpfulAction enable bluetooth"
 msgid "Enable"
 msgstr "Abilita"
 
 #: ui/main.qml:150
-#, fuzzy, kde-format
-#| msgid "No devices paired"
+#, kde-format
 msgctxt "@info:status"
 msgid "No devices paired"
 msgstr "Nessun dispositivo associato"
 
 #: ui/main.qml:151
-#, fuzzy, kde-kuit-format
-#| msgctxt "@info"
-#| msgid "Click <interface>Pair Device…</interface> to pair some"
+#, kde-kuit-format
 msgctxt "@info:usagetip"
 msgid "Click <interface>Pair Device…</interface> to pair some"
 msgstr ""
@@ -414,7 +401,7 @@ msgstr ""
 #, kde-format
 msgctxt "@action:button"
 msgid "Unblock"
-msgstr ""
+msgstr "Sblocca"
 
 #: ui/main.qml:206
 #, kde-format
