@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: bluedevil\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-20 01:04+0000\n"
-"PO-Revision-Date: 2026-12-11 18:18+0100\n"
+"PO-Revision-Date: 2026-12-23 11:35+0100\n"
 "Last-Translator: Nemanja Hiršl <nemhirsl@gmail.com>\n"
 "Language-Team: Serbian <kde-i18n-sr@kde.org>\n"
 "Language: sr@latin\n"
@@ -94,21 +94,19 @@ msgstr "Ime:"
 #, kde-format
 msgctxt "@option:check"
 msgid "Allow device to connect automatically"
-msgstr ""
+msgstr "Dozvoli uređaju da se automatski povezuje"
 
 #: ui/Device.qml:210
 #, kde-format
 msgctxt "@option:check"
 msgid "Require manual connection"
-msgstr ""
+msgstr "Zahtevaj ručno povezivanje"
 
 #: ui/Device.qml:223
-#, fuzzy, kde-format
-#| msgctxt "@option:check switch, is device blocked"
-#| msgid "Block all incoming connections"
+#, kde-format
 msgctxt "@option:check"
 msgid "Block all connections"
-msgstr "Blokiraj sve dolazne veze"
+msgstr "Blokiraj sve veze"
 
 #: ui/Device.qml:242
 #, kde-format
@@ -178,7 +176,7 @@ msgstr "Želite li zaista da zaboravite uređaj %1?"
 #, kde-format
 msgctxt "@option:check"
 msgid "Connect automatically"
-msgstr ""
+msgstr "Povezuj se automatski"
 
 #: ui/DeviceConnectionSidebar.qml:121
 #, kde-format
@@ -347,66 +345,55 @@ msgid "Select folder"
 msgstr "Izbor fascikle"
 
 #: ui/main.qml:34
-#, fuzzy, kde-format
-#| msgid "Pair Device…"
+#, kde-format
 msgctxt "@action:button"
 msgid "Pair Device…"
 msgstr "Upari uređaj…"
 
 #: ui/main.qml:41
-#, fuzzy, kde-format
-#| msgid "Configure…"
+#, kde-format
 msgctxt "@action:button"
 msgid "Configure…"
 msgstr "Podesi…"
 
 #: ui/main.qml:48
-#, fuzzy, kde-format
-#| msgctxt "@action: button as in, 'enable Bluetooth'"
-#| msgid "Enabled"
+#, kde-format
 msgctxt "@option:check switch, as in, 'enable Bluetooth'"
 msgid "Enabled"
 msgstr "Uključeno"
 
 #: ui/main.qml:124
-#, fuzzy, kde-format
-#| msgid "No Bluetooth adapters found"
+#, kde-format
 msgctxt "@info:status"
 msgid "No Bluetooth adapters found"
 msgstr "Nije nađen nijedan bluetooth adapter"
 
 #: ui/main.qml:125
-#, fuzzy, kde-format
-#| msgid "Connect an external Bluetooth adapter"
+#, kde-format
 msgctxt "@info:usagetip"
 msgid "Connect an external Bluetooth adapter"
 msgstr "Povežite spoljašnji bluetooth adapter"
 
 #: ui/main.qml:134
-#, fuzzy, kde-format
-#| msgid "Bluetooth is disabled"
+#, kde-format
 msgctxt "@info:status"
 msgid "Bluetooth is disabled"
 msgstr "Bluetooth je isključen"
 
 #: ui/main.qml:140
-#, fuzzy, kde-format
-#| msgid "Enable"
+#, kde-format
 msgctxt "@action:button helpfulAction enable bluetooth"
 msgid "Enable"
 msgstr "Uključi"
 
 #: ui/main.qml:150
-#, fuzzy, kde-format
-#| msgid "No devices paired"
+#, kde-format
 msgctxt "@info:status"
 msgid "No devices paired"
 msgstr "Nema uparenih uređaja"
 
 #: ui/main.qml:151
-#, fuzzy, kde-kuit-format
-#| msgctxt "@info"
-#| msgid "Click <interface>Pair Device…</interface> to pair some"
+#, kde-kuit-format
 msgctxt "@info:usagetip"
 msgid "Click <interface>Pair Device…</interface> to pair some"
 msgstr ""
@@ -416,7 +403,7 @@ msgstr ""
 #, kde-format
 msgctxt "@action:button"
 msgid "Unblock"
-msgstr ""
+msgstr "Odblokiraj"
 
 #: ui/main.qml:206
 #, kde-format
@@ -604,10 +591,3 @@ msgstr "drugo"
 msgctxt "List separator"
 msgid ", "
 msgstr ", "
-
-#~ msgctxt "@option:check switch, is device trusted"
-#~ msgid "Trust this device"
-#~ msgstr "Veruj ovom uređaju"
-
-#~ msgid "Trusted"
-#~ msgstr "Pouzdan"

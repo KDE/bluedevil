@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: bluedevil\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-20 01:04+0000\n"
-"PO-Revision-Date: 2026-12-11 18:18+0100\n"
+"PO-Revision-Date: 2026-12-23 11:35+0100\n"
 "Last-Translator: Nemanja Hiršl <nemhirsl@gmail.com>\n"
 "Language-Team: Serbian <kde-i18n-sr@kde.org>\n"
 "Language: sr@latin\n"
@@ -49,8 +49,7 @@ msgid "Case"
 msgstr "Kutija"
 
 #: components/BatteryUtils.qml:96
-#, fuzzy, kde-format
-#| msgid "%1% Battery"
+#, kde-format
 msgctxt "@info battery level %1 is value in percent"
 msgid "%1% Battery"
 msgstr "Baterija na %1%"
@@ -76,15 +75,13 @@ msgid "%1: Unknown"
 msgstr "%1: nepoznato"
 
 #: components/ForgetDeviceDialog.qml:39
-#, fuzzy, kde-format
-#| msgid "Forget this Device?"
+#, kde-format
 msgctxt "@title:window dialog title"
 msgid "Forget this Device?"
 msgstr "Zaboraviti ovaj uređaj?"
 
 #: components/ForgetDeviceDialog.qml:40
-#, fuzzy, kde-format
-#| msgid "Are you sure you want to forget \"%1\"?"
+#, kde-format
 msgctxt "@info %1 is device name"
 msgid "Are you sure you want to forget \"%1\"?"
 msgstr "Želite li zaista da zaboravite „%1“?"
