@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: bluedevil\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-20 01:04+0000\n"
-"PO-Revision-Date: 2026-11-28 11:12+0100\n"
+"PO-Revision-Date: 2026-12-24 12:42+0100\n"
 "Last-Translator: Mincho Kondarev <mkondarev@yahoo.de>\n"
 "Language-Team: Bulgarian <kde-i18n-doc@kde.org>\n"
 "Language: bg\n"
@@ -15,7 +15,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Lokalize 26.08.3\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -46,8 +46,7 @@ msgid "Case"
 msgstr "Калъф"
 
 #: components/BatteryUtils.qml:96
-#, fuzzy, kde-format
-#| msgid "%1% Battery"
+#, kde-format
 msgctxt "@info battery level %1 is value in percent"
 msgid "%1% Battery"
 msgstr "Батерия %1%"
@@ -73,15 +72,13 @@ msgid "%1: Unknown"
 msgstr "%1: Неизвестно"
 
 #: components/ForgetDeviceDialog.qml:39
-#, fuzzy, kde-format
-#| msgid "Forget this Device?"
+#, kde-format
 msgctxt "@title:window dialog title"
 msgid "Forget this Device?"
 msgstr "Да се забрави ли това устройството?"
 
 #: components/ForgetDeviceDialog.qml:40
-#, fuzzy, kde-format
-#| msgid "Are you sure you want to forget \"%1\"?"
+#, kde-format
 msgctxt "@info %1 is device name"
 msgid "Are you sure you want to forget \"%1\"?"
 msgstr "Сигурни ли сте, че искате да забравите „%1“?"

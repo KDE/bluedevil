@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: bluedevil\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-19 10:35+0000\n"
-"PO-Revision-Date: 2026-12-16 21:20+0100\n"
+"PO-Revision-Date: 2026-12-24 12:39+0100\n"
 "Last-Translator: Mincho Kondarev <mkondarev@yahoo.de>\n"
 "Language-Team: Bulgarian <kde-i18n-doc@kde.org>\n"
 "Language: bg\n"
@@ -15,7 +15,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Lokalize 26.08.3\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #: devicesproxymodel.cpp:64
 #, kde-format
@@ -78,15 +78,13 @@ msgid "Connect"
 msgstr "Свързване"
 
 #: qml/DeviceItem.qml:75
-#, fuzzy, kde-format
-#| msgid "Browse Files"
+#, kde-format
 msgctxt "@action:button browse files on device"
 msgid "Browse Files"
 msgstr "Преглед на файлове"
 
 #: qml/DeviceItem.qml:85
-#, fuzzy, kde-format
-#| msgid "Send File"
+#, kde-format
 msgctxt "@action:button send file to device"
 msgid "Send File"
 msgstr "Изпращане на файл"
@@ -104,22 +102,19 @@ msgid "Block"
 msgstr "Блокиране"
 
 #: qml/DeviceItem.qml:148
-#, fuzzy, kde-format
-#| msgid "Copy"
+#, kde-format
 msgctxt "@action:inmenu copy text to clipboard"
 msgid "Copy"
 msgstr "Копиране"
 
 #: qml/DeviceItem.qml:253
-#, fuzzy, kde-format
-#| msgid "Yes"
+#, kde-format
 msgctxt "@label property is true, e.g. Trusted"
 msgid "Yes"
 msgstr "Да"
 
 #: qml/DeviceItem.qml:253
-#, fuzzy, kde-format
-#| msgid "No"
+#, kde-format
 msgctxt "@label property is false, e.g. Trusted"
 msgid "No"
 msgstr "Не"
@@ -131,22 +126,19 @@ msgid "%1 (%2)"
 msgstr "%1 (%2)"
 
 #: qml/DeviceItem.qml:267
-#, fuzzy, kde-format
-#| msgid "Remote Name"
+#, kde-format
 msgctxt "@label remote name of device"
 msgid "Remote Name"
 msgstr "Име на отдалечения компютър"
 
 #: qml/DeviceItem.qml:271
-#, fuzzy, kde-format
-#| msgid "Address"
+#, kde-format
 msgctxt "@label technical bluetooth address"
 msgid "Address"
 msgstr "Адрес"
 
 #: qml/DeviceItem.qml:274
-#, fuzzy, kde-format
-#| msgid "Paired"
+#, kde-format
 msgctxt "@label paired state"
 msgid "Paired"
 msgstr "Сдвоено"
@@ -176,36 +168,31 @@ msgid "Must connect manually"
 msgstr "Необходимо е ръчно свързване"
 
 #: qml/DeviceItem.qml:286
-#, fuzzy, kde-format
-#| msgid "Adapter"
+#, kde-format
 msgctxt "@label adapter connected to device"
 msgid "Adapter"
 msgstr "Адаптер"
 
 #: qml/DeviceItem.qml:294
-#, fuzzy, kde-format
-#| msgid "Connecting"
+#, kde-format
 msgctxt "@info:status connecting to device"
 msgid "Connecting"
 msgstr "Свързване"
 
 #: qml/DeviceItem.qml:296
-#, fuzzy, kde-format
-#| msgid "Disconnecting"
+#, kde-format
 msgctxt "@info:status disconnecting from device"
 msgid "Disconnecting"
 msgstr "Прекъсване на връзката"
 
 #: qml/DeviceItem.qml:302
-#, fuzzy, kde-format
-#| msgid "Connection failed"
+#, kde-format
 msgctxt "@info:status connection attempt failed"
 msgid "Connection failed"
 msgstr "Връзката е неуспешна"
 
 #: qml/DeviceItem.qml:312
-#, fuzzy, kde-format
-#| msgid "Headset"
+#, kde-format
 msgctxt "@label bluetooth device type"
 msgid "Headset"
 msgstr "Слушалки с микрофон"
@@ -214,144 +201,124 @@ msgstr "Слушалки с микрофон"
 #, kde-format
 msgctxt "@label bluetooth device type"
 msgid "Headphones"
-msgstr ""
+msgstr "Слушалки"
 
 #: qml/DeviceItem.qml:318
-#, fuzzy, kde-format
-#| msgid "Audio device"
+#, kde-format
 msgctxt "@label bluetooth device type"
 msgid "Audio device"
 msgstr "Аудио устройство"
 
 #: qml/DeviceItem.qml:322
-#, fuzzy, kde-format
-#| msgid "Keyboard"
+#, kde-format
 msgctxt "@label bluetooth device type"
 msgid "Keyboard"
 msgstr "Клавиатура"
 
 #: qml/DeviceItem.qml:325
-#, fuzzy, kde-format
-#| msgid "Mouse"
+#, kde-format
 msgctxt "@label bluetooth device type"
 msgid "Mouse"
 msgstr "Мишка"
 
 #: qml/DeviceItem.qml:328
-#, fuzzy, kde-format
-#| msgid "Game controller"
+#, kde-format
 msgctxt "@label bluetooth device type"
 msgid "Game controller"
 msgstr "Контролер за игри"
 
 #: qml/DeviceItem.qml:331
-#, fuzzy, kde-format
-#| msgid "Drawing tablet"
+#, kde-format
 msgctxt "@label bluetooth device type"
 msgid "Drawing tablet"
 msgstr "Таблет за чертане"
 
 #: qml/DeviceItem.qml:335
-#, fuzzy, kde-format
-#| msgid "Phone"
+#, kde-format
 msgctxt "@label bluetooth device type"
 msgid "Phone"
 msgstr "Телефон"
 
 #: qml/DeviceItem.qml:338
-#, fuzzy, kde-format
-#| msgid "Camera"
+#, kde-format
 msgctxt "@label bluetooth device type"
 msgid "Camera"
 msgstr "Камера"
 
 #: qml/DeviceItem.qml:341
-#, fuzzy, kde-format
-#| msgid "Printer"
+#, kde-format
 msgctxt "@label bluetooth device type"
 msgid "Printer"
 msgstr "Принтер"
 
 #: qml/DeviceItem.qml:348
-#, fuzzy, kde-format
-#| msgid "File transfer"
+#, kde-format
 msgctxt "@label bluetooth device type/capability"
 msgid "File transfer"
 msgstr "Прехвърляне на файл"
 
 #: qml/DeviceItem.qml:351
-#, fuzzy, kde-format
-#| msgid "Send file"
+#, kde-format
 msgctxt "@label bluetooth device type/capability"
 msgid "Send file"
 msgstr "Изпращане на файл"
 
 #: qml/DeviceItem.qml:354
-#, fuzzy, kde-format
-#| msgid "Input"
+#, kde-format
 msgctxt "@label bluetooth device type/capability"
 msgid "Input"
 msgstr "Вход"
 
 #: qml/DeviceItem.qml:357
-#, fuzzy, kde-format
-#| msgid "Audio"
+#, kde-format
 msgctxt "@label bluetooth device type/capability"
 msgid "Audio"
 msgstr "Аудио"
 
 #: qml/DeviceItem.qml:360
-#, fuzzy, kde-format
-#| msgid "Network"
+#, kde-format
 msgctxt "@label bluetooth device type/capability"
 msgid "Network"
 msgstr "Мрежа"
 
 #: qml/DeviceItem.qml:365
-#, fuzzy, kde-format
-#| msgid "Other device"
+#, kde-format
 msgctxt "@label bluetooth unknown device type"
 msgid "Other device"
 msgstr "Друго устройство"
 
 #: qml/FullRepresentation.qml:82
-#, fuzzy, kde-format
-#| msgid "Enable"
+#, kde-format
 msgctxt "@action:button enable bluetooth"
 msgid "Enable"
 msgstr "Активиране"
 
 #: qml/FullRepresentation.qml:159
-#, fuzzy, kde-format
-#| msgid "No Bluetooth adapters available"
+#, kde-format
 msgctxt "@info:status"
 msgid "No Bluetooth adapters available"
 msgstr "Няма налични Bluetooth адаптери"
 
 #: qml/FullRepresentation.qml:161
-#, fuzzy, kde-format
-#| msgid "Bluetooth is disabled"
+#, kde-format
 msgctxt "@info:status"
 msgid "Bluetooth is disabled"
 msgstr "Bluetooth е изключен"
 
 #: qml/FullRepresentation.qml:163
-#, fuzzy, kde-format
-#| msgid "No devices paired"
+#, kde-format
 msgctxt "@info:status"
 msgid "No devices paired"
 msgstr "Няма сдвоени устройства"
 
 #: qml/main.qml:55
-#, fuzzy, kde-format
-#| msgid "Bluetooth"
+#, kde-format
 msgctxt "@info:tooltip widget tooltip main"
 msgid "Bluetooth"
 msgstr "Bluetooth"
 
 #: qml/main.qml:59
-#, fuzzy, kde-format
-#| msgid "Bluetooth is disabled; middle-click to enable"
+#, kde-format
 msgctxt "@info:tooltip widget tooltip sub"
 msgid "Bluetooth is disabled; middle-click to enable"
 msgstr ""
@@ -359,36 +326,31 @@ msgstr ""
 "активирате"
 
 #: qml/main.qml:63
-#, fuzzy, kde-format
-#| msgid "No adapters available"
+#, kde-format
 msgctxt "@info:tooltip widget tooltip sub"
 msgid "No adapters available"
 msgstr "Няма налични адаптери"
 
 #: qml/main.qml:65
-#, fuzzy, kde-format
-#| msgid "Bluetooth is offline"
+#, kde-format
 msgctxt "@info:tooltip widget tooltip sub"
 msgid "Bluetooth is offline"
 msgstr "Bluetooth е изключен"
 
 #: qml/main.qml:68
-#, fuzzy, kde-format
-#| msgid "Middle-click to disable Bluetooth"
+#, kde-format
 msgctxt "@info:tooltip widget tooltip sub"
 msgid "Middle-click to disable Bluetooth"
 msgstr "Кликване със среден бутон на мишката, за деактивиране на Bluetooth"
 
 #: qml/main.qml:71
-#, fuzzy, kde-format
-#| msgid "No connected devices"
+#, kde-format
 msgctxt "@info:tooltip widget tooltip sub"
 msgid "No connected devices"
 msgstr "Няма свързани устройства"
 
 #: qml/main.qml:75
-#, fuzzy, kde-format
-#| msgid "%1 connected"
+#, kde-format
 msgctxt "@info:tooltip widget tooltip sub %1 is device name"
 msgid "%1 connected"
 msgstr "%1 свързано устройство"
