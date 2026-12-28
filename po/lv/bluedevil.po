@@ -2,13 +2,14 @@
 # This file is distributed under the same license as the bluedevil package.
 #
 # SPDX-FileCopyrightText: 2024-2026 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: bluedevil\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-20 01:04+0000\n"
-"PO-Revision-Date: 2026-08-07 13:58+0300\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-27 16:52+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -16,7 +17,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : "
 "2);\n"
-"X-Generator: Lokalize 26.04.3\n"
+"X-Generator: Poedit 3.10\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -32,31 +33,31 @@ msgstr "toms.trasuns@posteo.net"
 #, kde-format
 msgctxt "@label Bluetooth battery for the left earbud"
 msgid "Left"
-msgstr ""
+msgstr "Kreisā"
 
 #: components/BatteryUtils.qml:81
 #, kde-format
 msgctxt "@label Bluetooth battery for the right earbud"
 msgid "Right"
-msgstr ""
+msgstr "Labā"
 
 #: components/BatteryUtils.qml:83
 #, kde-format
 msgctxt "@label Bluetooth battery for the charging case"
 msgid "Case"
-msgstr ""
+msgstr "Futrālis"
 
 #: components/BatteryUtils.qml:96
 #, kde-format
 msgctxt "@info battery level %1 is value in percent"
 msgid "%1% Battery"
-msgstr ""
+msgstr "%1 % baterija"
 
 #: components/BatteryUtils.qml:97
 #, kde-format
 msgctxt "@info Bluetooth battery level is unknown"
 msgid "Battery level unknown"
-msgstr ""
+msgstr "Baterijas uzlādes līmenis nav zināms"
 
 #: components/BatteryUtils.qml:102
 #, kde-format
@@ -64,24 +65,22 @@ msgctxt ""
 "@info Bluetooth component battery level; %1 is the component name and %2 is "
 "the percentage"
 msgid "%1: %2%"
-msgstr ""
+msgstr "%1: %2 %"
 
 #: components/BatteryUtils.qml:103
 #, kde-format
 msgctxt "@info Bluetooth component battery level; %1 is the component name"
 msgid "%1: Unknown"
-msgstr ""
+msgstr "%1: nav zināms"
 
 #: components/ForgetDeviceDialog.qml:39
-#, fuzzy, kde-format
-#| msgid "Forget this Device?"
+#, kde-format
 msgctxt "@title:window dialog title"
 msgid "Forget this Device?"
 msgstr "Vai aizmirst šo ierīci?"
 
 #: components/ForgetDeviceDialog.qml:40
-#, fuzzy, kde-format
-#| msgid "Are you sure you want to forget \"%1\"?"
+#, kde-format
 msgctxt "@info %1 is device name"
 msgid "Are you sure you want to forget \"%1\"?"
 msgstr "Vai tiešām vēlaties aizmirst „%1“?"
@@ -197,13 +196,13 @@ msgctxt ""
 "Notification button which once clicked, a dialog to introduce the PIN will "
 "be shown"
 msgid "Introduce PIN"
-msgstr "Ieviest PIN"
+msgstr "Ievadīt PIN"
 
 #: kded/helpers/requestpin.cpp:57
 #, kde-format
 msgctxt "Shown in the caption of a dialog where the user introduce the PIN"
 msgid "Introduce PIN"
-msgstr "PIN ieviešana"
+msgstr "PIN ievadīšana"
 
 #: kded/helpers/requestpin.cpp:64
 #, kde-format
@@ -272,7 +271,7 @@ msgstr "No"
 #, kde-format
 msgctxt "File transfer destination"
 msgid "To"
-msgstr "Līdz"
+msgstr "Uz"
 
 #: kded/receivefilejob.cpp:190
 #, kde-format
@@ -303,12 +302,12 @@ msgstr "Nav atrasts neviens „Bluetooth“ adapteris."
 #: kio/bluetooth/kiobluetooth.cpp:92
 #, kde-format
 msgid "Retrieving services…"
-msgstr "Izgūst servisus…"
+msgstr "Izgūst pakalpojumus…"
 
 #: kio/bluetooth/kiobluetooth.cpp:99
 #, kde-format
 msgid "This address is unavailable."
-msgstr "Adrese nav pieejama"
+msgstr "Adrese nav pieejama."
 
 #: kio/bluetooth/kiobluetooth.cpp:147
 #, kde-format
@@ -323,7 +322,7 @@ msgstr "Skenē jaunas ierīces…"
 #: kio/obexftp/kioobexftp.cpp:96
 #, kde-format
 msgid "Obexd service is not running."
-msgstr "„Obexd“ serviss nav palaists."
+msgstr "„Obexd“ pakalpojums nav palaists."
 
 #: kio/obexftp/kioobexftp.cpp:140
 #, kde-format
@@ -385,7 +384,7 @@ msgstr "Norādīt saņēmējierīci pēc MAC adreses."
 #: sendfile/main.cpp:56
 #, kde-format
 msgid "Specify receiving device by UBI path."
-msgstr "Norādīt saņēmējierīcu pēc UBI ceļa"
+msgstr "Norādīt saņēmējierīci pēc UBI ceļa."
 
 #: sendfile/main.cpp:60
 #, kde-format
@@ -412,7 +411,7 @@ msgstr "Savienošanās ar „%1“ nav izdevusies: %2"
 #: sendfile/pages/selectdeviceandfilespage.cpp:53
 #, kde-format
 msgid "Open file…"
-msgstr "Atvērt dati…"
+msgstr "Atvērt datni…"
 
 #. i18n: ectx: property (text), widget (KSqueezedTextLabel, selectLbl)
 #: sendfile/pages/selectdeviceandfilespage.cpp:58
@@ -441,7 +440,7 @@ msgstr "Nosūtīt uz „%1“"
 #: sendfile/sendfilesjob.cpp:83
 #, kde-format
 msgid "Sending file over Bluetooth"
-msgstr "Nosūtīt datni ar „Bluetooth“"
+msgstr "Nosūta datni ar „Bluetooth“"
 
 #: sendfile/sendfilewizard.cpp:40
 #, kde-format
@@ -457,7 +456,7 @@ msgstr "Atcelt"
 #, kde-format
 msgctxt "@info:status %1 error message"
 msgid "Failed to start org.bluez.obex service: %1"
-msgstr "Neizdevās palaist „org.bluez.obex“ servisu: %1"
+msgstr "Neizdevās palaist „org.bluez.obex“ pakalpojumu: %1"
 
 #. i18n: ectx: label, entry (launchState), group (General)
 #: settings/bluedevilglobalsettings.kcfg:10
@@ -579,12 +578,12 @@ msgstr "Savienojas ar „%1“…"
 #, kde-format
 msgid ""
 "Please introduce the PIN in your keyboard when it appears and press Enter"
-msgstr "Ieviesiet PIN savā tastatūrā, kad tas parādīsies, un spiediet „Enter“"
+msgstr "Kad tastatūrā parādīsies PIN, ievadiet to un nospiediet „Enter“"
 
 #: wizard/pages/pairing.cpp:93
 #, kde-format
 msgid "Please introduce the PIN in your device when it appears"
-msgstr "Ieviesiet PIN kodu savā ierīcē, kas tas parādīsies"
+msgstr "Kad ierīcē parādīsies PIN, ievadiet to"
 
 #: wizard/pages/pairing.cpp:109
 #, kde-format

@@ -2,13 +2,14 @@
 # This file is distributed under the same license as the bluedevil package.
 #
 # SPDX-FileCopyrightText: 2024-2026 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: bluedevil\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-20 01:04+0000\n"
-"PO-Revision-Date: 2026-10-16 14:31+0300\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-27 16:52+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -16,7 +17,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : "
 "2);\n"
-"X-Generator: Lokalize 26.08.1\n"
+"X-Generator: Poedit 3.10\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -41,57 +42,49 @@ msgid "Enable Bluetooth"
 msgstr "Ieslēgt „Bluetooth“"
 
 #: ui/Device.qml:135
-#, fuzzy, kde-format
-#| msgid "Disconnect"
+#, kde-format
 msgctxt "@action:button disconnect from device"
 msgid "Disconnect"
 msgstr "Atvienot"
 
 #: ui/Device.qml:136
-#, fuzzy, kde-format
-#| msgid "Connect"
+#, kde-format
 msgctxt "@action:button connect to device"
 msgid "Connect"
 msgstr "Savienot"
 
 #: ui/Device.qml:157
-#, fuzzy, kde-format
-#| msgid "Unblock the device first to be able to connect to it"
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Unblock the device first to be able to connect to it"
 msgstr "Lai savienotos ar ierīci, vispirms to atbloķējiet"
 
 #: ui/Device.qml:164
-#, fuzzy, kde-format
-#| msgid "Type:"
+#, kde-format
 msgctxt "@label type of device"
 msgid "Type:"
 msgstr "Tips:"
 
 #: ui/Device.qml:170
-#, fuzzy, kde-format
-#| msgid "Battery:"
+#, kde-format
 msgctxt "@label battery charge percentage of connected device"
 msgid "Battery:"
 msgstr "Baterija:"
 
 #: ui/Device.qml:177
-#, fuzzy, kde-format
-#| msgid "Address:"
+#, kde-format
 msgctxt "@label bluetooth adddess of connected device"
 msgid "Address:"
 msgstr "Adrese:"
 
 #: ui/Device.qml:183
-#, fuzzy, kde-format
-#| msgid "Adapter:"
+#, kde-format
 msgctxt "@label name of the adapter used to connect to device"
 msgid "Adapter:"
 msgstr "Adapteris:"
 
 #: ui/Device.qml:192
-#, fuzzy, kde-format
-#| msgid "Name:"
+#, kde-format
 msgctxt "@label:textbox name of connected device, editable"
 msgid "Name:"
 msgstr "Nosaukums:"
@@ -100,38 +93,34 @@ msgstr "Nosaukums:"
 #, kde-format
 msgctxt "@option:check"
 msgid "Allow device to connect automatically"
-msgstr ""
+msgstr "Ļaut ierīcei savienoties automātiski"
 
 #: ui/Device.qml:210
 #, kde-format
 msgctxt "@option:check"
 msgid "Require manual connection"
-msgstr ""
+msgstr "Pieprasīt savienošanu manuāli"
 
 #: ui/Device.qml:223
-#, fuzzy, kde-format
-#| msgid "Auto-accept incoming connections"
+#, kde-format
 msgctxt "@option:check"
 msgid "Block all connections"
-msgstr "Automātiski pieņemt ienākošos savienojumus"
+msgstr "Bloķēt visus savienojumus"
 
 #: ui/Device.qml:242
-#, fuzzy, kde-format
-#| msgid "Send File"
+#, kde-format
 msgctxt "@action:button, send file to this device"
 msgid "Send File"
 msgstr "Sūtīt datni"
 
 #: ui/Device.qml:251
-#, fuzzy, kde-format
-#| msgid "Setup NAP Network…"
+#, kde-format
 msgctxt "@action:button"
 msgid "Setup NAP Network…"
 msgstr "Iestatīt NAP tīklu…"
 
 #: ui/Device.qml:261
-#, fuzzy, kde-format
-#| msgid "Setup DUN Network…"
+#, kde-format
 msgctxt "@action:button"
 msgid "Setup DUN Network…"
 msgstr "Iestatīt DUN tīklu…"
@@ -186,7 +175,7 @@ msgstr "Vai tiešām vēlaties aizmirst ierīci „%1“?"
 #, kde-format
 msgctxt "@option:check"
 msgid "Connect automatically"
-msgstr ""
+msgstr "Savienot automātiski"
 
 #: ui/DeviceConnectionSidebar.qml:121
 #, kde-format
@@ -251,204 +240,175 @@ msgid "Forget \"%1\""
 msgstr "Aizmirst „%1“"
 
 #: ui/General.qml:24
-#, fuzzy, kde-format
-#| msgid "Settings"
+#, kde-format
 msgctxt "@title:window page title"
 msgid "Settings"
 msgstr "Iestatījumi"
 
 #: ui/General.qml:34
-#, fuzzy, kde-format
-#| msgid "Device:"
+#, kde-format
 msgctxt "@label:listbox device selector in case of multiple bt adapter"
 msgid "Device:"
 msgstr "Ierīce:"
 
 #: ui/General.qml:42
-#, fuzzy, kde-format
-#| msgid "Name:"
+#, kde-format
 msgctxt "@label:textbox editable name of the selected device (adapter)"
 msgid "Name:"
 msgstr "Nosaukums:"
 
 #: ui/General.qml:49
-#, fuzzy, kde-format
-#| msgid "Address:"
+#, kde-format
 msgctxt "@info bluetooth address of the selected device (adapter)"
 msgid "Address:"
 msgstr "Adrese:"
 
 #: ui/General.qml:56
-#, fuzzy, kde-format
-#| msgid "Available devices"
+#, kde-format
 msgctxt "@option:check switch"
 msgid "Enable device"
-msgstr "Pieejamās ierīces"
+msgstr "Ieslēgt ierīci"
 
 #: ui/General.qml:63
 #, kde-format
 msgctxt "@option:check switch"
 msgid "Make visible to other devices"
-msgstr ""
+msgstr "Padarīt redzamu citām ierīcēm"
 
 #: ui/General.qml:73
-#, fuzzy, kde-format
-#| msgid "On login:"
+#, kde-format
 msgctxt "@title:group completes e.g. … Enable Bluetooth"
 msgid "On login:"
-msgstr "Ierakstoties:"
+msgstr "Pierakstoties:"
 
 #: ui/General.qml:75
-#, fuzzy, kde-format
-#| msgid "Enable Bluetooth"
+#, kde-format
 msgctxt "@option:radio completes On login: …"
 msgid "Enable Bluetooth"
 msgstr "Ieslēgt „Bluetooth“"
 
 #: ui/General.qml:88
-#, fuzzy, kde-format
-#| msgid "Disable Bluetooth"
+#, kde-format
 msgctxt "@option:radio completes On login: …"
 msgid "Disable Bluetooth"
 msgstr "Izslēgt „Bluetooth“"
 
 #: ui/General.qml:101
-#, fuzzy, kde-format
-#| msgid "Restore previous status"
+#, kde-format
 msgctxt "@option:radio completes On login: …"
 msgid "Restore previous status"
-msgstr "Atcerēties iepriekšējo stāvokli"
+msgstr "Atjaunot iepriekšējo stāvokli"
 
 #: ui/General.qml:117
-#, fuzzy, kde-format
-#| msgid "When receiving files:"
+#, kde-format
 msgctxt "@title:group completes e.g. … Ask for confirmation"
 msgid "When receiving files:"
 msgstr "Saņemot datnes:"
 
 #: ui/General.qml:120
-#, fuzzy, kde-format
-#| msgid "Ask for confirmation"
+#, kde-format
 msgctxt "@option:radio completes When receiving files:…"
 msgid "Ask for confirmation"
 msgstr "Jautāt apstiprinājumu"
 
 #: ui/General.qml:130
-#, fuzzy, kde-format
-#| msgid "Accept for trusted devices"
+#, kde-format
 msgctxt "@option:radio completes When receiving files:…"
 msgid "Accept for trusted devices"
 msgstr "Pieņemt no uzticamām ierīcēm"
 
 #: ui/General.qml:141
-#, fuzzy, kde-format
-#| msgid "Always accept"
+#, kde-format
 msgctxt "@option:radio completes When receiving files:…"
 msgid "Always accept"
 msgstr "Vienmēr pieņemt"
 
 #: ui/General.qml:151
-#, fuzzy, kde-format
-#| msgid "Save files in:"
+#, kde-format
 msgctxt "@label:textbox"
 msgid "Save files in:"
-msgstr "Saglabāt datnes te:"
+msgstr "Saglabāt datnes šeit:"
 
 #: ui/General.qml:165
-#, fuzzy, kde-format
-#| msgid "Select folder"
+#, kde-format
 msgctxt "@action:button tooltip/accessible only"
 msgid "Select folder"
 msgstr "Atlasīt mapi"
 
 #: ui/General.qml:179
-#, fuzzy, kde-format
-#| msgid "Select folder"
+#, kde-format
 msgctxt "@title:window dialog title"
 msgid "Select folder"
 msgstr "Atlasīt mapi"
 
 #: ui/main.qml:34
-#, fuzzy, kde-format
-#| msgid "Pair Device…"
+#, kde-format
 msgctxt "@action:button"
 msgid "Pair Device…"
 msgstr "Sapārot ierīci…"
 
 #: ui/main.qml:41
-#, fuzzy, kde-format
-#| msgid "Configure…"
+#, kde-format
 msgctxt "@action:button"
 msgid "Configure…"
 msgstr "Konfigurēt…"
 
 #: ui/main.qml:48
-#, fuzzy, kde-format
-#| msgctxt "@action: button as in, 'enable Bluetooth'"
-#| msgid "Enabled"
+#, kde-format
 msgctxt "@option:check switch, as in, 'enable Bluetooth'"
 msgid "Enabled"
 msgstr "Ieslēgts"
 
 #: ui/main.qml:124
-#, fuzzy, kde-format
-#| msgid "No Bluetooth adapters found"
+#, kde-format
 msgctxt "@info:status"
 msgid "No Bluetooth adapters found"
 msgstr "Nav atrasts neviens „Bluetooth“ adapteris"
 
 #: ui/main.qml:125
-#, fuzzy, kde-format
-#| msgid "Connect an external Bluetooth adapter"
+#, kde-format
 msgctxt "@info:usagetip"
 msgid "Connect an external Bluetooth adapter"
-msgstr "Pievienot ārēju „Bluetooth“ adapteri"
+msgstr "Pievienojiet ārēju „Bluetooth“ adapteri"
 
 #: ui/main.qml:134
-#, fuzzy, kde-format
-#| msgid "Bluetooth is disabled"
+#, kde-format
 msgctxt "@info:status"
 msgid "Bluetooth is disabled"
 msgstr "„Bluetooth“ ir izslēgts"
 
 #: ui/main.qml:140
-#, fuzzy, kde-format
-#| msgid "Enable"
+#, kde-format
 msgctxt "@action:button helpfulAction enable bluetooth"
 msgid "Enable"
 msgstr "Ieslēgt"
 
 #: ui/main.qml:150
-#, fuzzy, kde-format
-#| msgid "No devices paired"
+#, kde-format
 msgctxt "@info:status"
 msgid "No devices paired"
 msgstr "Nav sapārotu ierīču"
 
 #: ui/main.qml:151
-#, fuzzy, kde-kuit-format
-#| msgctxt "@info"
-#| msgid "Click <interface>Pair Device…</interface> to pair some"
+#, kde-kuit-format
 msgctxt "@info:usagetip"
 msgid "Click <interface>Pair Device…</interface> to pair some"
-msgstr "Spiediet uz <interface>Sapārot ierīci…</interface>, lai sapārotu"
+msgstr "Lai sapārotu ierīces, spiediet <interface>Sapārot ierīci…</interface>"
 
 #: ui/main.qml:204
 #, kde-format
 msgctxt "@action:button"
 msgid "Unblock"
-msgstr ""
+msgstr "Atbloķēt"
 
 #: ui/main.qml:206
-#, fuzzy, kde-format
-#| msgid "Disconnect"
+#, kde-format
 msgctxt "@action:button"
 msgid "Disconnect"
 msgstr "Atvienot"
 
 #: ui/main.qml:208
-#, fuzzy, kde-format
-#| msgid "Connect"
+#, kde-format
 msgctxt "@action:button"
 msgid "Connect"
 msgstr "Savienot"
@@ -511,7 +471,7 @@ msgstr "Tīkls"
 #, kde-format
 msgctxt "This device is a Headset"
 msgid "Headset"
-msgstr "Uzgalvas ierīce"
+msgstr "Austiņas ar mikrofonu"
 
 #: ui/script.js:23
 #, kde-format
@@ -541,13 +501,13 @@ msgstr "Pele"
 #, kde-format
 msgctxt "This device is a Game controller"
 msgid "Game controller"
-msgstr "Spēļu vadāmierīce"
+msgstr "Spēļu kontrolleris"
 
 #: ui/script.js:33
 #, kde-format
 msgctxt "This device is a Graphics Tablet (input device)"
 msgid "Tablet"
-msgstr "Planšetdators"
+msgstr "Grafiskā planšete"
 
 #: ui/script.js:35
 #, kde-format
@@ -572,7 +532,7 @@ msgstr "Printeris"
 msgctxt ""
 "This device is an Imaging device (printer, scanner, camera, display, …)"
 msgid "Imaging"
-msgstr "Attēlu uzņēmējiekārta"
+msgstr "Attēlveidošanas ierīce"
 
 #: ui/script.js:43
 #, kde-format
@@ -629,7 +589,6 @@ msgid ", "
 msgstr ", "
 
 #, fuzzy
-#~| msgid "Forget this Device?"
 #~ msgctxt "@option:check switch, is device trusted"
 #~ msgid "Trust this device"
 #~ msgstr "Vai aizmirst šo ierīci?"
