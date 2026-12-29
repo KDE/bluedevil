@@ -491,7 +491,7 @@ msgstr "Tugatiş"
 #: wizard/main.cpp:26 wizard/main.cpp:28
 #, kde-format
 msgid "Add Bluetooth Device"
-msgstr "Bluetooth qurlamasini qöşiş"
+msgstr "Bluetooth qurilmasini qöşiş"
 
 #: wizard/pages/discover.cpp:171
 #, kde-format
