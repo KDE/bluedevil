@@ -398,6 +398,3 @@ msgstr "Настройване на &Bluetooth…"
 msgctxt "@action:button opens hamburger menu"
 msgid "More actions"
 msgstr "Допълнителни действия"
-
-#~ msgid "Joypad"
-#~ msgstr "Контролер за игри"
